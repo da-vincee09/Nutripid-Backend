@@ -1,5 +1,5 @@
 from uuid import UUID
-from fastapi import APIRouter, Depends, status
+from fastapi import APIRouter, Depends, File, HTTPException, UploadFile, status
 from sqlalchemy.orm import Session
 from core.dependencies import get_db
 from features.meals import service
@@ -9,6 +9,11 @@ from features.meals.schemas import (
     MealResponse,
 )
 from shared.auth.dependencies import require_admin
+from shared.storage.supabase_storage import (
+    MAX_SIZE_BYTES,
+    StorageUploadError,
+    upload_meal_image,
+)
 
 # The dependency on the router guards every route in this file.
 router = APIRouter(
@@ -51,3 +56,17 @@ def delete_meal(
     db: Session = Depends(get_db),
 ):
     service.admin_delete_meal(db, meal_id)
+
+
+@router.post("/image")
+def upload_image(file: UploadFile = File(...)):
+    # Read one byte past the limit so oversized files are rejected
+    # without loading the whole upload into memory.
+    content = file.file.read(MAX_SIZE_BYTES + 1)
+
+    try:
+        url = upload_meal_image(content, file.content_type or "")
+    except StorageUploadError as exc:
+        raise HTTPException(status_code=exc.status_code, detail=exc.message)
+
+    return {"url": url}

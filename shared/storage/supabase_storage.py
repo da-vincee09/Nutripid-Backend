@@ -2,7 +2,9 @@ import uuid
 import requests
 from core.config import settings
 
-BUCKET = "profile-images"
+PROFILE_BUCKET = "profile-images"
+MEAL_BUCKET = "meal-images"
+BUCKET = PROFILE_BUCKET  # kept in case other modules import it
 ALLOWED_CONTENT_TYPES = {"image/jpeg", "image/png", "image/webp"}
 MAX_SIZE_BYTES = 5 * 1024 * 1024  # 5 MB, matches bucket limit
 
@@ -14,16 +16,17 @@ class StorageUploadError(Exception):
         super().__init__(message)
 
 
-def upload_profile_image(
+def _upload(
+    bucket: str,
+    object_path: str,
     file_bytes: bytes,
     content_type: str,
-    auth_id: uuid.UUID,
+    upsert: bool,
 ) -> str:
-    
     if content_type not in ALLOWED_CONTENT_TYPES:
         raise StorageUploadError(
             f"Unsupported image type: {content_type}. "
-            f"Allowed: {', '.join(ALLOWED_CONTENT_TYPES)}",
+            f"Allowed: {', '.join(sorted(ALLOWED_CONTENT_TYPES))}",
             status_code=422,
         )
 
@@ -33,23 +36,21 @@ def upload_profile_image(
             status_code=422,
         )
 
-    extension = content_type.split("/")[-1]
-    object_path = f"{auth_id}.{extension}"
+    upload_url = f"{settings.SUPABASE_URL}/storage/v1/object/{bucket}/{object_path}"
 
-    upload_url = (
-        f"{settings.SUPABASE_URL}/storage/v1/object/{BUCKET}/{object_path}"
-    )
-
-    response = requests.put(
-        upload_url,
-        headers={
-            "Authorization": f"Bearer {settings.SUPABASE_SERVICE_ROLE_KEY}",
-            "Content-Type": content_type,
-            "x-upsert": "true",
-        },
-        data=file_bytes,
-        timeout=15,
-    )
+    try:
+        response = requests.put(
+            upload_url,
+            headers={
+                "Authorization": f"Bearer {settings.SUPABASE_SERVICE_ROLE_KEY}",
+                "Content-Type": content_type,
+                "x-upsert": "true" if upsert else "false",
+            },
+            data=file_bytes,
+            timeout=15,
+        )
+    except requests.RequestException:
+        raise StorageUploadError("Could not reach storage.", status_code=502)
 
     if response.status_code not in (200, 201):
         raise StorageUploadError(
@@ -57,9 +58,24 @@ def upload_profile_image(
             status_code=502,
         )
 
-    public_url = (
-        f"{settings.SUPABASE_URL}/storage/v1/object/public/"
-        f"{BUCKET}/{object_path}"
+    return f"{settings.SUPABASE_URL}/storage/v1/object/public/{bucket}/{object_path}"
+
+
+def upload_profile_image(
+    file_bytes: bytes,
+    content_type: str,
+    auth_id: uuid.UUID,
+) -> str:
+    extension = content_type.split("/")[-1]
+    return _upload(
+        PROFILE_BUCKET, f"{auth_id}.{extension}", file_bytes, content_type, upsert=True
     )
 
-    return public_url
+
+def upload_meal_image(file_bytes: bytes, content_type: str) -> str:
+    # Random name: the image can be uploaded before the meal exists, and a
+    # new URL per upload means browsers never show a stale cached image.
+    extension = content_type.split("/")[-1]
+    return _upload(
+        MEAL_BUCKET, f"{uuid.uuid4()}.{extension}", file_bytes, content_type, upsert=False
+    )
