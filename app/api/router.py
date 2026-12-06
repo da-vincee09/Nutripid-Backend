@@ -12,6 +12,7 @@ from features.weekly_plan.router import router as weekly_plan_router
 from features.savings.router import router as savings_router
 from features.admin.router import router as admin_router
 from features.meals.admin_router import router as meal_admin_router
+from features.ingredients.admin_router import router as ingredient_admin_router
 
 api_router = APIRouter()
 
@@ -62,4 +63,8 @@ api_router.include_router(
 
 api_router.include_router(
     meal_admin_router,
+)
+
+api_router.include_router(
+    ingredient_admin_router,
 )
