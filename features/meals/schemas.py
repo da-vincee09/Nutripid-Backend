@@ -155,3 +155,27 @@ class MealListResponse(BaseModel):
 class IngredientSuggestionResponse(BaseModel):
     ingredient: str
     units: list[str]
+
+
+class MealInstructionInput(BaseModel):
+    # Step numbers are assigned by the server from list order.
+    instruction: str = Field(
+        min_length=1,
+        max_length=500,
+    )
+
+
+class AdminMealCreate(MealCreate):
+    ingredients: list[MealIngredientCreate] = Field(min_length=1)
+    instructions: list[MealInstructionInput] = Field(min_length=1)
+
+
+class AdminMealUpdate(MealUpdate):
+    # If sent, replaces the meal's whole ingredient / instruction list.
+    # If omitted, the existing ones are left alone.
+    ingredients: list[MealIngredientCreate] | None = Field(
+        default=None, min_length=1
+    )
+    instructions: list[MealInstructionInput] | None = Field(
+        default=None, min_length=1
+    )

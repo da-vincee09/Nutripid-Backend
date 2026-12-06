@@ -10,7 +10,13 @@ from features.meals.models.meal_instruction import MealInstruction
 from features.ingredients.repository import get_or_create_ingredient
 from features.ingredients.models.ingredient import Ingredient
 from decimal import Decimal
-from sqlalchemy import select
+from sqlalchemy import func, select
+from features.meals.schemas import (
+    AdminMealCreate,
+    AdminMealUpdate,
+    MealCreate,
+    MealUpdate,
+)
 
 
 def create_meal(
@@ -176,3 +182,85 @@ def delete_meal(
 
     db.delete(meal)
     db.commit()
+
+
+NULLABLE_MEAL_FIELDS = {"description", "image_url", "calories"}
+
+
+def find_ingredient_by_name(db: Session, name: str) -> Ingredient | None:
+    stripped = name.strip().lower()
+    candidates = list({stripped, stripped.replace(" ", "_")})
+
+    return (
+        db.query(Ingredient)
+        .filter(func.lower(Ingredient.name).in_(candidates))
+        .first()
+    )
+
+
+def _build_instruction_rows(instructions) -> list[MealInstruction]:
+    return [
+        MealInstruction(step_number=index, instruction=item.instruction.strip())
+        for index, item in enumerate(instructions, start=1)
+    ]
+
+
+def create_meal_full(
+    db: Session,
+    data: AdminMealCreate,
+    ingredient_rows: list[dict],
+) -> Meal:
+    meal = Meal(
+        name=data.name.strip(),
+        description=data.description,
+        image_url=data.image_url,
+        estimated_cost=data.estimated_cost,
+        cooking_time=data.cooking_time,
+        difficulty=data.difficulty.value,
+        servings=data.servings,
+        calories=data.calories,
+    )
+    meal.ingredients = [MealIngredient(**row) for row in ingredient_rows]
+    meal.instructions = _build_instruction_rows(data.instructions)
+
+    db.add(meal)
+    db.commit()
+    db.expire_all()
+
+    return get_meal_by_id(db, meal.id)
+
+
+def update_meal_full(
+    db: Session,
+    meal: Meal,
+    data: AdminMealUpdate,
+    ingredient_rows: list[dict] | None,
+) -> Meal:
+    fields = data.model_dump(
+        exclude_unset=True,
+        exclude={"ingredients", "instructions"},
+    )
+
+    for key, value in fields.items():
+        # An explicit null is only meaningful for optional columns.
+        if value is None and key not in NULLABLE_MEAL_FIELDS:
+            continue
+        if key == "difficulty":
+            value = value.value
+        setattr(meal, key, value)
+
+    if ingredient_rows is not None:
+        meal.ingredients.clear()
+        db.flush()  # delete old rows before inserting the new ones
+        meal.ingredients.extend(MealIngredient(**row) for row in ingredient_rows)
+
+    if data.instructions is not None:
+        meal.instructions.clear()
+        db.flush()
+        meal.instructions.extend(_build_instruction_rows(data.instructions))
+
+    meal.updated_at = func.now()
+    db.commit()
+    db.expire_all()
+
+    return get_meal_by_id(db, meal.id)
