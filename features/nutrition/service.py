@@ -40,7 +40,7 @@ _food_group_map_cache: dict[str, str] | None = None
 
 
 def get_ingredient_food_group_map(db: Session, refresh: bool = False) -> dict[str, str]:
-    """Ingredient name -> food group, loaded once per process."""
+    """Ingredient name -> food group (lowercase), loaded once per process."""
     global _food_group_map_cache
     if _food_group_map_cache is None or refresh:
         rows = (
@@ -48,7 +48,12 @@ def get_ingredient_food_group_map(db: Session, refresh: bool = False) -> dict[st
             .join(IngredientFoodGroup, IngredientFoodGroup.ingredient_id == Ingredient.id)
             .all()
         )
-        _food_group_map_cache = {name.strip().lower(): group for name, group in rows}
+        # Normalize the group too, so "Grow", "grow " and "GROW" all match.
+        _food_group_map_cache = {
+            name.strip().lower(): group.strip().lower()
+            for name, group in rows
+            if group
+        }
     return _food_group_map_cache
 
 
@@ -110,10 +115,12 @@ def compute_food_group_proportions(
         name_key = ingredient.ingredient.strip().lower()
         group = food_group_map.get(name_key)
 
-        # Unclassified ingredient (no ingredient_food_groups entry) or
-        # explicitly "other" (condiment/spice/fat) — excluded from the
-        # denominator either way, per Week 8 Part 2.
-        if group is None or group == "other":
+        # Unclassified ingredient (no ingredient_food_groups entry),
+        # explicitly "other" (condiment/spice/fat), or any value that is
+        # not one of go/grow/glow — excluded from the denominator,
+        # per Week 8 Part 2. The last check keeps a bad value in the
+        # database from crashing the endpoint.
+        if group is None or group not in grams_by_group:
             continue
 
         grams = convert_to_grams(
