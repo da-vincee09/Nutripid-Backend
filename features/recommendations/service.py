@@ -15,7 +15,7 @@ from features.recommendations.scoring import (
     calculate_disliked_ingredient_score,
     calculate_hybrid_score,
 )
-from features.ingredients.repository import expand_allergen_categories
+from features.ingredients.repository import resolve_allergy_ingredients
 from features.profiles.models.profile import Profile
 from features.nutrition.service import compute_nutritional_adequacy
 
@@ -78,7 +78,7 @@ def calculate_meal_coverage(
     # Expand the profile's allergy categories into actual ingredient
     # names ONCE, outside the loop — this doesn't change per meal, so
     # no reason to re-query allergen_categories 20+ times per request.
-    allergy_ingredients = expand_allergen_categories(
+    allergy_ingredients = resolve_allergy_ingredients(
         db,
         [allergy.allergy for allergy in profile.food_allergies],
     )

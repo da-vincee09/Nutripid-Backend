@@ -4,6 +4,31 @@ from uuid import UUID
 from pydantic import BaseModel, Field, ConfigDict, field_validator
 from features.profiles.models.profile import CookingSkillLevel, PhysicalActivityLevel
 
+
+def _clean_allergies(values: list[str] | None) -> list[str] | None:
+    if values is None:
+        return None
+
+    cleaned: list[str] = []
+    seen: set[str] = set()
+
+    for raw in values:
+        value = " ".join(raw.split())
+        if not value:
+            continue
+        if len(value) > 100:
+            raise ValueError("Each allergy must be 100 characters or fewer")
+        if value.lower() in seen:
+            continue
+        seen.add(value.lower())
+        cleaned.append(value)
+
+    if len(cleaned) > 30:
+        raise ValueError("A maximum of 30 allergies is allowed")
+
+    return cleaned
+
+
 # Used when creating a profile
 class ProfileCreate(BaseModel):
     profile_image_url: str | None = None
@@ -46,6 +71,11 @@ class ProfileCreate(BaseModel):
 
     food_allergies: list[str] = Field(default_factory=list)
     disliked_ingredients: list[str] = Field(default_factory=list)
+
+    @field_validator("food_allergies")
+    @classmethod
+    def clean_food_allergies(cls, value):
+        return _clean_allergies(value)
 
 
 # Used when updating a profile
@@ -93,6 +123,11 @@ class ProfileUpdate(BaseModel):
 
     food_allergies: list[str] | None = None
     disliked_ingredients: list[str] | None = None
+
+    @field_validator("food_allergies")
+    @classmethod
+    def clean_food_allergies(cls, value):
+        return _clean_allergies(value)
 
 
 class FoodAllergyResponse(BaseModel):

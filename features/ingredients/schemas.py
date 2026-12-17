@@ -49,3 +49,8 @@ class AdminIngredientResponse(BaseModel):
     food_group: str | None  # None = legacy row with no food group yet
     prices: list[IngredientPriceResponse]
     allergen_categories: list[str]
+
+
+class AllergySearchResponse(BaseModel):
+    suggestions: list[str]
+    matched_ingredients: int

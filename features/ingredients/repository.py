@@ -1,3 +1,5 @@
+import re
+
 from sqlalchemy.orm import Session
 from decimal import Decimal
 
@@ -5,6 +7,8 @@ from features.ingredients.models.ingredient import Ingredient
 from features.ingredients.models.allergen_category import AllergenCategory
 from features.ingredients.models.unit_conversion import UnitConversion
 
+from features.ingredients.constants import STANDARD_ALLERGENS
+from features.meals.models.meal_ingredient import MealIngredient
 
 def get_or_create_ingredient(db: Session, name: str) -> Ingredient:
     """
@@ -81,3 +85,110 @@ def convert_quantity(
         return None
 
     return quantity * conversion.factor
+
+
+_WORD = re.compile(r"[^\W_]+")
+
+
+def _singular(token: str) -> str:
+    if len(token) > 4 and token.endswith("oes"):
+        return token[:-2]
+    if len(token) > 3 and token.endswith("s") and not token.endswith("ss"):
+        return token[:-1]
+    return token
+
+
+def _tokens(text: str) -> list[str]:
+    return [_singular(word) for word in _WORD.findall(text.lower())]
+
+
+def _key(text: str) -> str:
+    return " ".join(_tokens(text))
+
+
+def _plain(text: str) -> str:
+    return " ".join(_WORD.findall(text.lower()))
+
+
+def _category_keys(category: str) -> set[str]:
+    # "Milk/Dairy" -> {"milk dairy", "milk", "dairy"}
+    # "Tree Nut (Coconut)" -> {"tree nut coconut", "tree nut", "coconut"}
+    keys = {_key(category)}
+    keys.update(_key(part) for part in re.split(r"[/()]", category))
+    keys.discard("")
+    return keys
+
+
+def resolve_allergy_ingredients(db: Session, allergies: list[str]) -> set[str]:
+    """
+    Turns a profile's saved allergy entries into the set of ingredient names
+    to exclude. Each entry can be:
+      - an allergen category (case, plurals and "A/B" or "A (B)" forms ignored)
+      - an ingredient name, or any word of one ("peanut" also catches
+        peanut_butter)
+    Entries that match nothing are ignored, and start working as soon as a
+    matching ingredient or category is added.
+    """
+    wanted = {_key(entry) for entry in allergies if entry and entry.strip()}
+    wanted.discard("")
+
+    if not wanted:
+        return set()
+
+    resolved: set[str] = set()
+
+    rows = (
+        db.query(AllergenCategory.category, Ingredient.name)
+        .join(Ingredient, AllergenCategory.ingredient_id == Ingredient.id)
+        .all()
+    )
+    for category, ingredient_name in rows:
+        if _category_keys(category) & wanted:
+            resolved.add(ingredient_name)
+
+    wanted_words = [set(key.split()) for key in wanted]
+    for (ingredient_name,) in db.query(Ingredient.name).all():
+        words = set(_tokens(ingredient_name))
+        if any(entry_words <= words for entry_words in wanted_words):
+            resolved.add(ingredient_name)
+
+    return resolved
+
+
+def search_allergy_terms(db: Session, search: str, limit: int = 8) -> dict:
+    """Suggestions for the 'other allergy' field, plus how many ingredients
+    used in meals the typed text would exclude right now."""
+    needle = _plain(search)
+
+    if not needle:
+        return {"suggestions": [], "matched_ingredients": 0}
+
+    meal_ingredient_names = {
+        name
+        for (name,) in db.query(Ingredient.name)
+        .join(MealIngredient, MealIngredient.ingredient_id == Ingredient.id)
+        .distinct()
+        .all()
+    }
+
+    candidates = list(STANDARD_ALLERGENS) + [
+        _plain(name).title() for name in meal_ingredient_names
+    ]
+
+    seen: set[str] = set()
+    matches: list[str] = []
+    for label in candidates:
+        key = _key(label)
+        if key in seen or needle not in _plain(label):
+            continue
+        seen.add(key)
+        matches.append(label)
+
+    matches.sort(key=lambda label: (not _plain(label).startswith(needle), len(label), label))
+
+    resolved = resolve_allergy_ingredients(db, [search])
+
+    return {
+        "suggestions": matches[:limit],
+        "matched_ingredients": len(resolved & meal_ingredient_names),
+    }
