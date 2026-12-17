@@ -8,7 +8,6 @@ from features.profiles.schemas import (
 from features.profiles.models.profile import Profile
 from features.profiles.models.food_allergy import FoodAllergy
 from features.profiles.models.disliked_ingredient import DislikedIngredient
-from features.ingredients.repository import get_or_create_ingredient
 
 
 def create_profile(
@@ -33,24 +32,22 @@ def create_profile(
     db.flush()
 
     for allergy in profile_data.food_allergies:
-        food_allergy = FoodAllergy(
-            profile_id=profile.id,
-            allergy=allergy,
+        db.add(
+            FoodAllergy(
+                profile_id=profile.id,
+                allergy=allergy,
+            )
         )
-        db.add(food_allergy)
 
-    for ingredient_name in profile_data.disliked_ingredients:
-        # get_or_create_ingredient does a case/whitespace-insensitive
-        # lookup and creates the row if it doesn't exist yet — needed
-        # because this list comes from a hardcoded Flutter checklist
-        # that isn't guaranteed to already exist in `ingredients`.
-        ingredient = get_or_create_ingredient(db, ingredient_name)
-
-        disliked = DislikedIngredient(
-            profile_id=profile.id,
-            ingredient_id=ingredient.id,
+    # Dislikes are saved as typed text, like allergies. They are matched
+    # to ingredient names when recommendations are generated.
+    for name in profile_data.disliked_ingredients:
+        db.add(
+            DislikedIngredient(
+                profile_id=profile.id,
+                ingredient=name,
+            )
         )
-        db.add(disliked)
 
     db.commit()
     db.refresh(profile)
@@ -98,7 +95,6 @@ def update_profile(
     for key, value in update_data.items():
         setattr(profile, key, value)
 
-
     # Replace allergies
     if food_allergies is not None:
         db.query(FoodAllergy).filter(
@@ -111,10 +107,9 @@ def update_profile(
             db.add(
                 FoodAllergy(
                     profile_id=profile.id,
-                    allergy=allergy
+                    allergy=allergy,
                 )
             )
-
 
     # Replace disliked ingredients
     if disliked_ingredients is not None:
@@ -124,16 +119,13 @@ def update_profile(
             synchronize_session=False
         )
 
-        for ingredient_name in disliked_ingredients:
-            ingredient = get_or_create_ingredient(db, ingredient_name)
-
+        for name in disliked_ingredients:
             db.add(
                 DislikedIngredient(
                     profile_id=profile.id,
-                    ingredient_id=ingredient.id,
+                    ingredient=name,
                 )
             )
-
 
     db.commit()
 

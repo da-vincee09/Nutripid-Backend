@@ -1,22 +1,21 @@
 import re
-
-from sqlalchemy.orm import Session
 from decimal import Decimal
 
-from features.ingredients.models.ingredient import Ingredient
-from features.ingredients.models.allergen_category import AllergenCategory
-from features.ingredients.models.unit_conversion import UnitConversion
+from sqlalchemy.orm import Session
 
-from features.ingredients.constants import STANDARD_ALLERGENS
+from features.ingredients.constants import STANDARD_ALLERGENS, STANDARD_DISLIKES
+from features.ingredients.models.allergen_category import AllergenCategory
+from features.ingredients.models.ingredient import Ingredient
+from features.ingredients.models.unit_conversion import UnitConversion
 from features.meals.models.meal_ingredient import MealIngredient
+
 
 def get_or_create_ingredient(db: Session, name: str) -> Ingredient:
     """
     Looks up an Ingredient by name (case/whitespace-insensitive) and
     returns it, creating a new row if none exists. Used wherever a
-    user-facing feature accepts free-text ingredient names (e.g.
-    Profile's disliked_ingredients) that aren't guaranteed to already
-    exist in the seeded meal vocabulary.
+    user-facing feature accepts free-text ingredient names that aren't
+    guaranteed to already exist in the seeded meal vocabulary.
     """
     normalized = name.strip()
 
@@ -39,8 +38,7 @@ def expand_allergen_categories(db: Session, categories: list[str]) -> set[str]:
     Expands a list of allergy category names (e.g. "Shellfish", "Eggs")
     into the actual set of ingredient names that fall under them, via
     the allergen_categories mapping table. A category with no mapped
-    ingredients (e.g. "Peanuts", not yet represented in the seed
-    vocabulary) simply contributes nothing — not an error.
+    ingredients simply contributes nothing.
     """
     if not categories:
         return set()
@@ -87,6 +85,9 @@ def convert_quantity(
     return quantity * conversion.factor
 
 
+# ---------------------------------------------------------------------
+# Text matching for allergies and dislikes
+# ---------------------------------------------------------------------
 _WORD = re.compile(r"[^\W_]+")
 
 
@@ -155,15 +156,45 @@ def resolve_allergy_ingredients(db: Session, allergies: list[str]) -> set[str]:
     return resolved
 
 
-def search_allergy_terms(db: Session, search: str, limit: int = 8) -> dict:
-    """Suggestions for the 'other allergy' field, plus how many ingredients
-    used in meals the typed text would exclude right now."""
+def resolve_disliked_ingredients(db: Session, dislikes: list[str]) -> set[str]:
+    """
+    Ingredient names matching any dislike. "Bitter Melon (Ampalaya)"
+    matches either name.
+    """
+    wanted = [
+        set(key.split())
+        for entry in dislikes
+        for key in _category_keys(entry)
+    ]
+
+    if not wanted:
+        return set()
+
+    return {
+        name
+        for (name,) in db.query(Ingredient.name).all()
+        if any(words <= set(_tokens(name)) for words in wanted)
+    }
+
+
+# ---------------------------------------------------------------------
+# Suggestions for the "add another" text fields
+# ---------------------------------------------------------------------
+def _search_terms(
+    db: Session,
+    search: str,
+    standard: list[str],
+    resolve,
+    limit: int = 8,
+) -> dict:
+    """Suggestions for a free-text field, plus how many ingredients used
+    in meals the typed text matches right now."""
     needle = _plain(search)
 
     if not needle:
         return {"suggestions": [], "matched_ingredients": 0}
 
-    meal_ingredient_names = {
+    meal_names = {
         name
         for (name,) in db.query(Ingredient.name)
         .join(MealIngredient, MealIngredient.ingredient_id == Ingredient.id)
@@ -171,9 +202,7 @@ def search_allergy_terms(db: Session, search: str, limit: int = 8) -> dict:
         .all()
     }
 
-    candidates = list(STANDARD_ALLERGENS) + [
-        _plain(name).title() for name in meal_ingredient_names
-    ]
+    candidates = list(standard) + [_plain(name).title() for name in meal_names]
 
     seen: set[str] = set()
     matches: list[str] = []
@@ -186,9 +215,15 @@ def search_allergy_terms(db: Session, search: str, limit: int = 8) -> dict:
 
     matches.sort(key=lambda label: (not _plain(label).startswith(needle), len(label), label))
 
-    resolved = resolve_allergy_ingredients(db, [search])
-
     return {
         "suggestions": matches[:limit],
-        "matched_ingredients": len(resolved & meal_ingredient_names),
+        "matched_ingredients": len(resolve(db, [search]) & meal_names),
     }
+
+
+def search_allergy_terms(db: Session, search: str) -> dict:
+    return _search_terms(db, search, STANDARD_ALLERGENS, resolve_allergy_ingredients)
+
+
+def search_dislike_terms(db: Session, search: str) -> dict:
+    return _search_terms(db, search, STANDARD_DISLIKES, resolve_disliked_ingredients)

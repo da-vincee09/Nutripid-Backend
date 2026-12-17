@@ -17,14 +17,14 @@ def _clean_allergies(values: list[str] | None) -> list[str] | None:
         if not value:
             continue
         if len(value) > 100:
-            raise ValueError("Each allergy must be 100 characters or fewer")
+            raise ValueError("Each entry must be 100 characters or fewer")
         if value.lower() in seen:
             continue
         seen.add(value.lower())
         cleaned.append(value)
 
     if len(cleaned) > 30:
-        raise ValueError("A maximum of 30 allergies is allowed")
+        raise ValueError("A maximum of 30 entries is allowed")
 
     return cleaned
 
@@ -72,7 +72,7 @@ class ProfileCreate(BaseModel):
     food_allergies: list[str] = Field(default_factory=list)
     disliked_ingredients: list[str] = Field(default_factory=list)
 
-    @field_validator("food_allergies")
+    @field_validator("food_allergies", "disliked_ingredients")
     @classmethod
     def clean_food_allergies(cls, value):
         return _clean_allergies(value)
@@ -124,7 +124,7 @@ class ProfileUpdate(BaseModel):
     food_allergies: list[str] | None = None
     disliked_ingredients: list[str] | None = None
 
-    @field_validator("food_allergies")
+    @field_validator("food_allergies", "disliked_ingredients")
     @classmethod
     def clean_food_allergies(cls, value):
         return _clean_allergies(value)

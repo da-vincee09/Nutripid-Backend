@@ -15,7 +15,10 @@ from features.recommendations.scoring import (
     calculate_disliked_ingredient_score,
     calculate_hybrid_score,
 )
-from features.ingredients.repository import resolve_allergy_ingredients
+from features.ingredients.repository import (
+    resolve_allergy_ingredients,
+    resolve_disliked_ingredients,
+)
 from features.profiles.models.profile import Profile
 from features.nutrition.service import compute_nutritional_adequacy
 
@@ -75,12 +78,17 @@ def calculate_meal_coverage(
         pantry_items
     )
 
-    # Expand the profile's allergy categories into actual ingredient
-    # names ONCE, outside the loop — this doesn't change per meal, so
-    # no reason to re-query allergen_categories 20+ times per request.
+    # Turn the profile's allergy and dislike entries into actual
+    # ingredient names ONCE, outside the loop, since they don't change
+    # from meal to meal.
     allergy_ingredients = resolve_allergy_ingredients(
         db,
         [allergy.allergy for allergy in profile.food_allergies],
+    )
+
+    disliked_ingredients = resolve_disliked_ingredients(
+        db,
+        [disliked.ingredient for disliked in profile.disliked_ingredients],
     )
 
     engine = MealTfidfEngine()
@@ -128,13 +136,7 @@ def calculate_meal_coverage(
             for ingredient in meal.ingredients
         ]
 
-        # 5. Get user's disliked ingredients.
-        disliked_ingredients = [
-            disliked.ingredient
-            for disliked in profile.disliked_ingredients
-        ]
-
-        # 6. Calculate individual scores.
+        # 5. Calculate individual scores.
         budget_score = calculate_budget_score(
             float(meal.estimated_cost),
             float(profile.budget_per_meal),
@@ -157,12 +159,12 @@ def calculate_meal_coverage(
             )
         )
 
-        # 7. Never recommend a meal containing an allergen —
+        # 6. Never recommend a meal containing an allergen —
         #    hard filter, unchanged.
         if allergy_score == 0.0:
             continue
 
-        # 8. Calculate final hybrid score.
+        # 7. Calculate final hybrid score.
         hybrid_score = calculate_hybrid_score(
             float(coverage),
             budget_score,
@@ -171,7 +173,7 @@ def calculate_meal_coverage(
             disliked_score,
         )
 
-        # 9. Nutritional adequacy — computed against this same
+        # 8. Nutritional adequacy — computed against this same
         #    profile, so the recommendation card can show a
         #    "nutritionally balanced" badge without a second call.
         nutrition = compute_nutritional_adequacy(db, meal, profile)

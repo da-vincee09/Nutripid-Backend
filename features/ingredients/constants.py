@@ -12,3 +12,17 @@ STANDARD_ALLERGENS = [
     "Wheat/Gluten",
     "Sesame",
 ]
+
+
+STANDARD_DISLIKES = [
+    "Cilantro",
+    "Bitter Melon (Ampalaya)",
+    "Okra",
+    "Mushroom",
+    "Onion",
+    "Garlic",
+    "Bell Pepper",
+    "Liver",
+    "Tofu",
+    "Eggplant",
+]
