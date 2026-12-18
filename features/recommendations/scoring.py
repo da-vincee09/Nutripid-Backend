@@ -158,19 +158,17 @@ def calculate_hybrid_score(
     coverage: float,
     budget_score: float,
     skill_score: float,
-    allergy_score: float,
     disliked_score: float,
 ) -> float:
     """
-    Combine the five component scores into one final relevance score.
-    Weights: coverage 30%, budget 30%, allergy 20%, skill 10%, dislikes 10%.
-    Meals are ranked by this value.
+    Combine four component scores into one relevance score (0.0 to 1.0).
+    Weights: coverage 37.5%, budget 37.5%, skill 12.5%, dislikes 12.5%.
+    Allergens are not scored: meals containing one are excluded before
+    scoring (hard filter in the recommendation service).
     """
-
     return (
-        coverage * 0.30 # TF-IDF weighted ingredient coverage
-        + budget_score * 0.30 # how well the cost fits the budget
-        + skill_score * 0.10 # cooking skill vs. meal difficulty
-        + allergy_score * 0.20 # allergy safety
-        + disliked_score * 0.10 # avoidance of disliked ingredients
+        coverage * 0.375         # TF-IDF weighted ingredient coverage
+        + budget_score * 0.375   # how well the cost fits the budget
+        + skill_score * 0.125    # cooking skill vs. meal difficulty
+        + disliked_score * 0.125 # avoidance of disliked ingredients
     )

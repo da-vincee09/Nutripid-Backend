@@ -11,6 +11,7 @@ def create_meal_plan_entry(
     meal_id: UUID,
     planned_date: date,
     meal_slot: str | None,
+    servings: int = 1,
 ) -> MealPlanEntry:
 
     entry = MealPlanEntry(
@@ -18,6 +19,7 @@ def create_meal_plan_entry(
         meal_id=meal_id,
         planned_date=planned_date,
         meal_slot=meal_slot,
+        servings=servings,
     )
 
     db.add(entry)
@@ -78,6 +80,7 @@ def update_meal_plan_entry(
     meal_id: UUID | None,
     planned_date: date | None,
     meal_slot: str | None,
+    servings: int | None = None,
 ) -> MealPlanEntry:
 
     if meal_id is not None:
@@ -88,6 +91,9 @@ def update_meal_plan_entry(
 
     if meal_slot is not None:
         entry.meal_slot = meal_slot
+
+    if servings is not None:
+        entry.servings = servings
 
     db.commit()
     db.refresh(entry)

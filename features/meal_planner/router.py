@@ -87,8 +87,10 @@ def get_meal_plan_entries(
         end_date,
     )
 
+    # A meal's cost is stored for one serving, so scale by the servings
+    # the user planned for each entry.
     estimated_cost_total = sum(
-        (entry.meal.estimated_cost for entry in entries),
+        (entry.meal.estimated_cost * entry.servings for entry in entries),
         Decimal("0"),
     ).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
 

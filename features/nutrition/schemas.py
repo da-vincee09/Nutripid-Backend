@@ -8,6 +8,8 @@ class NutritionAdequacyResponse(BaseModel):
     food_group_proportions: dict[str, float] | None
     food_group_adequate: bool | None
     nutritionally_adequate: bool | None
+    plate_caloric_adequacy: Literal["within", "below", "above", "unavailable"] = "unavailable"
+    plate_adequate: bool | None = None
     # True for staple meals (e.g. Garlic Fried Rice), which are not
     # judged as an ulam. Their verdicts are None and caloric_adequacy
     # is "unavailable". Defaults to False so older callers keep working.

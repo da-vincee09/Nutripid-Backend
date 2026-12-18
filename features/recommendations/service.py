@@ -98,7 +98,21 @@ def calculate_meal_coverage(
 
     for index, meal in enumerate(meals):
 
-        # 1. Affordability gate — hard requirement, independent of
+        meal_ingredients = [
+            ingredient.ingredient
+            for ingredient in meal.ingredients
+        ]
+
+        # 1. Allergen exclusion: hard rule, applied before any scoring.
+        #    A meal containing an allergen is never recommended, so
+        #    allergies are NOT a component of the hybrid score.
+        if calculate_allergy_score(
+            meal_ingredients,
+            allergy_ingredients,
+        ) == 0.0:
+            continue
+
+        # 2. Affordability gate: hard requirement, independent of
         #    pantry match. A meal the user can't afford is never
         #    recommended, no matter how well it adapts from pantry.
         is_affordable = float(meal.estimated_cost) <= float(profile.budget_per_meal)
@@ -106,7 +120,7 @@ def calculate_meal_coverage(
         if not is_affordable:
             continue
 
-        # 2. Determine pantry adaptation — no longer gates inclusion,
+        # 3. Determine pantry adaptation. It no longer gates inclusion,
         #    only informs tiering/display (see sort step below).
         adaptation = adapt_meal(
             db,
@@ -114,7 +128,7 @@ def calculate_meal_coverage(
             available_ingredients,
         )
 
-        # 3. Calculate effective ingredients after substitutions.
+        # 4. Calculate effective ingredients after substitutions.
         effective_ingredients = (
             get_effective_available_ingredients(
                 db,
@@ -123,7 +137,7 @@ def calculate_meal_coverage(
             )
         )
 
-        # 4. Calculate pantry ingredient coverage.
+        # 5. Calculate pantry ingredient coverage.
         coverage = (
             engine.calculate_weighted_ingredient_coverage(
                 index,
@@ -131,12 +145,7 @@ def calculate_meal_coverage(
             )
         )
 
-        meal_ingredients = [
-            ingredient.ingredient
-            for ingredient in meal.ingredients
-        ]
-
-        # 5. Calculate individual scores.
+        # 6. Calculate individual scores.
         budget_score = calculate_budget_score(
             float(meal.estimated_cost),
             float(profile.budget_per_meal),
@@ -147,11 +156,6 @@ def calculate_meal_coverage(
             meal.difficulty,
         )
 
-        allergy_score = calculate_allergy_score(
-            meal_ingredients,
-            allergy_ingredients,
-        )
-
         disliked_score = (
             calculate_disliked_ingredient_score(
                 meal_ingredients,
@@ -159,21 +163,16 @@ def calculate_meal_coverage(
             )
         )
 
-        # 6. Never recommend a meal containing an allergen —
-        #    hard filter, unchanged.
-        if allergy_score == 0.0:
-            continue
-
-        # 7. Calculate final hybrid score.
+        # 7. Calculate final hybrid score
+        #    (coverage 37.5%, budget 37.5%, skill 12.5%, dislikes 12.5%).
         hybrid_score = calculate_hybrid_score(
             float(coverage),
             budget_score,
             skill_score,
-            allergy_score,
             disliked_score,
         )
 
-        # 8. Nutritional adequacy — computed against this same
+        # 8. Nutritional adequacy, computed against this same
         #    profile, so the recommendation card can show a
         #    "nutritionally balanced" badge without a second call.
         nutrition = compute_nutritional_adequacy(db, meal, profile)
@@ -184,7 +183,6 @@ def calculate_meal_coverage(
                 "coverage": coverage,
                 "budget_score": budget_score,
                 "skill_score": skill_score,
-                "allergy_score": allergy_score,
                 "disliked_score": disliked_score,
                 "hybrid_score": hybrid_score,
                 "adaptation": adaptation,
@@ -201,7 +199,7 @@ def calculate_meal_coverage(
         )
     else:
         # Default "score" sort: tier good pantry match ("adapt")
-        # ahead of "fallback" — everything here is already affordable —
+        # ahead of "fallback" (everything here is already affordable),
         # then hybrid score breaks ties within each tier.
         recommendations.sort(
             key=lambda item: (

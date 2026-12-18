@@ -13,6 +13,10 @@ ulam rather than a full plate (see constants.py, "Ulam-only scoring").
 Staple Meals (e.g. Garlic Fried Rice) are not judged as an ulam: they
 report is_staple=True with no verdict, rather than a false "fail".
 
+A plate-level calorie check is reported alongside the ulam-only one:
+ulam + PLATE_STAPLE_KCAL (about 1.5 cups cooked rice) against the full
+per-meal band. The food-group check stays ulam-only in both views.
+
 Two-tier unavailability design: a meal whose ingredients can't be
 classified/measured at all has no proportions (None), and any None on
 either side makes nutritionally_adequate None rather than False.
@@ -26,10 +30,12 @@ from features.ingredients.models.ingredient import Ingredient
 
 from features.meals.models.meal import Meal
 from features.nutrition.constants import (
+    PLATE_STAPLE_KCAL,
     ULAM_FOOD_GROUP_TARGETS,
     convert_to_grams,
     get_daily_caloric_requirement,
     get_per_meal_bracket,
+    get_plate_bracket,
     is_staple_meal,
 )
 from features.nutrition.models.ingredient_food_group import IngredientFoodGroup
@@ -85,6 +91,33 @@ def compute_caloric_adequacy(meal: Meal, profile: Profile) -> str:
     if meal.calories < lower:
         return "below"
     if meal.calories > upper:
+        return "above"
+    return "within"
+
+
+def compute_plate_caloric_adequacy(meal: Meal, profile: Profile) -> str:
+    """
+    Same as compute_caloric_adequacy, but for a full plate: the ulam's
+    calories plus PLATE_STAPLE_KCAL (about 1.5 cups cooked rice),
+    compared against the full per-meal band.
+    """
+    if meal.calories is None:
+        return "unavailable"
+
+    requirement = get_daily_caloric_requirement(
+        profile.date_of_birth,
+        profile.sex,
+        profile.physical_activity_level,
+    )
+    if not requirement.is_ok:
+        return "unavailable"
+
+    lower, upper = get_plate_bracket(requirement.daily_kcal)
+    plate_kcal = meal.calories + PLATE_STAPLE_KCAL
+
+    if plate_kcal < lower:
+        return "below"
+    if plate_kcal > upper:
         return "above"
     return "within"
 
@@ -198,8 +231,10 @@ def compute_nutritional_adequacy(
     Combines the caloric and food-group assessments
     to determine whether a meal is nutritionally adequate.
 
-    Returns None if the assessment cannot be completed.
-    Staple meals are not evaluated using ulam criteria.
+    Returns both the ulam-only verdict (nutritionally_adequate) and the
+    plate-level verdict (plate_adequate). Either is None if its
+    assessment cannot be completed. Staple meals are not evaluated
+    using ulam criteria.
     """
 
     # Calculate the meal's Go, Grow, and Glow percentages
@@ -210,16 +245,21 @@ def compute_nutritional_adequacy(
     # Staple meals are not evaluated using ulam-specific criteria.
     if is_staple_meal(meal.name):
         return {
-            "caloric_adequacy": "unavailable", # No ulam calorie assessment
+            "caloric_adequacy": "unavailable",  # No ulam calorie assessment
             "food_group_proportions": food_group_proportions,  # Keep raw percentages
             "food_group_adequate": None,  # No ulam food-group assessment
-            "nutritionally_adequate": None, # No overall verdict
-            "is_staple": True, # Identifies the meal as a staple
+            "nutritionally_adequate": None,  # No overall verdict
+            "plate_caloric_adequacy": "unavailable",  # A staple is not an ulam plate
+            "plate_adequate": None,  # No plate-level verdict
+            "is_staple": True,  # Identifies the meal as a staple
         }
 
     # Check whether the meal's calories are within the user's
     # acceptable calorie range based on their profile.
     caloric_adequacy = compute_caloric_adequacy(meal, profile)
+
+    # Same check for the full plate (ulam + rice).
+    plate_caloric_adequacy = compute_plate_caloric_adequacy(meal, profile)
 
     # Check whether the meal's Grow and Glow proportions
     # meet the required ulam food-group targets.
@@ -236,11 +276,21 @@ def compute_nutritional_adequacy(
             caloric_adequacy == "within" and food_group_adequate
         )
 
-    # Return the individual assessments and the final verdict.
+    # Plate-level verdict: same food-group check, plate calories.
+    if plate_caloric_adequacy == "unavailable" or food_group_adequate is None:
+        plate_adequate = None
+    else:
+        plate_adequate = (
+            plate_caloric_adequacy == "within" and food_group_adequate
+        )
+
+    # Return the individual assessments and the final verdicts.
     return {
         "caloric_adequacy": caloric_adequacy,
         "food_group_proportions": food_group_proportions,
         "food_group_adequate": food_group_adequate,
         "nutritionally_adequate": nutritionally_adequate,
+        "plate_caloric_adequacy": plate_caloric_adequacy,
+        "plate_adequate": plate_adequate,
         "is_staple": False,
     }

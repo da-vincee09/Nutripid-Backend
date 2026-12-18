@@ -1,18 +1,34 @@
 """
-Week 8, Day 6 — Objective 4 evaluation harness.
+Objective 4c — Nutritional adequacy evaluation (Chapter 3 methodology).
 
-Builds a (age_bracket, sex, activity_level) x meal test-case matrix,
-runs the real nutritional adequacy computation for every combination,
-and reports the accuracy metric that goes into the thesis results
-chapter under Objective 4.
+Builds a (age bracket, sex, activity level) x meal test matrix (5 brackets x
+2 sexes x 3 activity levels = 30 profiles), runs the real nutritional
+adequacy computation for every combination, and reports the accuracy
+figures used in the results chapter.
 
-Scoring is ulam-only (see features/nutrition/constants.py): staple
-meals such as Garlic Fried Rice are reported as not applicable and are
-excluded from the accuracy denominator, and the breakdown below shows
-how much each criterion (calories vs. food groups) contributes.
+Two views are reported side by side:
+
+ULAM-ONLY (the app's original verdict). A case is adequate when the meal
+meets BOTH checks:
+  - calories within the +/-20% band around the profile's per-meal target
+    (PDRI energy scaled by activity level, divided by 3, x 0.67 because the
+    Go-food staple covers the other 33%), and
+  - Grow/Glow food-group proportions within the adapted Pinggang Pinoy bands.
+
+PLATE-LEVEL (ulam + about 1.5 cups cooked rice, PLATE_STAPLE_KCAL). A case
+is adequate when:
+  - ulam calories + PLATE_STAPLE_KCAL fall within the +/-20% band around the
+    FULL per-meal target (daily energy / 3, no 0.67 scaling), and
+  - the same ulam Grow/Glow food-group check passes.
+
+Meal calories are per 1 serving. Staple meals and meals with unclassifiable
+or unmeasurable ingredients are reported as not applicable and are excluded
+from the accuracy denominator (not counted as pass or fail).
 
 Run from the backend project root, inside the venv:
     python -m scripts.evaluate_nutrition_adequacy
+
+Writes: nutrition_evaluation_results.csv
 """
 
 import csv
@@ -23,6 +39,10 @@ from pathlib import Path
 
 from core.database import SessionLocal
 from features.meals.models.meal import Meal
+
+# Loads the Ingredient model (and its related models) so SQLAlchemy can link
+# the tables; without it the Meal query can fail with "failed to locate a name".
+from features.ingredients import repository as _load_ingredient_models  # noqa: F401
 from features.nutrition.service import compute_nutritional_adequacy
 
 
@@ -79,6 +99,10 @@ def build_test_profiles() -> list[EvalProfile]:
     return profiles
 
 
+def _pct(count: int, total: int) -> str:
+    return f"{count / total:.1%}" if total else "n/a"
+
+
 def run_evaluation():
     db = SessionLocal()
     try:
@@ -103,6 +127,10 @@ def run_evaluation():
                         "nutritionally_adequate": outcome[
                             "nutritionally_adequate"
                         ],
+                        "plate_caloric_adequacy": outcome[
+                            "plate_caloric_adequacy"
+                        ],
+                        "plate_adequate": outcome["plate_adequate"],
                     }
                 )
 
@@ -133,32 +161,64 @@ def run_evaluation():
         print(f"  Other not-evaluable cases: {other_unavailable}")
         print(f"Evaluable test cases: {len(evaluated)}")
         print()
+        print("── Ulam-only ──")
         print("Breakdown of evaluable cases:")
         for verdict in ("within", "below", "above"):
             count = calorie_counts.get(verdict, 0)
-            print(f"  Calories {verdict}: {count} ({count / len(evaluated):.1%})"
-                  if evaluated else f"  Calories {verdict}: 0")
-        if evaluated:
-            print(
-                f"  Food groups adequate: {food_group_pass} "
-                f"({food_group_pass / len(evaluated):.1%})"
-            )
+            print(f"  Calories {verdict}: {count} ({_pct(count, len(evaluated))})")
+        print(
+            f"  Food groups adequate: {food_group_pass} "
+            f"({_pct(food_group_pass, len(evaluated))})"
+        )
         print()
         print(f"Meeting both criteria: {len(adequate)}")
         print(f"Nutritional adequacy accuracy: {accuracy:.2%}")
 
+        # Plate-level view (ulam + rice). Same food-group check, so the
+        # food-group pass count is unchanged; only calories differ.
+        plate_evaluated = [
+            r for r in results if r["plate_adequate"] is not None
+        ]
+        plate_adequate = [
+            r for r in plate_evaluated if r["plate_adequate"] is True
+        ]
+        plate_accuracy = (
+            len(plate_adequate) / len(plate_evaluated)
+            if plate_evaluated
+            else 0.0
+        )
+        plate_calorie_counts = Counter(
+            r["plate_caloric_adequacy"] for r in plate_evaluated
+        )
+
+        print()
+        print("── Plate-level (ulam + ~1.5 cups cooked rice) ──")
+        print(f"Evaluable test cases: {len(plate_evaluated)}")
+        print("Breakdown of evaluable cases:")
+        for verdict in ("within", "below", "above"):
+            count = plate_calorie_counts.get(verdict, 0)
+            print(
+                f"  Plate calories {verdict}: {count} "
+                f"({_pct(count, len(plate_evaluated))})"
+            )
+        print()
+        print(f"Meeting both criteria: {len(plate_adequate)}")
+        print(f"Plate-level adequacy accuracy: {plate_accuracy:.2%}")
+
         # Per-meal view: how many of the evaluable profiles each meal
         # is adequate for. Food-group verdict is identical across
         # profiles, so differences between profiles come from calories.
-        per_meal = defaultdict(lambda: [0, 0])  # meal -> [adequate, evaluable]
+        per_meal = defaultdict(lambda: [0, 0, 0])  # meal -> [ulam ok, plate ok, evaluable]
         for r in evaluated:
-            per_meal[r["meal"]][1] += 1
+            per_meal[r["meal"]][2] += 1
             if r["nutritionally_adequate"] is True:
                 per_meal[r["meal"]][0] += 1
+            if r["plate_adequate"] is True:
+                per_meal[r["meal"]][1] += 1
         print()
-        print("Per-meal adequacy (adequate profiles / evaluable profiles):")
-        for meal_name, (ok, total) in sorted(per_meal.items()):
-            print(f"  {meal_name}: {ok}/{total}")
+        print("Per-meal adequacy (ulam-only / plate-level, out of evaluable profiles):")
+        for meal_name, (ulam_ok, plate_ok, total) in sorted(per_meal.items()):
+            print(f"  {meal_name}: ulam {ulam_ok}/{total} | plate {plate_ok}/{total}")
 
         output_path = Path("nutrition_evaluation_results.csv")
         with output_path.open("w", newline="", encoding="utf-8") as f:
@@ -173,6 +233,8 @@ def run_evaluation():
                     "food_group_proportions",
                     "food_group_adequate",
                     "nutritionally_adequate",
+                    "plate_caloric_adequacy",
+                    "plate_adequate",
                 ],
             )
             writer.writeheader()

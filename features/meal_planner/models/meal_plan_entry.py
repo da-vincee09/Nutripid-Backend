@@ -53,6 +53,14 @@ class MealPlanEntry(Base):
         nullable=True,
     )
 
+    # How many servings the user plans to make. The meal's own amounts and
+    # cost are stored for one serving, so scaling is a multiplication.
+    servings: Mapped[int] = mapped_column(
+        nullable=False,
+        default=1,
+        server_default="1",
+    )
+
     created_at: Mapped[datetime] = mapped_column(
         DateTime(timezone=True),
         server_default=func.now(),

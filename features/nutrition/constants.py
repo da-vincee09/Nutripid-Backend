@@ -270,6 +270,21 @@ def get_per_meal_bracket(daily_kcal: int) -> tuple[float, float]:
     return float(lower), float(upper)
 
 
+# ── Plate-level scoring ────────────────────────────────────────────────
+# A plate = one ulam + a standard serving of cooked rice. 1.5 cups cooked
+# white rice is roughly 300 kcal (about 205 kcal per cup). App-specific
+# assumption, not an official figure: document it in the methodology.
+PLATE_STAPLE_KCAL = 300
+
+
+def get_plate_bracket(daily_kcal: int) -> tuple[float, float]:
+    """(lower, upper) kcal bounds for a full plate (ulam + rice)."""
+    target = Decimal(daily_kcal) / MEALS_PER_DAY
+    lower = target * (Decimal("1") - PER_MEAL_TOLERANCE)
+    upper = target * (Decimal("1") + PER_MEAL_TOLERANCE)
+    return float(lower), float(upper)
+
+
 # ── Ingredient -> gram conversion (Week 8, Part 2 open decision) ──────
 # Only needed for ingredients classified go/grow/glow (see
 # ingredient_food_groups) AND not already stored in g/kg. Ingredients

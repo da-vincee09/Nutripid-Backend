@@ -51,12 +51,14 @@ def aggregate_required_ingredients(
                 unit,
             )
 
+            # Meal quantities are stored for one serving; scale them by
+            # the servings planned for this entry.
             required[key] = (
                 required.get(
                     key,
                     Decimal("0"),
                 )
-                + ingredient.quantity
+                + ingredient.quantity * entry.servings
             )
 
     return required

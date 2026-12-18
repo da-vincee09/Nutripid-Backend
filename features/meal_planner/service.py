@@ -43,6 +43,7 @@ def create_meal_plan_entry(
         entry_data.meal_id,
         entry_data.planned_date,
         entry_data.meal_slot,
+        servings=entry_data.servings,
     )
 
 
@@ -123,6 +124,7 @@ def update_meal_plan_entry(
     meal_id = update_data.get("meal_id")
     planned_date = update_data.get("planned_date")
     meal_slot = update_data.get("meal_slot")
+    servings = update_data.get("servings")
 
     return repository.update_meal_plan_entry(
         db,
@@ -130,6 +132,7 @@ def update_meal_plan_entry(
         meal_id,
         planned_date,
         meal_slot,
+        servings,
     )
 
 

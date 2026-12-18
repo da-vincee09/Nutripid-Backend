@@ -66,17 +66,24 @@ def get_savings_summary(
 
     cost_by_day: dict[date, Decimal] = defaultdict(lambda: Decimal("0"))
     count_by_day: dict[date, int] = defaultdict(int)
+    servings_by_day: dict[date, int] = defaultdict(int)
 
     for entry in entries:
-        cost_by_day[entry.planned_date] += Decimal(str(entry.meal.estimated_cost))
+        # The meal's cost is for one serving; the budget is per serving too,
+        # so both scale with the servings the user planned.
+        cost_by_day[entry.planned_date] += (
+            Decimal(str(entry.meal.estimated_cost)) * entry.servings
+        )
         count_by_day[entry.planned_date] += 1
+        servings_by_day[entry.planned_date] += entry.servings
 
     daily: list[DailySavings] = []
     for offset in range(total_days):
         day = start_date + timedelta(days=offset)
         meals = count_by_day.get(day, 0)
+        servings = servings_by_day.get(day, 0)
         cost = cost_by_day.get(day, Decimal("0"))
-        budget = budget_per_meal * meals
+        budget = budget_per_meal * servings
 
         daily.append(
             DailySavings(
@@ -89,8 +96,9 @@ def get_savings_summary(
         )
 
     planned_meals = len(entries)
+    total_servings = sum(servings_by_day.values())
     cost_total = sum(cost_by_day.values(), Decimal("0"))
-    budget_total = budget_per_meal * planned_meals
+    budget_total = budget_per_meal * total_servings
     total_savings = budget_total - cost_total
 
     savings_percent = (
@@ -99,7 +107,8 @@ def get_savings_summary(
 
     projection = None
     if planned_meals >= MIN_MEALS_FOR_PROJECTION:
-        avg_saving = total_savings / planned_meals
+        # Saving per serving, projected over one serving for every slot.
+        avg_saving = total_savings / total_servings
         projected_meals = MEALS_PER_DAY * total_days
         projection = SavingsProjection(
             days=total_days,
