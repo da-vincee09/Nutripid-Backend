@@ -1,8 +1,10 @@
 from uuid import UUID
 from datetime import date, datetime
-from decimal import Decimal, ROUND_HALF_UP
+from decimal import Decimal
 
 from pydantic import BaseModel, ConfigDict, Field, computed_field
+
+from features.meals.pricing import cost_for_servings
 
 MAX_SERVINGS = 20
 
@@ -10,7 +12,8 @@ MAX_SERVINGS = 20
 class MealPlanMealSummary(BaseModel):
     id: UUID
     name: str
-    estimated_cost: Decimal  # cost for ONE serving
+    estimated_cost: Decimal  # cost to buy, for ONE serving
+    cost_of_food_used: Decimal | None = None  # food used, for ONE serving
     image_url: str | None
 
     model_config = ConfigDict(
@@ -65,10 +68,10 @@ class MealPlanEntryResponse(BaseModel):
     @computed_field
     @property
     def estimated_cost(self) -> Decimal:
-        # The meal's cost is stored for one serving.
-        return (self.meal.estimated_cost * self.servings).quantize(
-            Decimal("0.01"),
-            rounding=ROUND_HALF_UP,
+        return cost_for_servings(
+            self.meal.estimated_cost,
+            self.meal.cost_of_food_used,
+            self.servings,
         )
 
 

@@ -29,6 +29,7 @@ def create_meal(
         description=meal_data.description,
         image_url=meal_data.image_url,
         estimated_cost=meal_data.estimated_cost,
+        cost_of_food_used=meal_data.cost_of_food_used,
         cooking_time=meal_data.cooking_time,
         difficulty=meal_data.difficulty,
         servings=meal_data.servings,
@@ -84,6 +85,7 @@ def create_meal_instruction(
     db.refresh(meal_instruction)
 
     return meal_instruction
+
 
 def get_meals(
     db: Session,
@@ -184,7 +186,7 @@ def delete_meal(
     db.commit()
 
 
-NULLABLE_MEAL_FIELDS = {"description", "image_url", "calories"}
+NULLABLE_MEAL_FIELDS = {"description", "image_url", "calories", "cost_of_food_used"}
 
 
 def find_ingredient_by_name(db: Session, name: str) -> Ingredient | None:
@@ -215,6 +217,7 @@ def create_meal_full(
         description=data.description,
         image_url=data.image_url,
         estimated_cost=data.estimated_cost,
+        cost_of_food_used=data.cost_of_food_used,
         cooking_time=data.cooking_time,
         difficulty=data.difficulty.value,
         servings=data.servings,

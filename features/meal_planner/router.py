@@ -23,7 +23,7 @@ from features.meal_planner.schemas import (
 )
 
 from features.profiles import service as profile_service
-
+from features.meals.pricing import cost_for_servings
 
 router = APIRouter(
     prefix="/meal-planner",
@@ -90,7 +90,14 @@ def get_meal_plan_entries(
     # A meal's cost is stored for one serving, so scale by the servings
     # the user planned for each entry.
     estimated_cost_total = sum(
-        (entry.meal.estimated_cost * entry.servings for entry in entries),
+        (
+            cost_for_servings(
+                entry.meal.estimated_cost,
+                entry.meal.cost_of_food_used,
+                entry.servings,
+            )
+            for entry in entries
+        ),
         Decimal("0"),
     ).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
 

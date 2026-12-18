@@ -49,6 +49,13 @@ class Meal(Base):
         nullable=False,
     )
 
+    # Cost of the food actually used for ONE serving. estimated_cost above
+    # is the cost to buy (whole packs).
+    cost_of_food_used: Mapped[Decimal | None] = mapped_column(
+        Numeric(10, 2),
+        nullable=True,
+    )
+
     cooking_time: Mapped[int] = mapped_column(
         nullable=False,
     )

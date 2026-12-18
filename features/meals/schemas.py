@@ -65,6 +65,11 @@ class MealCreate(BaseModel):
         gt=0,
     )
 
+    cost_of_food_used: Decimal | None = Field(
+        default=None,
+        gt=0,
+    )
+
     cooking_time: int = Field(
         gt=0,
     )
@@ -104,6 +109,11 @@ class MealUpdate(BaseModel):
         gt=0,
     )
 
+    cost_of_food_used: Decimal | None = Field(
+        default=None,
+        gt=0,
+    )
+
     cooking_time: int | None = Field(
         default=None,
         gt=0,
@@ -137,6 +147,7 @@ class MealResponse(BaseModel):
     description: str | None
     image_url: str | None
     estimated_cost: Decimal
+    cost_of_food_used: Decimal | None = None
     cooking_time: int
     difficulty: MealDifficulty
     servings: int

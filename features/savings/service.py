@@ -16,6 +16,7 @@ from features.savings.schemas import (
     SavingsSummary,
     SavingsVerdict,
 )
+from features.meals.pricing import cost_for_servings
 
 MEALS_PER_DAY = len(MEAL_SLOT_CUTOFFS)  # breakfast, lunch, dinner = 3
 ON_BUDGET_MARGIN = Decimal("0.05")  # +/-5% of the budget counts as on budget
@@ -69,10 +70,12 @@ def get_savings_summary(
     servings_by_day: dict[date, int] = defaultdict(int)
 
     for entry in entries:
-        # The meal's cost is for one serving; the budget is per serving too,
-        # so both scale with the servings the user planned.
-        cost_by_day[entry.planned_date] += (
-            Decimal(str(entry.meal.estimated_cost)) * entry.servings
+        # Cost uses the servings formula (see features/meals/pricing.py);
+        # the budget is per serving, so it scales with the servings planned.
+        cost_by_day[entry.planned_date] += cost_for_servings(
+            entry.meal.estimated_cost,
+            entry.meal.cost_of_food_used,
+            entry.servings,
         )
         count_by_day[entry.planned_date] += 1
         servings_by_day[entry.planned_date] += entry.servings
