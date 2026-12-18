@@ -27,7 +27,6 @@ class RecommendationResponse(BaseModel):
 
     budget_score: float
     skill_score: float
-    allergy_score: float
     disliked_score: float
 
     hybrid_score: float
