@@ -14,6 +14,8 @@ from features.admin.router import router as admin_router
 from features.meals.admin_router import router as meal_admin_router
 from features.ingredients.admin_router import router as ingredient_admin_router
 from features.ingredients.router import router as ingredient_router
+from features.recipe_suggestions.router import router as recipe_suggestion_router
+from features.recipe_suggestions.admin_router import router as recipe_suggestion_admin_router
 
 api_router = APIRouter()
 
@@ -72,4 +74,12 @@ api_router.include_router(
 
 api_router.include_router(
     ingredient_router,
+)
+
+api_router.include_router(
+    recipe_suggestion_router,
+)
+
+api_router.include_router(
+    recipe_suggestion_admin_router,
 )

@@ -11,6 +11,13 @@ class Settings(BaseSettings):
     SUPABASE_URL: str
     SUPABASE_SERVICE_ROLE_KEY: str
 
+    # Optional email alert (leave empty to disable)
+    SMTP_HOST: str = "smtp.gmail.com"
+    SMTP_PORT: int = 587
+    SMTP_USER: str = ""
+    SMTP_PASSWORD: str = ""
+    NOTIFY_EMAIL: str = "nutripid.org@gmail.com"
+
     # Comma-separated list of browser origins allowed to call the API.
     CORS_ORIGINS: str = "http://localhost:5173"
 

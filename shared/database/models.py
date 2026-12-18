@@ -5,6 +5,7 @@ from features.recommendations.models import IngredientSubstitution
 from features.meal_planner.models import MealPlanEntry
 from features.favorites.models import Favorite
 from features.nutrition.models import IngredientFoodGroup
+from features.recipe_suggestions.models import RecipeSuggestion
 
 __all__ = [
     "Profile",
@@ -14,4 +15,5 @@ __all__ = [
     "MealPlanEntry",
     "Favorite",
     "IngredientFoodGroup",
+    "RecipeSuggestion",
 ]
