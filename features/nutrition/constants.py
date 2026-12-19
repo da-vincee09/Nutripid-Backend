@@ -285,6 +285,27 @@ def get_plate_bracket(daily_kcal: int) -> tuple[float, float]:
     return float(lower), float(upper)
 
 
+# ── Portion scaling (Phase 2) ──────────────────────────────────────────
+# Instead of one fixed plate, the app recommends a portion: 1 to 2 servings
+# of the dish and 1 to 3 cups of cooked rice in half-cup steps. About 200
+# kcal per cup of cooked white rice (so 1.5 cups = PLATE_STAPLE_KCAL = 300).
+# App-specific caps, not official figures: document them in the methodology.
+# Decide these BEFORE looking at results; do not tune them afterwards.
+RICE_KCAL_PER_CUP = Decimal("200")
+RICE_CUP_OPTIONS: tuple[Decimal, ...] = (
+    Decimal("1"),
+    Decimal("1.5"),
+    Decimal("2"),
+    Decimal("2.5"),
+    Decimal("3"),
+)
+PORTION_SERVING_OPTIONS: tuple[int, ...] = (1, 2)
+
+# Plate must land within +/-10 % of the per-meal target (daily kcal / 3).
+# +/-20 % is always reported alongside as the sensitivity check.
+PORTION_TOLERANCE = Decimal("0.10")
+PORTION_TOLERANCE_SENSITIVITY = Decimal("0.20")
+
 # ── Ingredient -> gram conversion (Week 8, Part 2 open decision) ──────
 # Only needed for ingredients classified go/grow/glow (see
 # ingredient_food_groups) AND not already stored in g/kg. Ingredients

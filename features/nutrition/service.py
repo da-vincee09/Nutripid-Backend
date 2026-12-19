@@ -44,6 +44,10 @@ from features.nutrition.constants import (
     get_per_meal_bracket,
     get_plate_bracket,
     is_staple_meal,
+    PORTION_SERVING_OPTIONS,
+    PORTION_TOLERANCE,
+    RICE_CUP_OPTIONS,
+    RICE_KCAL_PER_CUP,
 )
 from features.nutrition.models.ingredient_food_group import IngredientFoodGroup
 from features.profiles.models.profile import Profile
@@ -67,6 +71,76 @@ def compute_plate_kcal_range(meal: Meal, profile: Profile):
 
     lower, upper = get_plate_bracket(requirement.daily_kcal)
     return float(meal.calories + PLATE_STAPLE_KCAL), lower, upper
+
+
+def compute_recommended_portion(
+    meal: Meal,
+    profile: Profile,
+    tolerance: Decimal = PORTION_TOLERANCE,
+) -> dict | None:
+    """
+    Recommended portion for one dish: how many servings of the dish and
+    how many cups of cooked rice put the plate inside the per-meal
+    calorie band (daily requirement / 3, +/- tolerance).
+
+    Among portions that fit, the smallest number of servings wins, then
+    the plate closest to the target. If no allowed portion fits (a very
+    light dish for a high requirement), the closest one is returned with
+    caloric_adequacy "below" or "above" rather than a made-up fit.
+    Returns None when the profile or the meal's calories are unavailable.
+    """
+    if meal.calories is None:
+        return None
+
+    requirement = get_daily_caloric_requirement(
+        profile.date_of_birth,
+        profile.sex,
+        profile.physical_activity_level,
+    )
+    if not requirement.is_ok:
+        return None
+
+    target = Decimal(requirement.daily_kcal) / MEALS_PER_DAY
+    lower = target * (Decimal("1") - tolerance)
+    upper = target * (Decimal("1") + tolerance)
+
+    # (servings, rice cups, plate kcal) for every allowed portion
+    options = [
+        (
+            servings,
+            cups,
+            Decimal(meal.calories) * servings + cups * RICE_KCAL_PER_CUP,
+        )
+        for servings in PORTION_SERVING_OPTIONS
+        for cups in RICE_CUP_OPTIONS
+    ]
+
+    fitting = [o for o in options if lower <= o[2] <= upper]
+
+    if fitting:
+        servings, cups, plate_kcal = min(
+            fitting, key=lambda o: (o[0], abs(o[2] - target))
+        )
+    else:
+        servings, cups, plate_kcal = min(
+            options, key=lambda o: (abs(o[2] - target), o[0])
+        )
+
+    if plate_kcal < lower:
+        status = "below"
+    elif plate_kcal > upper:
+        status = "above"
+    else:
+        status = "within"
+
+    return {
+        "servings": servings,
+        "rice_cups": float(cups),
+        "plate_kcal": float(plate_kcal),
+        "plate_kcal_min": float(lower),
+        "plate_kcal_max": float(upper),
+        "caloric_adequacy": status,
+    }
 
 
 def get_ingredient_food_group_map(db: Session, refresh: bool = False) -> dict[str, str]:
@@ -402,6 +476,16 @@ def compute_nutritional_adequacy(
     plate_range = compute_plate_kcal_range(meal, profile)
     plate_kcal, plate_min, plate_max = plate_range or (None, None, None)
 
+        # Recommended portion (servings + rice cups) and its verdict.
+    portion = compute_recommended_portion(meal, profile) or {}
+
+    if not portion or food_group_adequate is None:
+        portion_adequate = None
+    else:
+        portion_adequate = (
+            portion["caloric_adequacy"] == "within" and food_group_adequate
+        )
+
     # Return the individual assessments and the final verdicts.
     return {
         "caloric_adequacy": caloric_adequacy,
@@ -415,6 +499,13 @@ def compute_nutritional_adequacy(
         "plate_kcal_max": plate_max,
         "is_staple": False,
         "suggested_addons": suggested_addons,
+        "recommended_servings": portion.get("servings"),
+        "recommended_rice_cups": portion.get("rice_cups"),
+        "portion_plate_kcal": portion.get("plate_kcal"),
+        "portion_plate_kcal_min": portion.get("plate_kcal_min"),
+        "portion_plate_kcal_max": portion.get("plate_kcal_max"),
+        "portion_caloric_adequacy": portion.get("caloric_adequacy", "unavailable"),
+        "portion_adequate": portion_adequate,
     }
 
 
