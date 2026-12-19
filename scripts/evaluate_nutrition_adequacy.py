@@ -1,5 +1,5 @@
 """
-Objective 4c — Nutritional adequacy evaluation (Chapter 3 methodology).
+Objective 4c: Nutritional adequacy evaluation (Chapter 3 methodology).
 
 Builds a (age bracket, sex, activity level) x meal test matrix (5 brackets x
 2 sexes x 3 activity levels = 30 profiles), runs the real nutritional
@@ -21,17 +21,26 @@ is adequate when:
     FULL per-meal target (daily energy / 3, no 0.67 scaling), and
   - the same ulam Grow/Glow food-group check passes.
 
+Two ingredient modes:
+  - default: every ingredient counts, including optional add-ons
+    ("as recommended" view).
+  - --base: required ingredients only, optional add-ons are left out
+    ("base" view).
+
 Meal calories are per 1 serving. Staple meals and meals with unclassifiable
 or unmeasurable ingredients are reported as not applicable and are excluded
 from the accuracy denominator (not counted as pass or fail).
 
 Run from the backend project root, inside the venv:
     python -m scripts.evaluate_nutrition_adequacy
+    python -m scripts.evaluate_nutrition_adequacy --base
 
-Writes: nutrition_evaluation_results.csv
+Writes: nutrition_evaluation_results.csv        (default mode)
+        nutrition_evaluation_results_base.csv   (--base mode)
 """
 
 import csv
+import sys
 from collections import Counter, defaultdict
 from dataclasses import dataclass
 from datetime import date
@@ -51,7 +60,7 @@ class EvalProfile:
     """
     Minimal stand-in for a Profile row. compute_caloric_adequacy only
     reads date_of_birth/sex/physical_activity_level, so a lightweight
-    object is enough — no need to persist real Profile rows for this.
+    object is enough. There is no need to persist real Profile rows.
     """
     label: str  # human-readable, for the CSV/report
     date_of_birth: date
@@ -60,7 +69,7 @@ class EvalProfile:
 
 
 # Representative age used per PDRI bracket (roughly bracket midpoint).
-# The exact day-of-birth doesn't matter — only that calculate_age()
+# The exact day-of-birth doesn't matter, only that calculate_age()
 # lands back in the intended bracket.
 _AGE_BRACKET_REPRESENTATIVE_AGE = {
     "19-29": 24,
@@ -104,15 +113,28 @@ def _pct(count: int, total: int) -> str:
 
 
 def run_evaluation():
+    # Base view = required ingredients only (run with --base).
+    include_optional = "--base" not in sys.argv
+    mode_label = (
+        "WITH add-ons (all ingredients count)"
+        if include_optional
+        else "BASE (required ingredients only)"
+    )
+
     db = SessionLocal()
     try:
         meals = db.query(Meal).order_by(Meal.name).all()
         profiles = build_test_profiles()
 
+        print(f"Mode: {mode_label}")
+        print()
+
         results = []
         for profile in profiles:
             for meal in meals:
-                outcome = compute_nutritional_adequacy(db, meal, profile)
+                outcome = compute_nutritional_adequacy(
+                    db, meal, profile, include_optional=include_optional
+                )
                 results.append(
                     {
                         "profile": profile.label,
@@ -135,9 +157,9 @@ def run_evaluation():
                 )
 
         # Only test cases with a determinate answer count toward the
-        # denominator — a case that's structurally "unavailable"
-        # (a staple meal, or an unclassifiable meal) isn't a pass or a
-        # fail, it's not evaluable, so it's excluded rather than
+        # denominator. A case that is structurally "unavailable"
+        # (a staple meal, or an unclassifiable meal) is not a pass or a
+        # fail, it is not evaluable, so it is excluded rather than
         # silently counted against the accuracy figure either way.
         staples = [r for r in results if r["is_staple"]]
         evaluated = [
@@ -206,7 +228,7 @@ def run_evaluation():
         print(f"Plate-level adequacy accuracy: {plate_accuracy:.2%}")
 
         # Per-meal view: how many of the evaluable profiles each meal
-        # is adequate for. Food-group verdict is identical across
+        # is adequate for. The food-group verdict is identical across
         # profiles, so differences between profiles come from calories.
         per_meal = defaultdict(lambda: [0, 0, 0])  # meal -> [ulam ok, plate ok, evaluable]
         for r in evaluated:
@@ -220,7 +242,11 @@ def run_evaluation():
         for meal_name, (ulam_ok, plate_ok, total) in sorted(per_meal.items()):
             print(f"  {meal_name}: ulam {ulam_ok}/{total} | plate {plate_ok}/{total}")
 
-        output_path = Path("nutrition_evaluation_results.csv")
+        output_path = Path(
+            "nutrition_evaluation_results.csv"
+            if include_optional
+            else "nutrition_evaluation_results_base.csv"
+        )
         with output_path.open("w", newline="", encoding="utf-8") as f:
             writer = csv.DictWriter(
                 f,

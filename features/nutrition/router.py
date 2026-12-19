@@ -43,6 +43,8 @@ def get_meal_nutrition_adequacy(
             detail="Profile not found",
         )
 
-    result = compute_nutritional_adequacy(db, meal, profile)
+    result = compute_nutritional_adequacy(
+        db, meal, profile, include_optional=False
+    )
 
     return result

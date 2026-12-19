@@ -1,6 +1,12 @@
 from typing import Literal
 
-from pydantic import BaseModel
+from pydantic import BaseModel, Field
+
+
+class SuggestedAddonResponse(BaseModel):
+    ingredient: str
+    quantity: float
+    unit: str
 
 
 class NutritionAdequacyResponse(BaseModel):
@@ -17,3 +23,6 @@ class NutritionAdequacyResponse(BaseModel):
     # judged as an ulam. Their verdicts are None and caloric_adequacy
     # is "unavailable". Defaults to False so older callers keep working.
     is_staple: bool = False
+    # Optional ingredients that would balance a dish that fails the
+    # food-group check without them, e.g. [{"ingredient": "Egg", ...}].
+    suggested_addons: list[SuggestedAddonResponse] = Field(default_factory=list)

@@ -146,11 +146,38 @@ def compute_plate_caloric_adequacy(meal: Meal, profile: Profile) -> str:
     return "within"
 
 
-def compute_food_group_grams(db: Session, meal: Meal) -> dict[str, Decimal]:
+def _ingredient_group_and_grams(
+    food_group_map: dict[str, str],
+    ingredient,
+) -> tuple[str, Decimal] | None:
+    """(food group, grams) for one meal ingredient, or None if it is
+    unclassified, "other", or has no gram conversion."""
+    group = food_group_map.get(ingredient.ingredient.strip().lower())
+
+    if group not in ("go", "grow", "glow"):
+        return None
+
+    grams = convert_to_grams(
+        ingredient.ingredient,
+        ingredient.unit,
+        ingredient.quantity,
+    )
+
+    if grams is None:
+        return None
+
+    return group, grams
+
+
+def compute_food_group_grams(
+    db: Session,
+    meal: Meal,
+    include_optional: bool = True,
+) -> dict[str, Decimal]:
     """
     Grams per food group (go/grow/glow) for one meal. Ingredients that
-    are unclassified, "other", or have no gram conversion are left out,
-    exactly as before.
+    are unclassified, "other", or have no gram conversion are left out.
+    include_optional=False gives the base view (required ingredients only).
     """
     food_group_map = get_ingredient_food_group_map(db)
 
@@ -161,28 +188,14 @@ def compute_food_group_grams(db: Session, meal: Meal) -> dict[str, Decimal]:
     }
 
     for ingredient in meal.ingredients:
-        name_key = ingredient.ingredient.strip().lower()
-        group = food_group_map.get(name_key)
-
-        # Unclassified ingredient (no ingredient_food_groups entry),
-        # explicitly "other" (condiment/spice/fat), or any value that is
-        # not one of go/grow/glow — excluded from the denominator,
-        # per Week 8 Part 2. The last check keeps a bad value in the
-        # database from crashing the endpoint.
-        if group is None or group not in grams_by_group:
+        if ingredient.is_optional and not include_optional:
             continue
 
-        grams = convert_to_grams(
-            ingredient.ingredient,
-            ingredient.unit,
-            ingredient.quantity,
-        )
-
-        # No known gram conversion for this (ingredient, unit) pair —
-        # excluded from this meal's proportions rather than guessed.
-        if grams is None:
+        item = _ingredient_group_and_grams(food_group_map, ingredient)
+        if item is None:
             continue
 
+        group, grams = item
         grams_by_group[group] += grams
 
     return grams_by_group
@@ -206,18 +219,15 @@ def proportions_from_grams(
 def compute_food_group_proportions(
     db: Session,
     meal: Meal,
+    include_optional: bool = True,
 ) -> dict[str, float] | None:
     """
     Returns {"go": %, "grow": %, "glow": %} by ingredient quantity
-    (grams), or None if the meal has no ingredients whose mass could
-    be classified and measured at all (whole-meal "unclassifiable"
-    fallback — see module docstring above for the two-tier design).
-
-    These are the meal's raw shares across all three groups. The
-    ulam-only verdict is derived from them in
-    compute_food_group_adequate().
+    (grams), or None if no ingredient mass could be classified.
     """
-    return proportions_from_grams(compute_food_group_grams(db, meal))
+    return proportions_from_grams(
+        compute_food_group_grams(db, meal, include_optional)
+    )
 
 
 def compute_food_group_adequate(
@@ -262,10 +272,65 @@ def compute_food_group_adequate(
     return True
 
 
+def compute_suggested_addons(
+    db: Session,
+    meal: Meal,
+    food_group_adequate: bool | None,
+) -> list[dict]:
+    """
+    Optional ingredients that would fix a dish failing the food-group
+    check in the base view (required ingredients only).
+
+    Returns [] when the dish already passes, can't be assessed, has no
+    usable optional ingredients, or would still fail with all of them.
+    Prefers a single add-on (e.g. 1 egg); if no single one is enough,
+    returns all of the dish's usable add-ons together.
+    """
+    if food_group_adequate is not False:
+        return []
+
+    food_group_map = get_ingredient_food_group_map(db)
+    base_grams = compute_food_group_grams(db, meal, include_optional=False)
+
+    # (ingredient, food group, grams) for every optional ingredient we can measure
+    candidates = []
+    for ingredient in meal.ingredients:
+        if not ingredient.is_optional:
+            continue
+        item = _ingredient_group_and_grams(food_group_map, ingredient)
+        if item is not None:
+            candidates.append((ingredient, *item))
+
+    def passes(extras) -> bool:
+        grams = dict(base_grams)
+        for _, group, extra_grams in extras:
+            grams[group] += extra_grams
+        return compute_food_group_adequate(proportions_from_grams(grams)) is True
+
+    single = next((c for c in candidates if passes([c])), None)
+
+    if single is not None:
+        picked = [single]
+    elif candidates and passes(candidates):
+        picked = candidates
+    else:
+        picked = []
+
+    return [
+        {
+            "ingredient": ingredient.ingredient,
+            "quantity": float(ingredient.quantity),
+            "unit": ingredient.unit,
+        }
+        for ingredient, _, _ in picked
+    ]
+
+
 def compute_nutritional_adequacy(
     db: Session,
     meal: Meal,
     profile: Profile,
+    include_optional: bool = True,
 ) -> dict:
     """
     Combines the caloric and food-group assessments
@@ -279,7 +344,9 @@ def compute_nutritional_adequacy(
 
     # Calculate the meal's Go, Grow, and Glow percentages
     # based on the weights of its ingredients.
-    food_group_proportions = compute_food_group_proportions(db, meal)
+    food_group_proportions = compute_food_group_proportions(
+        db, meal, include_optional=include_optional
+    )
 
     # Check if the meal is a staple food, such as garlic fried rice.
     # Staple meals are not evaluated using ulam-specific criteria.
@@ -324,6 +391,14 @@ def compute_nutritional_adequacy(
             plate_caloric_adequacy == "within" and food_group_adequate
         )
 
+    # Optional ingredients that would fix a failing food-group check.
+    # Only meaningful in the base view; with add-ons counted, there is
+    # nothing left to suggest.
+    suggested_addons = (
+        []
+        if include_optional
+        else compute_suggested_addons(db, meal, food_group_adequate)
+    )
     plate_range = compute_plate_kcal_range(meal, profile)
     plate_kcal, plate_min, plate_max = plate_range or (None, None, None)
 
@@ -339,6 +414,7 @@ def compute_nutritional_adequacy(
         "plate_kcal_min": plate_min,
         "plate_kcal_max": plate_max,
         "is_staple": False,
+        "suggested_addons": suggested_addons,
     }
 
 

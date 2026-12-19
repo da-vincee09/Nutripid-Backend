@@ -1,0 +1,1201 @@
+profile,meal,meal_calories,is_staple,caloric_adequacy,food_group_proportions,food_group_adequate,nutritionally_adequate,plate_caloric_adequacy,plate_adequate
+male-19-29-sedentary,Adobong Kangkong,128,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-19-29-sedentary,Adobong Sitaw,111,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-19-29-sedentary,Adobong Talong,79,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-19-29-sedentary,Arroz Caldo,410,False,within,"{'go': 39.3, 'grow': 50.0, 'glow': 10.7}",False,False,within,False
+male-19-29-sedentary,Chicken Adobo sa Sukang Iloko,308,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,within,False
+male-19-29-sedentary,Chicken Afritada,340,False,below,"{'go': 23.5, 'grow': 39.2, 'glow': 37.3}",False,False,within,False
+male-19-29-sedentary,Chicken Curry,466,False,within,"{'go': 28.6, 'grow': 47.6, 'glow': 23.8}",False,False,within,False
+male-19-29-sedentary,Chicken Inasal-style Ilocano Marinade,311,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,within,False
+male-19-29-sedentary,Chicken Sotanghon Soup,345,False,below,"{'go': 17.1, 'grow': 34.1, 'glow': 48.8}",False,False,within,False
+male-19-29-sedentary,Chicken Tinola sa Sayote,347,False,below,"{'go': 0.0, 'grow': 56.1, 'glow': 43.9}",False,False,within,False
+male-19-29-sedentary,Dinengdeng,178,False,below,"{'go': 0.0, 'grow': 30.8, 'glow': 69.2}",True,False,below,False
+male-19-29-sedentary,Ginataang Kalabasa at Sitaw,253,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-19-29-sedentary,Ginataang Langka,293,False,below,"{'go': 0.0, 'grow': 6.7, 'glow': 93.3}",False,False,within,False
+male-19-29-sedentary,Ginataang Monggo with Malunggay,356,False,below,"{'go': 0.0, 'grow': 39.1, 'glow': 60.9}",True,False,within,True
+male-19-29-sedentary,Ginataang Tilapia,288,False,below,"{'go': 0.0, 'grow': 88.9, 'glow': 11.1}",False,False,within,False
+male-19-29-sedentary,Ginisang Ampalaya with Egg,195,False,below,"{'go': 0.0, 'grow': 25.6, 'glow': 74.4}",True,False,below,False
+male-19-29-sedentary,Ginisang Buridibud,122,False,below,"{'go': 50.0, 'grow': 0.0, 'glow': 50.0}",False,False,below,False
+male-19-29-sedentary,Ginisang Corned Beef with Potato,252,False,below,"{'go': 29.3, 'grow': 41.5, 'glow': 29.3}",False,False,below,False
+male-19-29-sedentary,Ginisang Kalabasa with Egg,141,False,below,"{'go': 0.0, 'grow': 27.8, 'glow': 72.2}",True,False,below,False
+male-19-29-sedentary,Ginisang Monggo,186,False,below,"{'go': 0.0, 'grow': 35.0, 'glow': 65.0}",True,False,below,False
+male-19-29-sedentary,Ginisang Pechay with Egg,157,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,below,False
+male-19-29-sedentary,Ginisang Repolyo,264,False,below,"{'go': 0.0, 'grow': 26.3, 'glow': 73.7}",True,False,below,False
+male-19-29-sedentary,Ginisang Sardinas with Pechay,241,False,below,"{'go': 0.0, 'grow': 36.7, 'glow': 63.3}",True,False,below,False
+male-19-29-sedentary,Ginisang Sayote,257,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,below,False
+male-19-29-sedentary,Ginisang Sayote with Egg,170,False,below,"{'go': 0.0, 'grow': 19.6, 'glow': 80.4}",True,False,below,False
+male-19-29-sedentary,Ginisang Upo with Ground Pork,250,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,below,False
+male-19-29-sedentary,Igado,210,False,below,"{'go': 0.0, 'grow': 79.3, 'glow': 20.7}",False,False,below,False
+male-19-29-sedentary,Inabraw nga Kalabasa ken Marunggay,41,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-19-29-sedentary,Insarabasab,226,False,below,"{'go': 0.0, 'grow': 83.3, 'glow': 16.7}",False,False,below,False
+male-19-29-sedentary,Lumpiang Togue,351,False,below,"{'go': 0.0, 'grow': 23.5, 'glow': 76.5}",True,False,within,True
+male-19-29-sedentary,Paksiw na Galunggong,137,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,below,False
+male-19-29-sedentary,Pesang Tilapia,160,False,below,"{'go': 0.0, 'grow': 51.1, 'glow': 48.9}",False,False,below,False
+male-19-29-sedentary,Poqui Poqui,231,False,below,"{'go': 0.0, 'grow': 25.0, 'glow': 75.0}",True,False,below,False
+male-19-29-sedentary,Pork Adobo,282,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,within,False
+male-19-29-sedentary,Pork Giniling,476,False,within,"{'go': 19.2, 'grow': 46.2, 'glow': 34.6}",False,False,within,False
+male-19-29-sedentary,Sarciadong Galunggong,268,False,below,"{'go': 0.0, 'grow': 66.7, 'glow': 33.3}",False,False,within,False
+male-19-29-sedentary,Sinigang na Baboy,260,False,below,"{'go': 0.0, 'grow': 38.3, 'glow': 61.7}",True,False,below,False
+male-19-29-sedentary,Tokwa’t Kangkong in Oyster Sauce,300,False,below,"{'go': 0.0, 'grow': 63.2, 'glow': 36.8}",False,False,within,False
+male-19-29-sedentary,Tortang Giniling,339,False,below,"{'go': 17.1, 'grow': 62.9, 'glow': 20.0}",False,False,within,False
+male-19-29-sedentary,Tortang Talong,233,False,below,"{'go': 0.0, 'grow': 29.4, 'glow': 70.6}",True,False,below,False
+male-19-29-moderately_active,Adobong Kangkong,128,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-19-29-moderately_active,Adobong Sitaw,111,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-19-29-moderately_active,Adobong Talong,79,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-19-29-moderately_active,Arroz Caldo,410,False,below,"{'go': 39.3, 'grow': 50.0, 'glow': 10.7}",False,False,within,False
+male-19-29-moderately_active,Chicken Adobo sa Sukang Iloko,308,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,below,False
+male-19-29-moderately_active,Chicken Afritada,340,False,below,"{'go': 23.5, 'grow': 39.2, 'glow': 37.3}",False,False,below,False
+male-19-29-moderately_active,Chicken Curry,466,False,within,"{'go': 28.6, 'grow': 47.6, 'glow': 23.8}",False,False,within,False
+male-19-29-moderately_active,Chicken Inasal-style Ilocano Marinade,311,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,below,False
+male-19-29-moderately_active,Chicken Sotanghon Soup,345,False,below,"{'go': 17.1, 'grow': 34.1, 'glow': 48.8}",False,False,below,False
+male-19-29-moderately_active,Chicken Tinola sa Sayote,347,False,below,"{'go': 0.0, 'grow': 56.1, 'glow': 43.9}",False,False,below,False
+male-19-29-moderately_active,Dinengdeng,178,False,below,"{'go': 0.0, 'grow': 30.8, 'glow': 69.2}",True,False,below,False
+male-19-29-moderately_active,Ginataang Kalabasa at Sitaw,253,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-19-29-moderately_active,Ginataang Langka,293,False,below,"{'go': 0.0, 'grow': 6.7, 'glow': 93.3}",False,False,below,False
+male-19-29-moderately_active,Ginataang Monggo with Malunggay,356,False,below,"{'go': 0.0, 'grow': 39.1, 'glow': 60.9}",True,False,below,False
+male-19-29-moderately_active,Ginataang Tilapia,288,False,below,"{'go': 0.0, 'grow': 88.9, 'glow': 11.1}",False,False,below,False
+male-19-29-moderately_active,Ginisang Ampalaya with Egg,195,False,below,"{'go': 0.0, 'grow': 25.6, 'glow': 74.4}",True,False,below,False
+male-19-29-moderately_active,Ginisang Buridibud,122,False,below,"{'go': 50.0, 'grow': 0.0, 'glow': 50.0}",False,False,below,False
+male-19-29-moderately_active,Ginisang Corned Beef with Potato,252,False,below,"{'go': 29.3, 'grow': 41.5, 'glow': 29.3}",False,False,below,False
+male-19-29-moderately_active,Ginisang Kalabasa with Egg,141,False,below,"{'go': 0.0, 'grow': 27.8, 'glow': 72.2}",True,False,below,False
+male-19-29-moderately_active,Ginisang Monggo,186,False,below,"{'go': 0.0, 'grow': 35.0, 'glow': 65.0}",True,False,below,False
+male-19-29-moderately_active,Ginisang Pechay with Egg,157,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,below,False
+male-19-29-moderately_active,Ginisang Repolyo,264,False,below,"{'go': 0.0, 'grow': 26.3, 'glow': 73.7}",True,False,below,False
+male-19-29-moderately_active,Ginisang Sardinas with Pechay,241,False,below,"{'go': 0.0, 'grow': 36.7, 'glow': 63.3}",True,False,below,False
+male-19-29-moderately_active,Ginisang Sayote,257,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,below,False
+male-19-29-moderately_active,Ginisang Sayote with Egg,170,False,below,"{'go': 0.0, 'grow': 19.6, 'glow': 80.4}",True,False,below,False
+male-19-29-moderately_active,Ginisang Upo with Ground Pork,250,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,below,False
+male-19-29-moderately_active,Igado,210,False,below,"{'go': 0.0, 'grow': 79.3, 'glow': 20.7}",False,False,below,False
+male-19-29-moderately_active,Inabraw nga Kalabasa ken Marunggay,41,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-19-29-moderately_active,Insarabasab,226,False,below,"{'go': 0.0, 'grow': 83.3, 'glow': 16.7}",False,False,below,False
+male-19-29-moderately_active,Lumpiang Togue,351,False,below,"{'go': 0.0, 'grow': 23.5, 'glow': 76.5}",True,False,below,False
+male-19-29-moderately_active,Paksiw na Galunggong,137,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,below,False
+male-19-29-moderately_active,Pesang Tilapia,160,False,below,"{'go': 0.0, 'grow': 51.1, 'glow': 48.9}",False,False,below,False
+male-19-29-moderately_active,Poqui Poqui,231,False,below,"{'go': 0.0, 'grow': 25.0, 'glow': 75.0}",True,False,below,False
+male-19-29-moderately_active,Pork Adobo,282,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,below,False
+male-19-29-moderately_active,Pork Giniling,476,False,within,"{'go': 19.2, 'grow': 46.2, 'glow': 34.6}",False,False,within,False
+male-19-29-moderately_active,Sarciadong Galunggong,268,False,below,"{'go': 0.0, 'grow': 66.7, 'glow': 33.3}",False,False,below,False
+male-19-29-moderately_active,Sinigang na Baboy,260,False,below,"{'go': 0.0, 'grow': 38.3, 'glow': 61.7}",True,False,below,False
+male-19-29-moderately_active,Tokwa’t Kangkong in Oyster Sauce,300,False,below,"{'go': 0.0, 'grow': 63.2, 'glow': 36.8}",False,False,below,False
+male-19-29-moderately_active,Tortang Giniling,339,False,below,"{'go': 17.1, 'grow': 62.9, 'glow': 20.0}",False,False,below,False
+male-19-29-moderately_active,Tortang Talong,233,False,below,"{'go': 0.0, 'grow': 29.4, 'glow': 70.6}",True,False,below,False
+male-19-29-active,Adobong Kangkong,128,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-19-29-active,Adobong Sitaw,111,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-19-29-active,Adobong Talong,79,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-19-29-active,Arroz Caldo,410,False,below,"{'go': 39.3, 'grow': 50.0, 'glow': 10.7}",False,False,below,False
+male-19-29-active,Chicken Adobo sa Sukang Iloko,308,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,below,False
+male-19-29-active,Chicken Afritada,340,False,below,"{'go': 23.5, 'grow': 39.2, 'glow': 37.3}",False,False,below,False
+male-19-29-active,Chicken Curry,466,False,below,"{'go': 28.6, 'grow': 47.6, 'glow': 23.8}",False,False,below,False
+male-19-29-active,Chicken Inasal-style Ilocano Marinade,311,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,below,False
+male-19-29-active,Chicken Sotanghon Soup,345,False,below,"{'go': 17.1, 'grow': 34.1, 'glow': 48.8}",False,False,below,False
+male-19-29-active,Chicken Tinola sa Sayote,347,False,below,"{'go': 0.0, 'grow': 56.1, 'glow': 43.9}",False,False,below,False
+male-19-29-active,Dinengdeng,178,False,below,"{'go': 0.0, 'grow': 30.8, 'glow': 69.2}",True,False,below,False
+male-19-29-active,Ginataang Kalabasa at Sitaw,253,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-19-29-active,Ginataang Langka,293,False,below,"{'go': 0.0, 'grow': 6.7, 'glow': 93.3}",False,False,below,False
+male-19-29-active,Ginataang Monggo with Malunggay,356,False,below,"{'go': 0.0, 'grow': 39.1, 'glow': 60.9}",True,False,below,False
+male-19-29-active,Ginataang Tilapia,288,False,below,"{'go': 0.0, 'grow': 88.9, 'glow': 11.1}",False,False,below,False
+male-19-29-active,Ginisang Ampalaya with Egg,195,False,below,"{'go': 0.0, 'grow': 25.6, 'glow': 74.4}",True,False,below,False
+male-19-29-active,Ginisang Buridibud,122,False,below,"{'go': 50.0, 'grow': 0.0, 'glow': 50.0}",False,False,below,False
+male-19-29-active,Ginisang Corned Beef with Potato,252,False,below,"{'go': 29.3, 'grow': 41.5, 'glow': 29.3}",False,False,below,False
+male-19-29-active,Ginisang Kalabasa with Egg,141,False,below,"{'go': 0.0, 'grow': 27.8, 'glow': 72.2}",True,False,below,False
+male-19-29-active,Ginisang Monggo,186,False,below,"{'go': 0.0, 'grow': 35.0, 'glow': 65.0}",True,False,below,False
+male-19-29-active,Ginisang Pechay with Egg,157,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,below,False
+male-19-29-active,Ginisang Repolyo,264,False,below,"{'go': 0.0, 'grow': 26.3, 'glow': 73.7}",True,False,below,False
+male-19-29-active,Ginisang Sardinas with Pechay,241,False,below,"{'go': 0.0, 'grow': 36.7, 'glow': 63.3}",True,False,below,False
+male-19-29-active,Ginisang Sayote,257,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,below,False
+male-19-29-active,Ginisang Sayote with Egg,170,False,below,"{'go': 0.0, 'grow': 19.6, 'glow': 80.4}",True,False,below,False
+male-19-29-active,Ginisang Upo with Ground Pork,250,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,below,False
+male-19-29-active,Igado,210,False,below,"{'go': 0.0, 'grow': 79.3, 'glow': 20.7}",False,False,below,False
+male-19-29-active,Inabraw nga Kalabasa ken Marunggay,41,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-19-29-active,Insarabasab,226,False,below,"{'go': 0.0, 'grow': 83.3, 'glow': 16.7}",False,False,below,False
+male-19-29-active,Lumpiang Togue,351,False,below,"{'go': 0.0, 'grow': 23.5, 'glow': 76.5}",True,False,below,False
+male-19-29-active,Paksiw na Galunggong,137,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,below,False
+male-19-29-active,Pesang Tilapia,160,False,below,"{'go': 0.0, 'grow': 51.1, 'glow': 48.9}",False,False,below,False
+male-19-29-active,Poqui Poqui,231,False,below,"{'go': 0.0, 'grow': 25.0, 'glow': 75.0}",True,False,below,False
+male-19-29-active,Pork Adobo,282,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,below,False
+male-19-29-active,Pork Giniling,476,False,below,"{'go': 19.2, 'grow': 46.2, 'glow': 34.6}",False,False,below,False
+male-19-29-active,Sarciadong Galunggong,268,False,below,"{'go': 0.0, 'grow': 66.7, 'glow': 33.3}",False,False,below,False
+male-19-29-active,Sinigang na Baboy,260,False,below,"{'go': 0.0, 'grow': 38.3, 'glow': 61.7}",True,False,below,False
+male-19-29-active,Tokwa’t Kangkong in Oyster Sauce,300,False,below,"{'go': 0.0, 'grow': 63.2, 'glow': 36.8}",False,False,below,False
+male-19-29-active,Tortang Giniling,339,False,below,"{'go': 17.1, 'grow': 62.9, 'glow': 20.0}",False,False,below,False
+male-19-29-active,Tortang Talong,233,False,below,"{'go': 0.0, 'grow': 29.4, 'glow': 70.6}",True,False,below,False
+female-19-29-sedentary,Adobong Kangkong,128,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+female-19-29-sedentary,Adobong Sitaw,111,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+female-19-29-sedentary,Adobong Talong,79,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+female-19-29-sedentary,Arroz Caldo,410,False,within,"{'go': 39.3, 'grow': 50.0, 'glow': 10.7}",False,False,above,False
+female-19-29-sedentary,Chicken Adobo sa Sukang Iloko,308,False,within,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,within,False
+female-19-29-sedentary,Chicken Afritada,340,False,within,"{'go': 23.5, 'grow': 39.2, 'glow': 37.3}",False,False,within,False
+female-19-29-sedentary,Chicken Curry,466,False,above,"{'go': 28.6, 'grow': 47.6, 'glow': 23.8}",False,False,above,False
+female-19-29-sedentary,Chicken Inasal-style Ilocano Marinade,311,False,within,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,within,False
+female-19-29-sedentary,Chicken Sotanghon Soup,345,False,within,"{'go': 17.1, 'grow': 34.1, 'glow': 48.8}",False,False,within,False
+female-19-29-sedentary,Chicken Tinola sa Sayote,347,False,within,"{'go': 0.0, 'grow': 56.1, 'glow': 43.9}",False,False,above,False
+female-19-29-sedentary,Dinengdeng,178,False,below,"{'go': 0.0, 'grow': 30.8, 'glow': 69.2}",True,False,within,True
+female-19-29-sedentary,Ginataang Kalabasa at Sitaw,253,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,within,False
+female-19-29-sedentary,Ginataang Langka,293,False,within,"{'go': 0.0, 'grow': 6.7, 'glow': 93.3}",False,False,within,False
+female-19-29-sedentary,Ginataang Monggo with Malunggay,356,False,within,"{'go': 0.0, 'grow': 39.1, 'glow': 60.9}",True,True,above,False
+female-19-29-sedentary,Ginataang Tilapia,288,False,below,"{'go': 0.0, 'grow': 88.9, 'glow': 11.1}",False,False,within,False
+female-19-29-sedentary,Ginisang Ampalaya with Egg,195,False,below,"{'go': 0.0, 'grow': 25.6, 'glow': 74.4}",True,False,within,True
+female-19-29-sedentary,Ginisang Buridibud,122,False,below,"{'go': 50.0, 'grow': 0.0, 'glow': 50.0}",False,False,below,False
+female-19-29-sedentary,Ginisang Corned Beef with Potato,252,False,below,"{'go': 29.3, 'grow': 41.5, 'glow': 29.3}",False,False,within,False
+female-19-29-sedentary,Ginisang Kalabasa with Egg,141,False,below,"{'go': 0.0, 'grow': 27.8, 'glow': 72.2}",True,False,within,True
+female-19-29-sedentary,Ginisang Monggo,186,False,below,"{'go': 0.0, 'grow': 35.0, 'glow': 65.0}",True,False,within,True
+female-19-29-sedentary,Ginisang Pechay with Egg,157,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,within,True
+female-19-29-sedentary,Ginisang Repolyo,264,False,below,"{'go': 0.0, 'grow': 26.3, 'glow': 73.7}",True,False,within,True
+female-19-29-sedentary,Ginisang Sardinas with Pechay,241,False,below,"{'go': 0.0, 'grow': 36.7, 'glow': 63.3}",True,False,within,True
+female-19-29-sedentary,Ginisang Sayote,257,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,within,True
+female-19-29-sedentary,Ginisang Sayote with Egg,170,False,below,"{'go': 0.0, 'grow': 19.6, 'glow': 80.4}",True,False,within,True
+female-19-29-sedentary,Ginisang Upo with Ground Pork,250,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,within,True
+female-19-29-sedentary,Igado,210,False,below,"{'go': 0.0, 'grow': 79.3, 'glow': 20.7}",False,False,within,False
+female-19-29-sedentary,Inabraw nga Kalabasa ken Marunggay,41,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+female-19-29-sedentary,Insarabasab,226,False,below,"{'go': 0.0, 'grow': 83.3, 'glow': 16.7}",False,False,within,False
+female-19-29-sedentary,Lumpiang Togue,351,False,within,"{'go': 0.0, 'grow': 23.5, 'glow': 76.5}",True,True,above,False
+female-19-29-sedentary,Paksiw na Galunggong,137,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,within,False
+female-19-29-sedentary,Pesang Tilapia,160,False,below,"{'go': 0.0, 'grow': 51.1, 'glow': 48.9}",False,False,within,False
+female-19-29-sedentary,Poqui Poqui,231,False,below,"{'go': 0.0, 'grow': 25.0, 'glow': 75.0}",True,False,within,True
+female-19-29-sedentary,Pork Adobo,282,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,within,False
+female-19-29-sedentary,Pork Giniling,476,False,above,"{'go': 19.2, 'grow': 46.2, 'glow': 34.6}",False,False,above,False
+female-19-29-sedentary,Sarciadong Galunggong,268,False,below,"{'go': 0.0, 'grow': 66.7, 'glow': 33.3}",False,False,within,False
+female-19-29-sedentary,Sinigang na Baboy,260,False,below,"{'go': 0.0, 'grow': 38.3, 'glow': 61.7}",True,False,within,True
+female-19-29-sedentary,Tokwa’t Kangkong in Oyster Sauce,300,False,within,"{'go': 0.0, 'grow': 63.2, 'glow': 36.8}",False,False,within,False
+female-19-29-sedentary,Tortang Giniling,339,False,within,"{'go': 17.1, 'grow': 62.9, 'glow': 20.0}",False,False,within,False
+female-19-29-sedentary,Tortang Talong,233,False,below,"{'go': 0.0, 'grow': 29.4, 'glow': 70.6}",True,False,within,True
+female-19-29-moderately_active,Adobong Kangkong,128,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+female-19-29-moderately_active,Adobong Sitaw,111,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+female-19-29-moderately_active,Adobong Talong,79,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+female-19-29-moderately_active,Arroz Caldo,410,False,within,"{'go': 39.3, 'grow': 50.0, 'glow': 10.7}",False,False,within,False
+female-19-29-moderately_active,Chicken Adobo sa Sukang Iloko,308,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,within,False
+female-19-29-moderately_active,Chicken Afritada,340,False,below,"{'go': 23.5, 'grow': 39.2, 'glow': 37.3}",False,False,within,False
+female-19-29-moderately_active,Chicken Curry,466,False,within,"{'go': 28.6, 'grow': 47.6, 'glow': 23.8}",False,False,within,False
+female-19-29-moderately_active,Chicken Inasal-style Ilocano Marinade,311,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,within,False
+female-19-29-moderately_active,Chicken Sotanghon Soup,345,False,within,"{'go': 17.1, 'grow': 34.1, 'glow': 48.8}",False,False,within,False
+female-19-29-moderately_active,Chicken Tinola sa Sayote,347,False,within,"{'go': 0.0, 'grow': 56.1, 'glow': 43.9}",False,False,within,False
+female-19-29-moderately_active,Dinengdeng,178,False,below,"{'go': 0.0, 'grow': 30.8, 'glow': 69.2}",True,False,below,False
+female-19-29-moderately_active,Ginataang Kalabasa at Sitaw,253,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,within,False
+female-19-29-moderately_active,Ginataang Langka,293,False,below,"{'go': 0.0, 'grow': 6.7, 'glow': 93.3}",False,False,within,False
+female-19-29-moderately_active,Ginataang Monggo with Malunggay,356,False,within,"{'go': 0.0, 'grow': 39.1, 'glow': 60.9}",True,True,within,True
+female-19-29-moderately_active,Ginataang Tilapia,288,False,below,"{'go': 0.0, 'grow': 88.9, 'glow': 11.1}",False,False,within,False
+female-19-29-moderately_active,Ginisang Ampalaya with Egg,195,False,below,"{'go': 0.0, 'grow': 25.6, 'glow': 74.4}",True,False,below,False
+female-19-29-moderately_active,Ginisang Buridibud,122,False,below,"{'go': 50.0, 'grow': 0.0, 'glow': 50.0}",False,False,below,False
+female-19-29-moderately_active,Ginisang Corned Beef with Potato,252,False,below,"{'go': 29.3, 'grow': 41.5, 'glow': 29.3}",False,False,within,False
+female-19-29-moderately_active,Ginisang Kalabasa with Egg,141,False,below,"{'go': 0.0, 'grow': 27.8, 'glow': 72.2}",True,False,below,False
+female-19-29-moderately_active,Ginisang Monggo,186,False,below,"{'go': 0.0, 'grow': 35.0, 'glow': 65.0}",True,False,below,False
+female-19-29-moderately_active,Ginisang Pechay with Egg,157,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,below,False
+female-19-29-moderately_active,Ginisang Repolyo,264,False,below,"{'go': 0.0, 'grow': 26.3, 'glow': 73.7}",True,False,within,True
+female-19-29-moderately_active,Ginisang Sardinas with Pechay,241,False,below,"{'go': 0.0, 'grow': 36.7, 'glow': 63.3}",True,False,within,True
+female-19-29-moderately_active,Ginisang Sayote,257,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,within,True
+female-19-29-moderately_active,Ginisang Sayote with Egg,170,False,below,"{'go': 0.0, 'grow': 19.6, 'glow': 80.4}",True,False,below,False
+female-19-29-moderately_active,Ginisang Upo with Ground Pork,250,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,within,True
+female-19-29-moderately_active,Igado,210,False,below,"{'go': 0.0, 'grow': 79.3, 'glow': 20.7}",False,False,below,False
+female-19-29-moderately_active,Inabraw nga Kalabasa ken Marunggay,41,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+female-19-29-moderately_active,Insarabasab,226,False,below,"{'go': 0.0, 'grow': 83.3, 'glow': 16.7}",False,False,within,False
+female-19-29-moderately_active,Lumpiang Togue,351,False,within,"{'go': 0.0, 'grow': 23.5, 'glow': 76.5}",True,True,within,True
+female-19-29-moderately_active,Paksiw na Galunggong,137,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,below,False
+female-19-29-moderately_active,Pesang Tilapia,160,False,below,"{'go': 0.0, 'grow': 51.1, 'glow': 48.9}",False,False,below,False
+female-19-29-moderately_active,Poqui Poqui,231,False,below,"{'go': 0.0, 'grow': 25.0, 'glow': 75.0}",True,False,within,True
+female-19-29-moderately_active,Pork Adobo,282,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,within,False
+female-19-29-moderately_active,Pork Giniling,476,False,within,"{'go': 19.2, 'grow': 46.2, 'glow': 34.6}",False,False,above,False
+female-19-29-moderately_active,Sarciadong Galunggong,268,False,below,"{'go': 0.0, 'grow': 66.7, 'glow': 33.3}",False,False,within,False
+female-19-29-moderately_active,Sinigang na Baboy,260,False,below,"{'go': 0.0, 'grow': 38.3, 'glow': 61.7}",True,False,within,True
+female-19-29-moderately_active,Tokwa’t Kangkong in Oyster Sauce,300,False,below,"{'go': 0.0, 'grow': 63.2, 'glow': 36.8}",False,False,within,False
+female-19-29-moderately_active,Tortang Giniling,339,False,below,"{'go': 17.1, 'grow': 62.9, 'glow': 20.0}",False,False,within,False
+female-19-29-moderately_active,Tortang Talong,233,False,below,"{'go': 0.0, 'grow': 29.4, 'glow': 70.6}",True,False,within,True
+female-19-29-active,Adobong Kangkong,128,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+female-19-29-active,Adobong Sitaw,111,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+female-19-29-active,Adobong Talong,79,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+female-19-29-active,Arroz Caldo,410,False,below,"{'go': 39.3, 'grow': 50.0, 'glow': 10.7}",False,False,within,False
+female-19-29-active,Chicken Adobo sa Sukang Iloko,308,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,below,False
+female-19-29-active,Chicken Afritada,340,False,below,"{'go': 23.5, 'grow': 39.2, 'glow': 37.3}",False,False,within,False
+female-19-29-active,Chicken Curry,466,False,within,"{'go': 28.6, 'grow': 47.6, 'glow': 23.8}",False,False,within,False
+female-19-29-active,Chicken Inasal-style Ilocano Marinade,311,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,below,False
+female-19-29-active,Chicken Sotanghon Soup,345,False,below,"{'go': 17.1, 'grow': 34.1, 'glow': 48.8}",False,False,within,False
+female-19-29-active,Chicken Tinola sa Sayote,347,False,below,"{'go': 0.0, 'grow': 56.1, 'glow': 43.9}",False,False,within,False
+female-19-29-active,Dinengdeng,178,False,below,"{'go': 0.0, 'grow': 30.8, 'glow': 69.2}",True,False,below,False
+female-19-29-active,Ginataang Kalabasa at Sitaw,253,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+female-19-29-active,Ginataang Langka,293,False,below,"{'go': 0.0, 'grow': 6.7, 'glow': 93.3}",False,False,below,False
+female-19-29-active,Ginataang Monggo with Malunggay,356,False,below,"{'go': 0.0, 'grow': 39.1, 'glow': 60.9}",True,False,within,True
+female-19-29-active,Ginataang Tilapia,288,False,below,"{'go': 0.0, 'grow': 88.9, 'glow': 11.1}",False,False,below,False
+female-19-29-active,Ginisang Ampalaya with Egg,195,False,below,"{'go': 0.0, 'grow': 25.6, 'glow': 74.4}",True,False,below,False
+female-19-29-active,Ginisang Buridibud,122,False,below,"{'go': 50.0, 'grow': 0.0, 'glow': 50.0}",False,False,below,False
+female-19-29-active,Ginisang Corned Beef with Potato,252,False,below,"{'go': 29.3, 'grow': 41.5, 'glow': 29.3}",False,False,below,False
+female-19-29-active,Ginisang Kalabasa with Egg,141,False,below,"{'go': 0.0, 'grow': 27.8, 'glow': 72.2}",True,False,below,False
+female-19-29-active,Ginisang Monggo,186,False,below,"{'go': 0.0, 'grow': 35.0, 'glow': 65.0}",True,False,below,False
+female-19-29-active,Ginisang Pechay with Egg,157,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,below,False
+female-19-29-active,Ginisang Repolyo,264,False,below,"{'go': 0.0, 'grow': 26.3, 'glow': 73.7}",True,False,below,False
+female-19-29-active,Ginisang Sardinas with Pechay,241,False,below,"{'go': 0.0, 'grow': 36.7, 'glow': 63.3}",True,False,below,False
+female-19-29-active,Ginisang Sayote,257,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,below,False
+female-19-29-active,Ginisang Sayote with Egg,170,False,below,"{'go': 0.0, 'grow': 19.6, 'glow': 80.4}",True,False,below,False
+female-19-29-active,Ginisang Upo with Ground Pork,250,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,below,False
+female-19-29-active,Igado,210,False,below,"{'go': 0.0, 'grow': 79.3, 'glow': 20.7}",False,False,below,False
+female-19-29-active,Inabraw nga Kalabasa ken Marunggay,41,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+female-19-29-active,Insarabasab,226,False,below,"{'go': 0.0, 'grow': 83.3, 'glow': 16.7}",False,False,below,False
+female-19-29-active,Lumpiang Togue,351,False,below,"{'go': 0.0, 'grow': 23.5, 'glow': 76.5}",True,False,within,True
+female-19-29-active,Paksiw na Galunggong,137,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,below,False
+female-19-29-active,Pesang Tilapia,160,False,below,"{'go': 0.0, 'grow': 51.1, 'glow': 48.9}",False,False,below,False
+female-19-29-active,Poqui Poqui,231,False,below,"{'go': 0.0, 'grow': 25.0, 'glow': 75.0}",True,False,below,False
+female-19-29-active,Pork Adobo,282,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,below,False
+female-19-29-active,Pork Giniling,476,False,within,"{'go': 19.2, 'grow': 46.2, 'glow': 34.6}",False,False,within,False
+female-19-29-active,Sarciadong Galunggong,268,False,below,"{'go': 0.0, 'grow': 66.7, 'glow': 33.3}",False,False,below,False
+female-19-29-active,Sinigang na Baboy,260,False,below,"{'go': 0.0, 'grow': 38.3, 'glow': 61.7}",True,False,below,False
+female-19-29-active,Tokwa’t Kangkong in Oyster Sauce,300,False,below,"{'go': 0.0, 'grow': 63.2, 'glow': 36.8}",False,False,below,False
+female-19-29-active,Tortang Giniling,339,False,below,"{'go': 17.1, 'grow': 62.9, 'glow': 20.0}",False,False,within,False
+female-19-29-active,Tortang Talong,233,False,below,"{'go': 0.0, 'grow': 29.4, 'glow': 70.6}",True,False,below,False
+male-30-49-sedentary,Adobong Kangkong,128,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-30-49-sedentary,Adobong Sitaw,111,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-30-49-sedentary,Adobong Talong,79,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-30-49-sedentary,Arroz Caldo,410,False,within,"{'go': 39.3, 'grow': 50.0, 'glow': 10.7}",False,False,within,False
+male-30-49-sedentary,Chicken Adobo sa Sukang Iloko,308,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,within,False
+male-30-49-sedentary,Chicken Afritada,340,False,below,"{'go': 23.5, 'grow': 39.2, 'glow': 37.3}",False,False,within,False
+male-30-49-sedentary,Chicken Curry,466,False,within,"{'go': 28.6, 'grow': 47.6, 'glow': 23.8}",False,False,within,False
+male-30-49-sedentary,Chicken Inasal-style Ilocano Marinade,311,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,within,False
+male-30-49-sedentary,Chicken Sotanghon Soup,345,False,below,"{'go': 17.1, 'grow': 34.1, 'glow': 48.8}",False,False,within,False
+male-30-49-sedentary,Chicken Tinola sa Sayote,347,False,below,"{'go': 0.0, 'grow': 56.1, 'glow': 43.9}",False,False,within,False
+male-30-49-sedentary,Dinengdeng,178,False,below,"{'go': 0.0, 'grow': 30.8, 'glow': 69.2}",True,False,below,False
+male-30-49-sedentary,Ginataang Kalabasa at Sitaw,253,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,within,False
+male-30-49-sedentary,Ginataang Langka,293,False,below,"{'go': 0.0, 'grow': 6.7, 'glow': 93.3}",False,False,within,False
+male-30-49-sedentary,Ginataang Monggo with Malunggay,356,False,below,"{'go': 0.0, 'grow': 39.1, 'glow': 60.9}",True,False,within,True
+male-30-49-sedentary,Ginataang Tilapia,288,False,below,"{'go': 0.0, 'grow': 88.9, 'glow': 11.1}",False,False,within,False
+male-30-49-sedentary,Ginisang Ampalaya with Egg,195,False,below,"{'go': 0.0, 'grow': 25.6, 'glow': 74.4}",True,False,below,False
+male-30-49-sedentary,Ginisang Buridibud,122,False,below,"{'go': 50.0, 'grow': 0.0, 'glow': 50.0}",False,False,below,False
+male-30-49-sedentary,Ginisang Corned Beef with Potato,252,False,below,"{'go': 29.3, 'grow': 41.5, 'glow': 29.3}",False,False,within,False
+male-30-49-sedentary,Ginisang Kalabasa with Egg,141,False,below,"{'go': 0.0, 'grow': 27.8, 'glow': 72.2}",True,False,below,False
+male-30-49-sedentary,Ginisang Monggo,186,False,below,"{'go': 0.0, 'grow': 35.0, 'glow': 65.0}",True,False,below,False
+male-30-49-sedentary,Ginisang Pechay with Egg,157,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,below,False
+male-30-49-sedentary,Ginisang Repolyo,264,False,below,"{'go': 0.0, 'grow': 26.3, 'glow': 73.7}",True,False,within,True
+male-30-49-sedentary,Ginisang Sardinas with Pechay,241,False,below,"{'go': 0.0, 'grow': 36.7, 'glow': 63.3}",True,False,within,True
+male-30-49-sedentary,Ginisang Sayote,257,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,within,True
+male-30-49-sedentary,Ginisang Sayote with Egg,170,False,below,"{'go': 0.0, 'grow': 19.6, 'glow': 80.4}",True,False,below,False
+male-30-49-sedentary,Ginisang Upo with Ground Pork,250,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,within,True
+male-30-49-sedentary,Igado,210,False,below,"{'go': 0.0, 'grow': 79.3, 'glow': 20.7}",False,False,below,False
+male-30-49-sedentary,Inabraw nga Kalabasa ken Marunggay,41,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-30-49-sedentary,Insarabasab,226,False,below,"{'go': 0.0, 'grow': 83.3, 'glow': 16.7}",False,False,below,False
+male-30-49-sedentary,Lumpiang Togue,351,False,below,"{'go': 0.0, 'grow': 23.5, 'glow': 76.5}",True,False,within,True
+male-30-49-sedentary,Paksiw na Galunggong,137,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,below,False
+male-30-49-sedentary,Pesang Tilapia,160,False,below,"{'go': 0.0, 'grow': 51.1, 'glow': 48.9}",False,False,below,False
+male-30-49-sedentary,Poqui Poqui,231,False,below,"{'go': 0.0, 'grow': 25.0, 'glow': 75.0}",True,False,below,False
+male-30-49-sedentary,Pork Adobo,282,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,within,False
+male-30-49-sedentary,Pork Giniling,476,False,within,"{'go': 19.2, 'grow': 46.2, 'glow': 34.6}",False,False,within,False
+male-30-49-sedentary,Sarciadong Galunggong,268,False,below,"{'go': 0.0, 'grow': 66.7, 'glow': 33.3}",False,False,within,False
+male-30-49-sedentary,Sinigang na Baboy,260,False,below,"{'go': 0.0, 'grow': 38.3, 'glow': 61.7}",True,False,within,True
+male-30-49-sedentary,Tokwa’t Kangkong in Oyster Sauce,300,False,below,"{'go': 0.0, 'grow': 63.2, 'glow': 36.8}",False,False,within,False
+male-30-49-sedentary,Tortang Giniling,339,False,below,"{'go': 17.1, 'grow': 62.9, 'glow': 20.0}",False,False,within,False
+male-30-49-sedentary,Tortang Talong,233,False,below,"{'go': 0.0, 'grow': 29.4, 'glow': 70.6}",True,False,below,False
+male-30-49-moderately_active,Adobong Kangkong,128,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-30-49-moderately_active,Adobong Sitaw,111,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-30-49-moderately_active,Adobong Talong,79,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-30-49-moderately_active,Arroz Caldo,410,False,below,"{'go': 39.3, 'grow': 50.0, 'glow': 10.7}",False,False,within,False
+male-30-49-moderately_active,Chicken Adobo sa Sukang Iloko,308,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,below,False
+male-30-49-moderately_active,Chicken Afritada,340,False,below,"{'go': 23.5, 'grow': 39.2, 'glow': 37.3}",False,False,below,False
+male-30-49-moderately_active,Chicken Curry,466,False,within,"{'go': 28.6, 'grow': 47.6, 'glow': 23.8}",False,False,within,False
+male-30-49-moderately_active,Chicken Inasal-style Ilocano Marinade,311,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,below,False
+male-30-49-moderately_active,Chicken Sotanghon Soup,345,False,below,"{'go': 17.1, 'grow': 34.1, 'glow': 48.8}",False,False,below,False
+male-30-49-moderately_active,Chicken Tinola sa Sayote,347,False,below,"{'go': 0.0, 'grow': 56.1, 'glow': 43.9}",False,False,within,False
+male-30-49-moderately_active,Dinengdeng,178,False,below,"{'go': 0.0, 'grow': 30.8, 'glow': 69.2}",True,False,below,False
+male-30-49-moderately_active,Ginataang Kalabasa at Sitaw,253,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-30-49-moderately_active,Ginataang Langka,293,False,below,"{'go': 0.0, 'grow': 6.7, 'glow': 93.3}",False,False,below,False
+male-30-49-moderately_active,Ginataang Monggo with Malunggay,356,False,below,"{'go': 0.0, 'grow': 39.1, 'glow': 60.9}",True,False,within,True
+male-30-49-moderately_active,Ginataang Tilapia,288,False,below,"{'go': 0.0, 'grow': 88.9, 'glow': 11.1}",False,False,below,False
+male-30-49-moderately_active,Ginisang Ampalaya with Egg,195,False,below,"{'go': 0.0, 'grow': 25.6, 'glow': 74.4}",True,False,below,False
+male-30-49-moderately_active,Ginisang Buridibud,122,False,below,"{'go': 50.0, 'grow': 0.0, 'glow': 50.0}",False,False,below,False
+male-30-49-moderately_active,Ginisang Corned Beef with Potato,252,False,below,"{'go': 29.3, 'grow': 41.5, 'glow': 29.3}",False,False,below,False
+male-30-49-moderately_active,Ginisang Kalabasa with Egg,141,False,below,"{'go': 0.0, 'grow': 27.8, 'glow': 72.2}",True,False,below,False
+male-30-49-moderately_active,Ginisang Monggo,186,False,below,"{'go': 0.0, 'grow': 35.0, 'glow': 65.0}",True,False,below,False
+male-30-49-moderately_active,Ginisang Pechay with Egg,157,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,below,False
+male-30-49-moderately_active,Ginisang Repolyo,264,False,below,"{'go': 0.0, 'grow': 26.3, 'glow': 73.7}",True,False,below,False
+male-30-49-moderately_active,Ginisang Sardinas with Pechay,241,False,below,"{'go': 0.0, 'grow': 36.7, 'glow': 63.3}",True,False,below,False
+male-30-49-moderately_active,Ginisang Sayote,257,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,below,False
+male-30-49-moderately_active,Ginisang Sayote with Egg,170,False,below,"{'go': 0.0, 'grow': 19.6, 'glow': 80.4}",True,False,below,False
+male-30-49-moderately_active,Ginisang Upo with Ground Pork,250,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,below,False
+male-30-49-moderately_active,Igado,210,False,below,"{'go': 0.0, 'grow': 79.3, 'glow': 20.7}",False,False,below,False
+male-30-49-moderately_active,Inabraw nga Kalabasa ken Marunggay,41,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-30-49-moderately_active,Insarabasab,226,False,below,"{'go': 0.0, 'grow': 83.3, 'glow': 16.7}",False,False,below,False
+male-30-49-moderately_active,Lumpiang Togue,351,False,below,"{'go': 0.0, 'grow': 23.5, 'glow': 76.5}",True,False,within,True
+male-30-49-moderately_active,Paksiw na Galunggong,137,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,below,False
+male-30-49-moderately_active,Pesang Tilapia,160,False,below,"{'go': 0.0, 'grow': 51.1, 'glow': 48.9}",False,False,below,False
+male-30-49-moderately_active,Poqui Poqui,231,False,below,"{'go': 0.0, 'grow': 25.0, 'glow': 75.0}",True,False,below,False
+male-30-49-moderately_active,Pork Adobo,282,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,below,False
+male-30-49-moderately_active,Pork Giniling,476,False,within,"{'go': 19.2, 'grow': 46.2, 'glow': 34.6}",False,False,within,False
+male-30-49-moderately_active,Sarciadong Galunggong,268,False,below,"{'go': 0.0, 'grow': 66.7, 'glow': 33.3}",False,False,below,False
+male-30-49-moderately_active,Sinigang na Baboy,260,False,below,"{'go': 0.0, 'grow': 38.3, 'glow': 61.7}",True,False,below,False
+male-30-49-moderately_active,Tokwa’t Kangkong in Oyster Sauce,300,False,below,"{'go': 0.0, 'grow': 63.2, 'glow': 36.8}",False,False,below,False
+male-30-49-moderately_active,Tortang Giniling,339,False,below,"{'go': 17.1, 'grow': 62.9, 'glow': 20.0}",False,False,below,False
+male-30-49-moderately_active,Tortang Talong,233,False,below,"{'go': 0.0, 'grow': 29.4, 'glow': 70.6}",True,False,below,False
+male-30-49-active,Adobong Kangkong,128,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-30-49-active,Adobong Sitaw,111,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-30-49-active,Adobong Talong,79,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-30-49-active,Arroz Caldo,410,False,below,"{'go': 39.3, 'grow': 50.0, 'glow': 10.7}",False,False,below,False
+male-30-49-active,Chicken Adobo sa Sukang Iloko,308,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,below,False
+male-30-49-active,Chicken Afritada,340,False,below,"{'go': 23.5, 'grow': 39.2, 'glow': 37.3}",False,False,below,False
+male-30-49-active,Chicken Curry,466,False,below,"{'go': 28.6, 'grow': 47.6, 'glow': 23.8}",False,False,below,False
+male-30-49-active,Chicken Inasal-style Ilocano Marinade,311,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,below,False
+male-30-49-active,Chicken Sotanghon Soup,345,False,below,"{'go': 17.1, 'grow': 34.1, 'glow': 48.8}",False,False,below,False
+male-30-49-active,Chicken Tinola sa Sayote,347,False,below,"{'go': 0.0, 'grow': 56.1, 'glow': 43.9}",False,False,below,False
+male-30-49-active,Dinengdeng,178,False,below,"{'go': 0.0, 'grow': 30.8, 'glow': 69.2}",True,False,below,False
+male-30-49-active,Ginataang Kalabasa at Sitaw,253,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-30-49-active,Ginataang Langka,293,False,below,"{'go': 0.0, 'grow': 6.7, 'glow': 93.3}",False,False,below,False
+male-30-49-active,Ginataang Monggo with Malunggay,356,False,below,"{'go': 0.0, 'grow': 39.1, 'glow': 60.9}",True,False,below,False
+male-30-49-active,Ginataang Tilapia,288,False,below,"{'go': 0.0, 'grow': 88.9, 'glow': 11.1}",False,False,below,False
+male-30-49-active,Ginisang Ampalaya with Egg,195,False,below,"{'go': 0.0, 'grow': 25.6, 'glow': 74.4}",True,False,below,False
+male-30-49-active,Ginisang Buridibud,122,False,below,"{'go': 50.0, 'grow': 0.0, 'glow': 50.0}",False,False,below,False
+male-30-49-active,Ginisang Corned Beef with Potato,252,False,below,"{'go': 29.3, 'grow': 41.5, 'glow': 29.3}",False,False,below,False
+male-30-49-active,Ginisang Kalabasa with Egg,141,False,below,"{'go': 0.0, 'grow': 27.8, 'glow': 72.2}",True,False,below,False
+male-30-49-active,Ginisang Monggo,186,False,below,"{'go': 0.0, 'grow': 35.0, 'glow': 65.0}",True,False,below,False
+male-30-49-active,Ginisang Pechay with Egg,157,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,below,False
+male-30-49-active,Ginisang Repolyo,264,False,below,"{'go': 0.0, 'grow': 26.3, 'glow': 73.7}",True,False,below,False
+male-30-49-active,Ginisang Sardinas with Pechay,241,False,below,"{'go': 0.0, 'grow': 36.7, 'glow': 63.3}",True,False,below,False
+male-30-49-active,Ginisang Sayote,257,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,below,False
+male-30-49-active,Ginisang Sayote with Egg,170,False,below,"{'go': 0.0, 'grow': 19.6, 'glow': 80.4}",True,False,below,False
+male-30-49-active,Ginisang Upo with Ground Pork,250,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,below,False
+male-30-49-active,Igado,210,False,below,"{'go': 0.0, 'grow': 79.3, 'glow': 20.7}",False,False,below,False
+male-30-49-active,Inabraw nga Kalabasa ken Marunggay,41,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-30-49-active,Insarabasab,226,False,below,"{'go': 0.0, 'grow': 83.3, 'glow': 16.7}",False,False,below,False
+male-30-49-active,Lumpiang Togue,351,False,below,"{'go': 0.0, 'grow': 23.5, 'glow': 76.5}",True,False,below,False
+male-30-49-active,Paksiw na Galunggong,137,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,below,False
+male-30-49-active,Pesang Tilapia,160,False,below,"{'go': 0.0, 'grow': 51.1, 'glow': 48.9}",False,False,below,False
+male-30-49-active,Poqui Poqui,231,False,below,"{'go': 0.0, 'grow': 25.0, 'glow': 75.0}",True,False,below,False
+male-30-49-active,Pork Adobo,282,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,below,False
+male-30-49-active,Pork Giniling,476,False,below,"{'go': 19.2, 'grow': 46.2, 'glow': 34.6}",False,False,within,False
+male-30-49-active,Sarciadong Galunggong,268,False,below,"{'go': 0.0, 'grow': 66.7, 'glow': 33.3}",False,False,below,False
+male-30-49-active,Sinigang na Baboy,260,False,below,"{'go': 0.0, 'grow': 38.3, 'glow': 61.7}",True,False,below,False
+male-30-49-active,Tokwa’t Kangkong in Oyster Sauce,300,False,below,"{'go': 0.0, 'grow': 63.2, 'glow': 36.8}",False,False,below,False
+male-30-49-active,Tortang Giniling,339,False,below,"{'go': 17.1, 'grow': 62.9, 'glow': 20.0}",False,False,below,False
+male-30-49-active,Tortang Talong,233,False,below,"{'go': 0.0, 'grow': 29.4, 'glow': 70.6}",True,False,below,False
+female-30-49-sedentary,Adobong Kangkong,128,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,within,False
+female-30-49-sedentary,Adobong Sitaw,111,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+female-30-49-sedentary,Adobong Talong,79,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+female-30-49-sedentary,Arroz Caldo,410,False,within,"{'go': 39.3, 'grow': 50.0, 'glow': 10.7}",False,False,above,False
+female-30-49-sedentary,Chicken Adobo sa Sukang Iloko,308,False,within,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,within,False
+female-30-49-sedentary,Chicken Afritada,340,False,within,"{'go': 23.5, 'grow': 39.2, 'glow': 37.3}",False,False,above,False
+female-30-49-sedentary,Chicken Curry,466,False,above,"{'go': 28.6, 'grow': 47.6, 'glow': 23.8}",False,False,above,False
+female-30-49-sedentary,Chicken Inasal-style Ilocano Marinade,311,False,within,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,within,False
+female-30-49-sedentary,Chicken Sotanghon Soup,345,False,within,"{'go': 17.1, 'grow': 34.1, 'glow': 48.8}",False,False,above,False
+female-30-49-sedentary,Chicken Tinola sa Sayote,347,False,within,"{'go': 0.0, 'grow': 56.1, 'glow': 43.9}",False,False,above,False
+female-30-49-sedentary,Dinengdeng,178,False,below,"{'go': 0.0, 'grow': 30.8, 'glow': 69.2}",True,False,within,True
+female-30-49-sedentary,Ginataang Kalabasa at Sitaw,253,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,within,False
+female-30-49-sedentary,Ginataang Langka,293,False,within,"{'go': 0.0, 'grow': 6.7, 'glow': 93.3}",False,False,within,False
+female-30-49-sedentary,Ginataang Monggo with Malunggay,356,False,within,"{'go': 0.0, 'grow': 39.1, 'glow': 60.9}",True,True,above,False
+female-30-49-sedentary,Ginataang Tilapia,288,False,within,"{'go': 0.0, 'grow': 88.9, 'glow': 11.1}",False,False,within,False
+female-30-49-sedentary,Ginisang Ampalaya with Egg,195,False,below,"{'go': 0.0, 'grow': 25.6, 'glow': 74.4}",True,False,within,True
+female-30-49-sedentary,Ginisang Buridibud,122,False,below,"{'go': 50.0, 'grow': 0.0, 'glow': 50.0}",False,False,within,False
+female-30-49-sedentary,Ginisang Corned Beef with Potato,252,False,below,"{'go': 29.3, 'grow': 41.5, 'glow': 29.3}",False,False,within,False
+female-30-49-sedentary,Ginisang Kalabasa with Egg,141,False,below,"{'go': 0.0, 'grow': 27.8, 'glow': 72.2}",True,False,within,True
+female-30-49-sedentary,Ginisang Monggo,186,False,below,"{'go': 0.0, 'grow': 35.0, 'glow': 65.0}",True,False,within,True
+female-30-49-sedentary,Ginisang Pechay with Egg,157,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,within,True
+female-30-49-sedentary,Ginisang Repolyo,264,False,below,"{'go': 0.0, 'grow': 26.3, 'glow': 73.7}",True,False,within,True
+female-30-49-sedentary,Ginisang Sardinas with Pechay,241,False,below,"{'go': 0.0, 'grow': 36.7, 'glow': 63.3}",True,False,within,True
+female-30-49-sedentary,Ginisang Sayote,257,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,within,True
+female-30-49-sedentary,Ginisang Sayote with Egg,170,False,below,"{'go': 0.0, 'grow': 19.6, 'glow': 80.4}",True,False,within,True
+female-30-49-sedentary,Ginisang Upo with Ground Pork,250,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,within,True
+female-30-49-sedentary,Igado,210,False,below,"{'go': 0.0, 'grow': 79.3, 'glow': 20.7}",False,False,within,False
+female-30-49-sedentary,Inabraw nga Kalabasa ken Marunggay,41,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+female-30-49-sedentary,Insarabasab,226,False,below,"{'go': 0.0, 'grow': 83.3, 'glow': 16.7}",False,False,within,False
+female-30-49-sedentary,Lumpiang Togue,351,False,within,"{'go': 0.0, 'grow': 23.5, 'glow': 76.5}",True,True,above,False
+female-30-49-sedentary,Paksiw na Galunggong,137,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,within,False
+female-30-49-sedentary,Pesang Tilapia,160,False,below,"{'go': 0.0, 'grow': 51.1, 'glow': 48.9}",False,False,within,False
+female-30-49-sedentary,Poqui Poqui,231,False,below,"{'go': 0.0, 'grow': 25.0, 'glow': 75.0}",True,False,within,True
+female-30-49-sedentary,Pork Adobo,282,False,within,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,within,False
+female-30-49-sedentary,Pork Giniling,476,False,above,"{'go': 19.2, 'grow': 46.2, 'glow': 34.6}",False,False,above,False
+female-30-49-sedentary,Sarciadong Galunggong,268,False,below,"{'go': 0.0, 'grow': 66.7, 'glow': 33.3}",False,False,within,False
+female-30-49-sedentary,Sinigang na Baboy,260,False,below,"{'go': 0.0, 'grow': 38.3, 'glow': 61.7}",True,False,within,True
+female-30-49-sedentary,Tokwa’t Kangkong in Oyster Sauce,300,False,within,"{'go': 0.0, 'grow': 63.2, 'glow': 36.8}",False,False,within,False
+female-30-49-sedentary,Tortang Giniling,339,False,within,"{'go': 17.1, 'grow': 62.9, 'glow': 20.0}",False,False,above,False
+female-30-49-sedentary,Tortang Talong,233,False,below,"{'go': 0.0, 'grow': 29.4, 'glow': 70.6}",True,False,within,True
+female-30-49-moderately_active,Adobong Kangkong,128,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+female-30-49-moderately_active,Adobong Sitaw,111,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+female-30-49-moderately_active,Adobong Talong,79,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+female-30-49-moderately_active,Arroz Caldo,410,False,within,"{'go': 39.3, 'grow': 50.0, 'glow': 10.7}",False,False,within,False
+female-30-49-moderately_active,Chicken Adobo sa Sukang Iloko,308,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,within,False
+female-30-49-moderately_active,Chicken Afritada,340,False,within,"{'go': 23.5, 'grow': 39.2, 'glow': 37.3}",False,False,within,False
+female-30-49-moderately_active,Chicken Curry,466,False,within,"{'go': 28.6, 'grow': 47.6, 'glow': 23.8}",False,False,above,False
+female-30-49-moderately_active,Chicken Inasal-style Ilocano Marinade,311,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,within,False
+female-30-49-moderately_active,Chicken Sotanghon Soup,345,False,within,"{'go': 17.1, 'grow': 34.1, 'glow': 48.8}",False,False,within,False
+female-30-49-moderately_active,Chicken Tinola sa Sayote,347,False,within,"{'go': 0.0, 'grow': 56.1, 'glow': 43.9}",False,False,within,False
+female-30-49-moderately_active,Dinengdeng,178,False,below,"{'go': 0.0, 'grow': 30.8, 'glow': 69.2}",True,False,below,False
+female-30-49-moderately_active,Ginataang Kalabasa at Sitaw,253,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,within,False
+female-30-49-moderately_active,Ginataang Langka,293,False,below,"{'go': 0.0, 'grow': 6.7, 'glow': 93.3}",False,False,within,False
+female-30-49-moderately_active,Ginataang Monggo with Malunggay,356,False,within,"{'go': 0.0, 'grow': 39.1, 'glow': 60.9}",True,True,within,True
+female-30-49-moderately_active,Ginataang Tilapia,288,False,below,"{'go': 0.0, 'grow': 88.9, 'glow': 11.1}",False,False,within,False
+female-30-49-moderately_active,Ginisang Ampalaya with Egg,195,False,below,"{'go': 0.0, 'grow': 25.6, 'glow': 74.4}",True,False,below,False
+female-30-49-moderately_active,Ginisang Buridibud,122,False,below,"{'go': 50.0, 'grow': 0.0, 'glow': 50.0}",False,False,below,False
+female-30-49-moderately_active,Ginisang Corned Beef with Potato,252,False,below,"{'go': 29.3, 'grow': 41.5, 'glow': 29.3}",False,False,within,False
+female-30-49-moderately_active,Ginisang Kalabasa with Egg,141,False,below,"{'go': 0.0, 'grow': 27.8, 'glow': 72.2}",True,False,below,False
+female-30-49-moderately_active,Ginisang Monggo,186,False,below,"{'go': 0.0, 'grow': 35.0, 'glow': 65.0}",True,False,below,False
+female-30-49-moderately_active,Ginisang Pechay with Egg,157,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,below,False
+female-30-49-moderately_active,Ginisang Repolyo,264,False,below,"{'go': 0.0, 'grow': 26.3, 'glow': 73.7}",True,False,within,True
+female-30-49-moderately_active,Ginisang Sardinas with Pechay,241,False,below,"{'go': 0.0, 'grow': 36.7, 'glow': 63.3}",True,False,within,True
+female-30-49-moderately_active,Ginisang Sayote,257,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,within,True
+female-30-49-moderately_active,Ginisang Sayote with Egg,170,False,below,"{'go': 0.0, 'grow': 19.6, 'glow': 80.4}",True,False,below,False
+female-30-49-moderately_active,Ginisang Upo with Ground Pork,250,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,within,True
+female-30-49-moderately_active,Igado,210,False,below,"{'go': 0.0, 'grow': 79.3, 'glow': 20.7}",False,False,within,False
+female-30-49-moderately_active,Inabraw nga Kalabasa ken Marunggay,41,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+female-30-49-moderately_active,Insarabasab,226,False,below,"{'go': 0.0, 'grow': 83.3, 'glow': 16.7}",False,False,within,False
+female-30-49-moderately_active,Lumpiang Togue,351,False,within,"{'go': 0.0, 'grow': 23.5, 'glow': 76.5}",True,True,within,True
+female-30-49-moderately_active,Paksiw na Galunggong,137,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,below,False
+female-30-49-moderately_active,Pesang Tilapia,160,False,below,"{'go': 0.0, 'grow': 51.1, 'glow': 48.9}",False,False,below,False
+female-30-49-moderately_active,Poqui Poqui,231,False,below,"{'go': 0.0, 'grow': 25.0, 'glow': 75.0}",True,False,within,True
+female-30-49-moderately_active,Pork Adobo,282,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,within,False
+female-30-49-moderately_active,Pork Giniling,476,False,within,"{'go': 19.2, 'grow': 46.2, 'glow': 34.6}",False,False,above,False
+female-30-49-moderately_active,Sarciadong Galunggong,268,False,below,"{'go': 0.0, 'grow': 66.7, 'glow': 33.3}",False,False,within,False
+female-30-49-moderately_active,Sinigang na Baboy,260,False,below,"{'go': 0.0, 'grow': 38.3, 'glow': 61.7}",True,False,within,True
+female-30-49-moderately_active,Tokwa’t Kangkong in Oyster Sauce,300,False,below,"{'go': 0.0, 'grow': 63.2, 'glow': 36.8}",False,False,within,False
+female-30-49-moderately_active,Tortang Giniling,339,False,within,"{'go': 17.1, 'grow': 62.9, 'glow': 20.0}",False,False,within,False
+female-30-49-moderately_active,Tortang Talong,233,False,below,"{'go': 0.0, 'grow': 29.4, 'glow': 70.6}",True,False,within,True
+female-30-49-active,Adobong Kangkong,128,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+female-30-49-active,Adobong Sitaw,111,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+female-30-49-active,Adobong Talong,79,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+female-30-49-active,Arroz Caldo,410,False,within,"{'go': 39.3, 'grow': 50.0, 'glow': 10.7}",False,False,within,False
+female-30-49-active,Chicken Adobo sa Sukang Iloko,308,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,within,False
+female-30-49-active,Chicken Afritada,340,False,below,"{'go': 23.5, 'grow': 39.2, 'glow': 37.3}",False,False,within,False
+female-30-49-active,Chicken Curry,466,False,within,"{'go': 28.6, 'grow': 47.6, 'glow': 23.8}",False,False,within,False
+female-30-49-active,Chicken Inasal-style Ilocano Marinade,311,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,within,False
+female-30-49-active,Chicken Sotanghon Soup,345,False,below,"{'go': 17.1, 'grow': 34.1, 'glow': 48.8}",False,False,within,False
+female-30-49-active,Chicken Tinola sa Sayote,347,False,below,"{'go': 0.0, 'grow': 56.1, 'glow': 43.9}",False,False,within,False
+female-30-49-active,Dinengdeng,178,False,below,"{'go': 0.0, 'grow': 30.8, 'glow': 69.2}",True,False,below,False
+female-30-49-active,Ginataang Kalabasa at Sitaw,253,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+female-30-49-active,Ginataang Langka,293,False,below,"{'go': 0.0, 'grow': 6.7, 'glow': 93.3}",False,False,below,False
+female-30-49-active,Ginataang Monggo with Malunggay,356,False,below,"{'go': 0.0, 'grow': 39.1, 'glow': 60.9}",True,False,within,True
+female-30-49-active,Ginataang Tilapia,288,False,below,"{'go': 0.0, 'grow': 88.9, 'glow': 11.1}",False,False,below,False
+female-30-49-active,Ginisang Ampalaya with Egg,195,False,below,"{'go': 0.0, 'grow': 25.6, 'glow': 74.4}",True,False,below,False
+female-30-49-active,Ginisang Buridibud,122,False,below,"{'go': 50.0, 'grow': 0.0, 'glow': 50.0}",False,False,below,False
+female-30-49-active,Ginisang Corned Beef with Potato,252,False,below,"{'go': 29.3, 'grow': 41.5, 'glow': 29.3}",False,False,below,False
+female-30-49-active,Ginisang Kalabasa with Egg,141,False,below,"{'go': 0.0, 'grow': 27.8, 'glow': 72.2}",True,False,below,False
+female-30-49-active,Ginisang Monggo,186,False,below,"{'go': 0.0, 'grow': 35.0, 'glow': 65.0}",True,False,below,False
+female-30-49-active,Ginisang Pechay with Egg,157,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,below,False
+female-30-49-active,Ginisang Repolyo,264,False,below,"{'go': 0.0, 'grow': 26.3, 'glow': 73.7}",True,False,below,False
+female-30-49-active,Ginisang Sardinas with Pechay,241,False,below,"{'go': 0.0, 'grow': 36.7, 'glow': 63.3}",True,False,below,False
+female-30-49-active,Ginisang Sayote,257,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,below,False
+female-30-49-active,Ginisang Sayote with Egg,170,False,below,"{'go': 0.0, 'grow': 19.6, 'glow': 80.4}",True,False,below,False
+female-30-49-active,Ginisang Upo with Ground Pork,250,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,below,False
+female-30-49-active,Igado,210,False,below,"{'go': 0.0, 'grow': 79.3, 'glow': 20.7}",False,False,below,False
+female-30-49-active,Inabraw nga Kalabasa ken Marunggay,41,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+female-30-49-active,Insarabasab,226,False,below,"{'go': 0.0, 'grow': 83.3, 'glow': 16.7}",False,False,below,False
+female-30-49-active,Lumpiang Togue,351,False,below,"{'go': 0.0, 'grow': 23.5, 'glow': 76.5}",True,False,within,True
+female-30-49-active,Paksiw na Galunggong,137,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,below,False
+female-30-49-active,Pesang Tilapia,160,False,below,"{'go': 0.0, 'grow': 51.1, 'glow': 48.9}",False,False,below,False
+female-30-49-active,Poqui Poqui,231,False,below,"{'go': 0.0, 'grow': 25.0, 'glow': 75.0}",True,False,below,False
+female-30-49-active,Pork Adobo,282,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,below,False
+female-30-49-active,Pork Giniling,476,False,within,"{'go': 19.2, 'grow': 46.2, 'glow': 34.6}",False,False,within,False
+female-30-49-active,Sarciadong Galunggong,268,False,below,"{'go': 0.0, 'grow': 66.7, 'glow': 33.3}",False,False,below,False
+female-30-49-active,Sinigang na Baboy,260,False,below,"{'go': 0.0, 'grow': 38.3, 'glow': 61.7}",True,False,below,False
+female-30-49-active,Tokwa’t Kangkong in Oyster Sauce,300,False,below,"{'go': 0.0, 'grow': 63.2, 'glow': 36.8}",False,False,within,False
+female-30-49-active,Tortang Giniling,339,False,below,"{'go': 17.1, 'grow': 62.9, 'glow': 20.0}",False,False,within,False
+female-30-49-active,Tortang Talong,233,False,below,"{'go': 0.0, 'grow': 29.4, 'glow': 70.6}",True,False,below,False
+male-50-59-sedentary,Adobong Kangkong,128,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-50-59-sedentary,Adobong Sitaw,111,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-50-59-sedentary,Adobong Talong,79,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-50-59-sedentary,Arroz Caldo,410,False,within,"{'go': 39.3, 'grow': 50.0, 'glow': 10.7}",False,False,within,False
+male-50-59-sedentary,Chicken Adobo sa Sukang Iloko,308,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,within,False
+male-50-59-sedentary,Chicken Afritada,340,False,below,"{'go': 23.5, 'grow': 39.2, 'glow': 37.3}",False,False,within,False
+male-50-59-sedentary,Chicken Curry,466,False,within,"{'go': 28.6, 'grow': 47.6, 'glow': 23.8}",False,False,within,False
+male-50-59-sedentary,Chicken Inasal-style Ilocano Marinade,311,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,within,False
+male-50-59-sedentary,Chicken Sotanghon Soup,345,False,below,"{'go': 17.1, 'grow': 34.1, 'glow': 48.8}",False,False,within,False
+male-50-59-sedentary,Chicken Tinola sa Sayote,347,False,below,"{'go': 0.0, 'grow': 56.1, 'glow': 43.9}",False,False,within,False
+male-50-59-sedentary,Dinengdeng,178,False,below,"{'go': 0.0, 'grow': 30.8, 'glow': 69.2}",True,False,below,False
+male-50-59-sedentary,Ginataang Kalabasa at Sitaw,253,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,within,False
+male-50-59-sedentary,Ginataang Langka,293,False,below,"{'go': 0.0, 'grow': 6.7, 'glow': 93.3}",False,False,within,False
+male-50-59-sedentary,Ginataang Monggo with Malunggay,356,False,below,"{'go': 0.0, 'grow': 39.1, 'glow': 60.9}",True,False,within,True
+male-50-59-sedentary,Ginataang Tilapia,288,False,below,"{'go': 0.0, 'grow': 88.9, 'glow': 11.1}",False,False,within,False
+male-50-59-sedentary,Ginisang Ampalaya with Egg,195,False,below,"{'go': 0.0, 'grow': 25.6, 'glow': 74.4}",True,False,below,False
+male-50-59-sedentary,Ginisang Buridibud,122,False,below,"{'go': 50.0, 'grow': 0.0, 'glow': 50.0}",False,False,below,False
+male-50-59-sedentary,Ginisang Corned Beef with Potato,252,False,below,"{'go': 29.3, 'grow': 41.5, 'glow': 29.3}",False,False,within,False
+male-50-59-sedentary,Ginisang Kalabasa with Egg,141,False,below,"{'go': 0.0, 'grow': 27.8, 'glow': 72.2}",True,False,below,False
+male-50-59-sedentary,Ginisang Monggo,186,False,below,"{'go': 0.0, 'grow': 35.0, 'glow': 65.0}",True,False,below,False
+male-50-59-sedentary,Ginisang Pechay with Egg,157,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,below,False
+male-50-59-sedentary,Ginisang Repolyo,264,False,below,"{'go': 0.0, 'grow': 26.3, 'glow': 73.7}",True,False,within,True
+male-50-59-sedentary,Ginisang Sardinas with Pechay,241,False,below,"{'go': 0.0, 'grow': 36.7, 'glow': 63.3}",True,False,within,True
+male-50-59-sedentary,Ginisang Sayote,257,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,within,True
+male-50-59-sedentary,Ginisang Sayote with Egg,170,False,below,"{'go': 0.0, 'grow': 19.6, 'glow': 80.4}",True,False,below,False
+male-50-59-sedentary,Ginisang Upo with Ground Pork,250,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,within,True
+male-50-59-sedentary,Igado,210,False,below,"{'go': 0.0, 'grow': 79.3, 'glow': 20.7}",False,False,below,False
+male-50-59-sedentary,Inabraw nga Kalabasa ken Marunggay,41,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-50-59-sedentary,Insarabasab,226,False,below,"{'go': 0.0, 'grow': 83.3, 'glow': 16.7}",False,False,below,False
+male-50-59-sedentary,Lumpiang Togue,351,False,below,"{'go': 0.0, 'grow': 23.5, 'glow': 76.5}",True,False,within,True
+male-50-59-sedentary,Paksiw na Galunggong,137,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,below,False
+male-50-59-sedentary,Pesang Tilapia,160,False,below,"{'go': 0.0, 'grow': 51.1, 'glow': 48.9}",False,False,below,False
+male-50-59-sedentary,Poqui Poqui,231,False,below,"{'go': 0.0, 'grow': 25.0, 'glow': 75.0}",True,False,below,False
+male-50-59-sedentary,Pork Adobo,282,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,within,False
+male-50-59-sedentary,Pork Giniling,476,False,within,"{'go': 19.2, 'grow': 46.2, 'glow': 34.6}",False,False,within,False
+male-50-59-sedentary,Sarciadong Galunggong,268,False,below,"{'go': 0.0, 'grow': 66.7, 'glow': 33.3}",False,False,within,False
+male-50-59-sedentary,Sinigang na Baboy,260,False,below,"{'go': 0.0, 'grow': 38.3, 'glow': 61.7}",True,False,within,True
+male-50-59-sedentary,Tokwa’t Kangkong in Oyster Sauce,300,False,below,"{'go': 0.0, 'grow': 63.2, 'glow': 36.8}",False,False,within,False
+male-50-59-sedentary,Tortang Giniling,339,False,below,"{'go': 17.1, 'grow': 62.9, 'glow': 20.0}",False,False,within,False
+male-50-59-sedentary,Tortang Talong,233,False,below,"{'go': 0.0, 'grow': 29.4, 'glow': 70.6}",True,False,below,False
+male-50-59-moderately_active,Adobong Kangkong,128,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-50-59-moderately_active,Adobong Sitaw,111,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-50-59-moderately_active,Adobong Talong,79,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-50-59-moderately_active,Arroz Caldo,410,False,below,"{'go': 39.3, 'grow': 50.0, 'glow': 10.7}",False,False,within,False
+male-50-59-moderately_active,Chicken Adobo sa Sukang Iloko,308,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,below,False
+male-50-59-moderately_active,Chicken Afritada,340,False,below,"{'go': 23.5, 'grow': 39.2, 'glow': 37.3}",False,False,below,False
+male-50-59-moderately_active,Chicken Curry,466,False,within,"{'go': 28.6, 'grow': 47.6, 'glow': 23.8}",False,False,within,False
+male-50-59-moderately_active,Chicken Inasal-style Ilocano Marinade,311,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,below,False
+male-50-59-moderately_active,Chicken Sotanghon Soup,345,False,below,"{'go': 17.1, 'grow': 34.1, 'glow': 48.8}",False,False,below,False
+male-50-59-moderately_active,Chicken Tinola sa Sayote,347,False,below,"{'go': 0.0, 'grow': 56.1, 'glow': 43.9}",False,False,within,False
+male-50-59-moderately_active,Dinengdeng,178,False,below,"{'go': 0.0, 'grow': 30.8, 'glow': 69.2}",True,False,below,False
+male-50-59-moderately_active,Ginataang Kalabasa at Sitaw,253,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-50-59-moderately_active,Ginataang Langka,293,False,below,"{'go': 0.0, 'grow': 6.7, 'glow': 93.3}",False,False,below,False
+male-50-59-moderately_active,Ginataang Monggo with Malunggay,356,False,below,"{'go': 0.0, 'grow': 39.1, 'glow': 60.9}",True,False,within,True
+male-50-59-moderately_active,Ginataang Tilapia,288,False,below,"{'go': 0.0, 'grow': 88.9, 'glow': 11.1}",False,False,below,False
+male-50-59-moderately_active,Ginisang Ampalaya with Egg,195,False,below,"{'go': 0.0, 'grow': 25.6, 'glow': 74.4}",True,False,below,False
+male-50-59-moderately_active,Ginisang Buridibud,122,False,below,"{'go': 50.0, 'grow': 0.0, 'glow': 50.0}",False,False,below,False
+male-50-59-moderately_active,Ginisang Corned Beef with Potato,252,False,below,"{'go': 29.3, 'grow': 41.5, 'glow': 29.3}",False,False,below,False
+male-50-59-moderately_active,Ginisang Kalabasa with Egg,141,False,below,"{'go': 0.0, 'grow': 27.8, 'glow': 72.2}",True,False,below,False
+male-50-59-moderately_active,Ginisang Monggo,186,False,below,"{'go': 0.0, 'grow': 35.0, 'glow': 65.0}",True,False,below,False
+male-50-59-moderately_active,Ginisang Pechay with Egg,157,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,below,False
+male-50-59-moderately_active,Ginisang Repolyo,264,False,below,"{'go': 0.0, 'grow': 26.3, 'glow': 73.7}",True,False,below,False
+male-50-59-moderately_active,Ginisang Sardinas with Pechay,241,False,below,"{'go': 0.0, 'grow': 36.7, 'glow': 63.3}",True,False,below,False
+male-50-59-moderately_active,Ginisang Sayote,257,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,below,False
+male-50-59-moderately_active,Ginisang Sayote with Egg,170,False,below,"{'go': 0.0, 'grow': 19.6, 'glow': 80.4}",True,False,below,False
+male-50-59-moderately_active,Ginisang Upo with Ground Pork,250,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,below,False
+male-50-59-moderately_active,Igado,210,False,below,"{'go': 0.0, 'grow': 79.3, 'glow': 20.7}",False,False,below,False
+male-50-59-moderately_active,Inabraw nga Kalabasa ken Marunggay,41,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-50-59-moderately_active,Insarabasab,226,False,below,"{'go': 0.0, 'grow': 83.3, 'glow': 16.7}",False,False,below,False
+male-50-59-moderately_active,Lumpiang Togue,351,False,below,"{'go': 0.0, 'grow': 23.5, 'glow': 76.5}",True,False,within,True
+male-50-59-moderately_active,Paksiw na Galunggong,137,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,below,False
+male-50-59-moderately_active,Pesang Tilapia,160,False,below,"{'go': 0.0, 'grow': 51.1, 'glow': 48.9}",False,False,below,False
+male-50-59-moderately_active,Poqui Poqui,231,False,below,"{'go': 0.0, 'grow': 25.0, 'glow': 75.0}",True,False,below,False
+male-50-59-moderately_active,Pork Adobo,282,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,below,False
+male-50-59-moderately_active,Pork Giniling,476,False,within,"{'go': 19.2, 'grow': 46.2, 'glow': 34.6}",False,False,within,False
+male-50-59-moderately_active,Sarciadong Galunggong,268,False,below,"{'go': 0.0, 'grow': 66.7, 'glow': 33.3}",False,False,below,False
+male-50-59-moderately_active,Sinigang na Baboy,260,False,below,"{'go': 0.0, 'grow': 38.3, 'glow': 61.7}",True,False,below,False
+male-50-59-moderately_active,Tokwa’t Kangkong in Oyster Sauce,300,False,below,"{'go': 0.0, 'grow': 63.2, 'glow': 36.8}",False,False,below,False
+male-50-59-moderately_active,Tortang Giniling,339,False,below,"{'go': 17.1, 'grow': 62.9, 'glow': 20.0}",False,False,below,False
+male-50-59-moderately_active,Tortang Talong,233,False,below,"{'go': 0.0, 'grow': 29.4, 'glow': 70.6}",True,False,below,False
+male-50-59-active,Adobong Kangkong,128,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-50-59-active,Adobong Sitaw,111,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-50-59-active,Adobong Talong,79,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-50-59-active,Arroz Caldo,410,False,below,"{'go': 39.3, 'grow': 50.0, 'glow': 10.7}",False,False,below,False
+male-50-59-active,Chicken Adobo sa Sukang Iloko,308,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,below,False
+male-50-59-active,Chicken Afritada,340,False,below,"{'go': 23.5, 'grow': 39.2, 'glow': 37.3}",False,False,below,False
+male-50-59-active,Chicken Curry,466,False,below,"{'go': 28.6, 'grow': 47.6, 'glow': 23.8}",False,False,below,False
+male-50-59-active,Chicken Inasal-style Ilocano Marinade,311,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,below,False
+male-50-59-active,Chicken Sotanghon Soup,345,False,below,"{'go': 17.1, 'grow': 34.1, 'glow': 48.8}",False,False,below,False
+male-50-59-active,Chicken Tinola sa Sayote,347,False,below,"{'go': 0.0, 'grow': 56.1, 'glow': 43.9}",False,False,below,False
+male-50-59-active,Dinengdeng,178,False,below,"{'go': 0.0, 'grow': 30.8, 'glow': 69.2}",True,False,below,False
+male-50-59-active,Ginataang Kalabasa at Sitaw,253,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-50-59-active,Ginataang Langka,293,False,below,"{'go': 0.0, 'grow': 6.7, 'glow': 93.3}",False,False,below,False
+male-50-59-active,Ginataang Monggo with Malunggay,356,False,below,"{'go': 0.0, 'grow': 39.1, 'glow': 60.9}",True,False,below,False
+male-50-59-active,Ginataang Tilapia,288,False,below,"{'go': 0.0, 'grow': 88.9, 'glow': 11.1}",False,False,below,False
+male-50-59-active,Ginisang Ampalaya with Egg,195,False,below,"{'go': 0.0, 'grow': 25.6, 'glow': 74.4}",True,False,below,False
+male-50-59-active,Ginisang Buridibud,122,False,below,"{'go': 50.0, 'grow': 0.0, 'glow': 50.0}",False,False,below,False
+male-50-59-active,Ginisang Corned Beef with Potato,252,False,below,"{'go': 29.3, 'grow': 41.5, 'glow': 29.3}",False,False,below,False
+male-50-59-active,Ginisang Kalabasa with Egg,141,False,below,"{'go': 0.0, 'grow': 27.8, 'glow': 72.2}",True,False,below,False
+male-50-59-active,Ginisang Monggo,186,False,below,"{'go': 0.0, 'grow': 35.0, 'glow': 65.0}",True,False,below,False
+male-50-59-active,Ginisang Pechay with Egg,157,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,below,False
+male-50-59-active,Ginisang Repolyo,264,False,below,"{'go': 0.0, 'grow': 26.3, 'glow': 73.7}",True,False,below,False
+male-50-59-active,Ginisang Sardinas with Pechay,241,False,below,"{'go': 0.0, 'grow': 36.7, 'glow': 63.3}",True,False,below,False
+male-50-59-active,Ginisang Sayote,257,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,below,False
+male-50-59-active,Ginisang Sayote with Egg,170,False,below,"{'go': 0.0, 'grow': 19.6, 'glow': 80.4}",True,False,below,False
+male-50-59-active,Ginisang Upo with Ground Pork,250,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,below,False
+male-50-59-active,Igado,210,False,below,"{'go': 0.0, 'grow': 79.3, 'glow': 20.7}",False,False,below,False
+male-50-59-active,Inabraw nga Kalabasa ken Marunggay,41,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-50-59-active,Insarabasab,226,False,below,"{'go': 0.0, 'grow': 83.3, 'glow': 16.7}",False,False,below,False
+male-50-59-active,Lumpiang Togue,351,False,below,"{'go': 0.0, 'grow': 23.5, 'glow': 76.5}",True,False,below,False
+male-50-59-active,Paksiw na Galunggong,137,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,below,False
+male-50-59-active,Pesang Tilapia,160,False,below,"{'go': 0.0, 'grow': 51.1, 'glow': 48.9}",False,False,below,False
+male-50-59-active,Poqui Poqui,231,False,below,"{'go': 0.0, 'grow': 25.0, 'glow': 75.0}",True,False,below,False
+male-50-59-active,Pork Adobo,282,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,below,False
+male-50-59-active,Pork Giniling,476,False,below,"{'go': 19.2, 'grow': 46.2, 'glow': 34.6}",False,False,within,False
+male-50-59-active,Sarciadong Galunggong,268,False,below,"{'go': 0.0, 'grow': 66.7, 'glow': 33.3}",False,False,below,False
+male-50-59-active,Sinigang na Baboy,260,False,below,"{'go': 0.0, 'grow': 38.3, 'glow': 61.7}",True,False,below,False
+male-50-59-active,Tokwa’t Kangkong in Oyster Sauce,300,False,below,"{'go': 0.0, 'grow': 63.2, 'glow': 36.8}",False,False,below,False
+male-50-59-active,Tortang Giniling,339,False,below,"{'go': 17.1, 'grow': 62.9, 'glow': 20.0}",False,False,below,False
+male-50-59-active,Tortang Talong,233,False,below,"{'go': 0.0, 'grow': 29.4, 'glow': 70.6}",True,False,below,False
+female-50-59-sedentary,Adobong Kangkong,128,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,within,False
+female-50-59-sedentary,Adobong Sitaw,111,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+female-50-59-sedentary,Adobong Talong,79,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+female-50-59-sedentary,Arroz Caldo,410,False,within,"{'go': 39.3, 'grow': 50.0, 'glow': 10.7}",False,False,above,False
+female-50-59-sedentary,Chicken Adobo sa Sukang Iloko,308,False,within,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,within,False
+female-50-59-sedentary,Chicken Afritada,340,False,within,"{'go': 23.5, 'grow': 39.2, 'glow': 37.3}",False,False,above,False
+female-50-59-sedentary,Chicken Curry,466,False,above,"{'go': 28.6, 'grow': 47.6, 'glow': 23.8}",False,False,above,False
+female-50-59-sedentary,Chicken Inasal-style Ilocano Marinade,311,False,within,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,within,False
+female-50-59-sedentary,Chicken Sotanghon Soup,345,False,within,"{'go': 17.1, 'grow': 34.1, 'glow': 48.8}",False,False,above,False
+female-50-59-sedentary,Chicken Tinola sa Sayote,347,False,within,"{'go': 0.0, 'grow': 56.1, 'glow': 43.9}",False,False,above,False
+female-50-59-sedentary,Dinengdeng,178,False,below,"{'go': 0.0, 'grow': 30.8, 'glow': 69.2}",True,False,within,True
+female-50-59-sedentary,Ginataang Kalabasa at Sitaw,253,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,within,False
+female-50-59-sedentary,Ginataang Langka,293,False,within,"{'go': 0.0, 'grow': 6.7, 'glow': 93.3}",False,False,within,False
+female-50-59-sedentary,Ginataang Monggo with Malunggay,356,False,within,"{'go': 0.0, 'grow': 39.1, 'glow': 60.9}",True,True,above,False
+female-50-59-sedentary,Ginataang Tilapia,288,False,within,"{'go': 0.0, 'grow': 88.9, 'glow': 11.1}",False,False,within,False
+female-50-59-sedentary,Ginisang Ampalaya with Egg,195,False,below,"{'go': 0.0, 'grow': 25.6, 'glow': 74.4}",True,False,within,True
+female-50-59-sedentary,Ginisang Buridibud,122,False,below,"{'go': 50.0, 'grow': 0.0, 'glow': 50.0}",False,False,within,False
+female-50-59-sedentary,Ginisang Corned Beef with Potato,252,False,below,"{'go': 29.3, 'grow': 41.5, 'glow': 29.3}",False,False,within,False
+female-50-59-sedentary,Ginisang Kalabasa with Egg,141,False,below,"{'go': 0.0, 'grow': 27.8, 'glow': 72.2}",True,False,within,True
+female-50-59-sedentary,Ginisang Monggo,186,False,below,"{'go': 0.0, 'grow': 35.0, 'glow': 65.0}",True,False,within,True
+female-50-59-sedentary,Ginisang Pechay with Egg,157,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,within,True
+female-50-59-sedentary,Ginisang Repolyo,264,False,below,"{'go': 0.0, 'grow': 26.3, 'glow': 73.7}",True,False,within,True
+female-50-59-sedentary,Ginisang Sardinas with Pechay,241,False,below,"{'go': 0.0, 'grow': 36.7, 'glow': 63.3}",True,False,within,True
+female-50-59-sedentary,Ginisang Sayote,257,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,within,True
+female-50-59-sedentary,Ginisang Sayote with Egg,170,False,below,"{'go': 0.0, 'grow': 19.6, 'glow': 80.4}",True,False,within,True
+female-50-59-sedentary,Ginisang Upo with Ground Pork,250,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,within,True
+female-50-59-sedentary,Igado,210,False,below,"{'go': 0.0, 'grow': 79.3, 'glow': 20.7}",False,False,within,False
+female-50-59-sedentary,Inabraw nga Kalabasa ken Marunggay,41,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+female-50-59-sedentary,Insarabasab,226,False,below,"{'go': 0.0, 'grow': 83.3, 'glow': 16.7}",False,False,within,False
+female-50-59-sedentary,Lumpiang Togue,351,False,within,"{'go': 0.0, 'grow': 23.5, 'glow': 76.5}",True,True,above,False
+female-50-59-sedentary,Paksiw na Galunggong,137,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,within,False
+female-50-59-sedentary,Pesang Tilapia,160,False,below,"{'go': 0.0, 'grow': 51.1, 'glow': 48.9}",False,False,within,False
+female-50-59-sedentary,Poqui Poqui,231,False,below,"{'go': 0.0, 'grow': 25.0, 'glow': 75.0}",True,False,within,True
+female-50-59-sedentary,Pork Adobo,282,False,within,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,within,False
+female-50-59-sedentary,Pork Giniling,476,False,above,"{'go': 19.2, 'grow': 46.2, 'glow': 34.6}",False,False,above,False
+female-50-59-sedentary,Sarciadong Galunggong,268,False,below,"{'go': 0.0, 'grow': 66.7, 'glow': 33.3}",False,False,within,False
+female-50-59-sedentary,Sinigang na Baboy,260,False,below,"{'go': 0.0, 'grow': 38.3, 'glow': 61.7}",True,False,within,True
+female-50-59-sedentary,Tokwa’t Kangkong in Oyster Sauce,300,False,within,"{'go': 0.0, 'grow': 63.2, 'glow': 36.8}",False,False,within,False
+female-50-59-sedentary,Tortang Giniling,339,False,within,"{'go': 17.1, 'grow': 62.9, 'glow': 20.0}",False,False,above,False
+female-50-59-sedentary,Tortang Talong,233,False,below,"{'go': 0.0, 'grow': 29.4, 'glow': 70.6}",True,False,within,True
+female-50-59-moderately_active,Adobong Kangkong,128,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+female-50-59-moderately_active,Adobong Sitaw,111,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+female-50-59-moderately_active,Adobong Talong,79,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+female-50-59-moderately_active,Arroz Caldo,410,False,within,"{'go': 39.3, 'grow': 50.0, 'glow': 10.7}",False,False,within,False
+female-50-59-moderately_active,Chicken Adobo sa Sukang Iloko,308,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,within,False
+female-50-59-moderately_active,Chicken Afritada,340,False,within,"{'go': 23.5, 'grow': 39.2, 'glow': 37.3}",False,False,within,False
+female-50-59-moderately_active,Chicken Curry,466,False,within,"{'go': 28.6, 'grow': 47.6, 'glow': 23.8}",False,False,above,False
+female-50-59-moderately_active,Chicken Inasal-style Ilocano Marinade,311,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,within,False
+female-50-59-moderately_active,Chicken Sotanghon Soup,345,False,within,"{'go': 17.1, 'grow': 34.1, 'glow': 48.8}",False,False,within,False
+female-50-59-moderately_active,Chicken Tinola sa Sayote,347,False,within,"{'go': 0.0, 'grow': 56.1, 'glow': 43.9}",False,False,within,False
+female-50-59-moderately_active,Dinengdeng,178,False,below,"{'go': 0.0, 'grow': 30.8, 'glow': 69.2}",True,False,below,False
+female-50-59-moderately_active,Ginataang Kalabasa at Sitaw,253,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,within,False
+female-50-59-moderately_active,Ginataang Langka,293,False,below,"{'go': 0.0, 'grow': 6.7, 'glow': 93.3}",False,False,within,False
+female-50-59-moderately_active,Ginataang Monggo with Malunggay,356,False,within,"{'go': 0.0, 'grow': 39.1, 'glow': 60.9}",True,True,within,True
+female-50-59-moderately_active,Ginataang Tilapia,288,False,below,"{'go': 0.0, 'grow': 88.9, 'glow': 11.1}",False,False,within,False
+female-50-59-moderately_active,Ginisang Ampalaya with Egg,195,False,below,"{'go': 0.0, 'grow': 25.6, 'glow': 74.4}",True,False,below,False
+female-50-59-moderately_active,Ginisang Buridibud,122,False,below,"{'go': 50.0, 'grow': 0.0, 'glow': 50.0}",False,False,below,False
+female-50-59-moderately_active,Ginisang Corned Beef with Potato,252,False,below,"{'go': 29.3, 'grow': 41.5, 'glow': 29.3}",False,False,within,False
+female-50-59-moderately_active,Ginisang Kalabasa with Egg,141,False,below,"{'go': 0.0, 'grow': 27.8, 'glow': 72.2}",True,False,below,False
+female-50-59-moderately_active,Ginisang Monggo,186,False,below,"{'go': 0.0, 'grow': 35.0, 'glow': 65.0}",True,False,below,False
+female-50-59-moderately_active,Ginisang Pechay with Egg,157,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,below,False
+female-50-59-moderately_active,Ginisang Repolyo,264,False,below,"{'go': 0.0, 'grow': 26.3, 'glow': 73.7}",True,False,within,True
+female-50-59-moderately_active,Ginisang Sardinas with Pechay,241,False,below,"{'go': 0.0, 'grow': 36.7, 'glow': 63.3}",True,False,within,True
+female-50-59-moderately_active,Ginisang Sayote,257,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,within,True
+female-50-59-moderately_active,Ginisang Sayote with Egg,170,False,below,"{'go': 0.0, 'grow': 19.6, 'glow': 80.4}",True,False,below,False
+female-50-59-moderately_active,Ginisang Upo with Ground Pork,250,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,within,True
+female-50-59-moderately_active,Igado,210,False,below,"{'go': 0.0, 'grow': 79.3, 'glow': 20.7}",False,False,within,False
+female-50-59-moderately_active,Inabraw nga Kalabasa ken Marunggay,41,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+female-50-59-moderately_active,Insarabasab,226,False,below,"{'go': 0.0, 'grow': 83.3, 'glow': 16.7}",False,False,within,False
+female-50-59-moderately_active,Lumpiang Togue,351,False,within,"{'go': 0.0, 'grow': 23.5, 'glow': 76.5}",True,True,within,True
+female-50-59-moderately_active,Paksiw na Galunggong,137,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,below,False
+female-50-59-moderately_active,Pesang Tilapia,160,False,below,"{'go': 0.0, 'grow': 51.1, 'glow': 48.9}",False,False,below,False
+female-50-59-moderately_active,Poqui Poqui,231,False,below,"{'go': 0.0, 'grow': 25.0, 'glow': 75.0}",True,False,within,True
+female-50-59-moderately_active,Pork Adobo,282,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,within,False
+female-50-59-moderately_active,Pork Giniling,476,False,within,"{'go': 19.2, 'grow': 46.2, 'glow': 34.6}",False,False,above,False
+female-50-59-moderately_active,Sarciadong Galunggong,268,False,below,"{'go': 0.0, 'grow': 66.7, 'glow': 33.3}",False,False,within,False
+female-50-59-moderately_active,Sinigang na Baboy,260,False,below,"{'go': 0.0, 'grow': 38.3, 'glow': 61.7}",True,False,within,True
+female-50-59-moderately_active,Tokwa’t Kangkong in Oyster Sauce,300,False,below,"{'go': 0.0, 'grow': 63.2, 'glow': 36.8}",False,False,within,False
+female-50-59-moderately_active,Tortang Giniling,339,False,within,"{'go': 17.1, 'grow': 62.9, 'glow': 20.0}",False,False,within,False
+female-50-59-moderately_active,Tortang Talong,233,False,below,"{'go': 0.0, 'grow': 29.4, 'glow': 70.6}",True,False,within,True
+female-50-59-active,Adobong Kangkong,128,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+female-50-59-active,Adobong Sitaw,111,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+female-50-59-active,Adobong Talong,79,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+female-50-59-active,Arroz Caldo,410,False,within,"{'go': 39.3, 'grow': 50.0, 'glow': 10.7}",False,False,within,False
+female-50-59-active,Chicken Adobo sa Sukang Iloko,308,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,within,False
+female-50-59-active,Chicken Afritada,340,False,below,"{'go': 23.5, 'grow': 39.2, 'glow': 37.3}",False,False,within,False
+female-50-59-active,Chicken Curry,466,False,within,"{'go': 28.6, 'grow': 47.6, 'glow': 23.8}",False,False,within,False
+female-50-59-active,Chicken Inasal-style Ilocano Marinade,311,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,within,False
+female-50-59-active,Chicken Sotanghon Soup,345,False,below,"{'go': 17.1, 'grow': 34.1, 'glow': 48.8}",False,False,within,False
+female-50-59-active,Chicken Tinola sa Sayote,347,False,below,"{'go': 0.0, 'grow': 56.1, 'glow': 43.9}",False,False,within,False
+female-50-59-active,Dinengdeng,178,False,below,"{'go': 0.0, 'grow': 30.8, 'glow': 69.2}",True,False,below,False
+female-50-59-active,Ginataang Kalabasa at Sitaw,253,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+female-50-59-active,Ginataang Langka,293,False,below,"{'go': 0.0, 'grow': 6.7, 'glow': 93.3}",False,False,below,False
+female-50-59-active,Ginataang Monggo with Malunggay,356,False,below,"{'go': 0.0, 'grow': 39.1, 'glow': 60.9}",True,False,within,True
+female-50-59-active,Ginataang Tilapia,288,False,below,"{'go': 0.0, 'grow': 88.9, 'glow': 11.1}",False,False,below,False
+female-50-59-active,Ginisang Ampalaya with Egg,195,False,below,"{'go': 0.0, 'grow': 25.6, 'glow': 74.4}",True,False,below,False
+female-50-59-active,Ginisang Buridibud,122,False,below,"{'go': 50.0, 'grow': 0.0, 'glow': 50.0}",False,False,below,False
+female-50-59-active,Ginisang Corned Beef with Potato,252,False,below,"{'go': 29.3, 'grow': 41.5, 'glow': 29.3}",False,False,below,False
+female-50-59-active,Ginisang Kalabasa with Egg,141,False,below,"{'go': 0.0, 'grow': 27.8, 'glow': 72.2}",True,False,below,False
+female-50-59-active,Ginisang Monggo,186,False,below,"{'go': 0.0, 'grow': 35.0, 'glow': 65.0}",True,False,below,False
+female-50-59-active,Ginisang Pechay with Egg,157,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,below,False
+female-50-59-active,Ginisang Repolyo,264,False,below,"{'go': 0.0, 'grow': 26.3, 'glow': 73.7}",True,False,below,False
+female-50-59-active,Ginisang Sardinas with Pechay,241,False,below,"{'go': 0.0, 'grow': 36.7, 'glow': 63.3}",True,False,below,False
+female-50-59-active,Ginisang Sayote,257,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,below,False
+female-50-59-active,Ginisang Sayote with Egg,170,False,below,"{'go': 0.0, 'grow': 19.6, 'glow': 80.4}",True,False,below,False
+female-50-59-active,Ginisang Upo with Ground Pork,250,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,below,False
+female-50-59-active,Igado,210,False,below,"{'go': 0.0, 'grow': 79.3, 'glow': 20.7}",False,False,below,False
+female-50-59-active,Inabraw nga Kalabasa ken Marunggay,41,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+female-50-59-active,Insarabasab,226,False,below,"{'go': 0.0, 'grow': 83.3, 'glow': 16.7}",False,False,below,False
+female-50-59-active,Lumpiang Togue,351,False,below,"{'go': 0.0, 'grow': 23.5, 'glow': 76.5}",True,False,within,True
+female-50-59-active,Paksiw na Galunggong,137,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,below,False
+female-50-59-active,Pesang Tilapia,160,False,below,"{'go': 0.0, 'grow': 51.1, 'glow': 48.9}",False,False,below,False
+female-50-59-active,Poqui Poqui,231,False,below,"{'go': 0.0, 'grow': 25.0, 'glow': 75.0}",True,False,below,False
+female-50-59-active,Pork Adobo,282,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,below,False
+female-50-59-active,Pork Giniling,476,False,within,"{'go': 19.2, 'grow': 46.2, 'glow': 34.6}",False,False,within,False
+female-50-59-active,Sarciadong Galunggong,268,False,below,"{'go': 0.0, 'grow': 66.7, 'glow': 33.3}",False,False,below,False
+female-50-59-active,Sinigang na Baboy,260,False,below,"{'go': 0.0, 'grow': 38.3, 'glow': 61.7}",True,False,below,False
+female-50-59-active,Tokwa’t Kangkong in Oyster Sauce,300,False,below,"{'go': 0.0, 'grow': 63.2, 'glow': 36.8}",False,False,within,False
+female-50-59-active,Tortang Giniling,339,False,below,"{'go': 17.1, 'grow': 62.9, 'glow': 20.0}",False,False,within,False
+female-50-59-active,Tortang Talong,233,False,below,"{'go': 0.0, 'grow': 29.4, 'glow': 70.6}",True,False,below,False
+male-60-69-sedentary,Adobong Kangkong,128,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-60-69-sedentary,Adobong Sitaw,111,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-60-69-sedentary,Adobong Talong,79,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-60-69-sedentary,Arroz Caldo,410,False,within,"{'go': 39.3, 'grow': 50.0, 'glow': 10.7}",False,False,within,False
+male-60-69-sedentary,Chicken Adobo sa Sukang Iloko,308,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,within,False
+male-60-69-sedentary,Chicken Afritada,340,False,within,"{'go': 23.5, 'grow': 39.2, 'glow': 37.3}",False,False,within,False
+male-60-69-sedentary,Chicken Curry,466,False,within,"{'go': 28.6, 'grow': 47.6, 'glow': 23.8}",False,False,above,False
+male-60-69-sedentary,Chicken Inasal-style Ilocano Marinade,311,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,within,False
+male-60-69-sedentary,Chicken Sotanghon Soup,345,False,within,"{'go': 17.1, 'grow': 34.1, 'glow': 48.8}",False,False,within,False
+male-60-69-sedentary,Chicken Tinola sa Sayote,347,False,within,"{'go': 0.0, 'grow': 56.1, 'glow': 43.9}",False,False,within,False
+male-60-69-sedentary,Dinengdeng,178,False,below,"{'go': 0.0, 'grow': 30.8, 'glow': 69.2}",True,False,below,False
+male-60-69-sedentary,Ginataang Kalabasa at Sitaw,253,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,within,False
+male-60-69-sedentary,Ginataang Langka,293,False,below,"{'go': 0.0, 'grow': 6.7, 'glow': 93.3}",False,False,within,False
+male-60-69-sedentary,Ginataang Monggo with Malunggay,356,False,within,"{'go': 0.0, 'grow': 39.1, 'glow': 60.9}",True,True,within,True
+male-60-69-sedentary,Ginataang Tilapia,288,False,below,"{'go': 0.0, 'grow': 88.9, 'glow': 11.1}",False,False,within,False
+male-60-69-sedentary,Ginisang Ampalaya with Egg,195,False,below,"{'go': 0.0, 'grow': 25.6, 'glow': 74.4}",True,False,within,True
+male-60-69-sedentary,Ginisang Buridibud,122,False,below,"{'go': 50.0, 'grow': 0.0, 'glow': 50.0}",False,False,below,False
+male-60-69-sedentary,Ginisang Corned Beef with Potato,252,False,below,"{'go': 29.3, 'grow': 41.5, 'glow': 29.3}",False,False,within,False
+male-60-69-sedentary,Ginisang Kalabasa with Egg,141,False,below,"{'go': 0.0, 'grow': 27.8, 'glow': 72.2}",True,False,below,False
+male-60-69-sedentary,Ginisang Monggo,186,False,below,"{'go': 0.0, 'grow': 35.0, 'glow': 65.0}",True,False,within,True
+male-60-69-sedentary,Ginisang Pechay with Egg,157,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,below,False
+male-60-69-sedentary,Ginisang Repolyo,264,False,below,"{'go': 0.0, 'grow': 26.3, 'glow': 73.7}",True,False,within,True
+male-60-69-sedentary,Ginisang Sardinas with Pechay,241,False,below,"{'go': 0.0, 'grow': 36.7, 'glow': 63.3}",True,False,within,True
+male-60-69-sedentary,Ginisang Sayote,257,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,within,True
+male-60-69-sedentary,Ginisang Sayote with Egg,170,False,below,"{'go': 0.0, 'grow': 19.6, 'glow': 80.4}",True,False,below,False
+male-60-69-sedentary,Ginisang Upo with Ground Pork,250,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,within,True
+male-60-69-sedentary,Igado,210,False,below,"{'go': 0.0, 'grow': 79.3, 'glow': 20.7}",False,False,within,False
+male-60-69-sedentary,Inabraw nga Kalabasa ken Marunggay,41,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-60-69-sedentary,Insarabasab,226,False,below,"{'go': 0.0, 'grow': 83.3, 'glow': 16.7}",False,False,within,False
+male-60-69-sedentary,Lumpiang Togue,351,False,within,"{'go': 0.0, 'grow': 23.5, 'glow': 76.5}",True,True,within,True
+male-60-69-sedentary,Paksiw na Galunggong,137,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,below,False
+male-60-69-sedentary,Pesang Tilapia,160,False,below,"{'go': 0.0, 'grow': 51.1, 'glow': 48.9}",False,False,below,False
+male-60-69-sedentary,Poqui Poqui,231,False,below,"{'go': 0.0, 'grow': 25.0, 'glow': 75.0}",True,False,within,True
+male-60-69-sedentary,Pork Adobo,282,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,within,False
+male-60-69-sedentary,Pork Giniling,476,False,within,"{'go': 19.2, 'grow': 46.2, 'glow': 34.6}",False,False,above,False
+male-60-69-sedentary,Sarciadong Galunggong,268,False,below,"{'go': 0.0, 'grow': 66.7, 'glow': 33.3}",False,False,within,False
+male-60-69-sedentary,Sinigang na Baboy,260,False,below,"{'go': 0.0, 'grow': 38.3, 'glow': 61.7}",True,False,within,True
+male-60-69-sedentary,Tokwa’t Kangkong in Oyster Sauce,300,False,below,"{'go': 0.0, 'grow': 63.2, 'glow': 36.8}",False,False,within,False
+male-60-69-sedentary,Tortang Giniling,339,False,within,"{'go': 17.1, 'grow': 62.9, 'glow': 20.0}",False,False,within,False
+male-60-69-sedentary,Tortang Talong,233,False,below,"{'go': 0.0, 'grow': 29.4, 'glow': 70.6}",True,False,within,True
+male-60-69-moderately_active,Adobong Kangkong,128,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-60-69-moderately_active,Adobong Sitaw,111,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-60-69-moderately_active,Adobong Talong,79,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-60-69-moderately_active,Arroz Caldo,410,False,within,"{'go': 39.3, 'grow': 50.0, 'glow': 10.7}",False,False,within,False
+male-60-69-moderately_active,Chicken Adobo sa Sukang Iloko,308,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,within,False
+male-60-69-moderately_active,Chicken Afritada,340,False,below,"{'go': 23.5, 'grow': 39.2, 'glow': 37.3}",False,False,within,False
+male-60-69-moderately_active,Chicken Curry,466,False,within,"{'go': 28.6, 'grow': 47.6, 'glow': 23.8}",False,False,within,False
+male-60-69-moderately_active,Chicken Inasal-style Ilocano Marinade,311,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,within,False
+male-60-69-moderately_active,Chicken Sotanghon Soup,345,False,below,"{'go': 17.1, 'grow': 34.1, 'glow': 48.8}",False,False,within,False
+male-60-69-moderately_active,Chicken Tinola sa Sayote,347,False,below,"{'go': 0.0, 'grow': 56.1, 'glow': 43.9}",False,False,within,False
+male-60-69-moderately_active,Dinengdeng,178,False,below,"{'go': 0.0, 'grow': 30.8, 'glow': 69.2}",True,False,below,False
+male-60-69-moderately_active,Ginataang Kalabasa at Sitaw,253,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-60-69-moderately_active,Ginataang Langka,293,False,below,"{'go': 0.0, 'grow': 6.7, 'glow': 93.3}",False,False,within,False
+male-60-69-moderately_active,Ginataang Monggo with Malunggay,356,False,below,"{'go': 0.0, 'grow': 39.1, 'glow': 60.9}",True,False,within,True
+male-60-69-moderately_active,Ginataang Tilapia,288,False,below,"{'go': 0.0, 'grow': 88.9, 'glow': 11.1}",False,False,within,False
+male-60-69-moderately_active,Ginisang Ampalaya with Egg,195,False,below,"{'go': 0.0, 'grow': 25.6, 'glow': 74.4}",True,False,below,False
+male-60-69-moderately_active,Ginisang Buridibud,122,False,below,"{'go': 50.0, 'grow': 0.0, 'glow': 50.0}",False,False,below,False
+male-60-69-moderately_active,Ginisang Corned Beef with Potato,252,False,below,"{'go': 29.3, 'grow': 41.5, 'glow': 29.3}",False,False,below,False
+male-60-69-moderately_active,Ginisang Kalabasa with Egg,141,False,below,"{'go': 0.0, 'grow': 27.8, 'glow': 72.2}",True,False,below,False
+male-60-69-moderately_active,Ginisang Monggo,186,False,below,"{'go': 0.0, 'grow': 35.0, 'glow': 65.0}",True,False,below,False
+male-60-69-moderately_active,Ginisang Pechay with Egg,157,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,below,False
+male-60-69-moderately_active,Ginisang Repolyo,264,False,below,"{'go': 0.0, 'grow': 26.3, 'glow': 73.7}",True,False,below,False
+male-60-69-moderately_active,Ginisang Sardinas with Pechay,241,False,below,"{'go': 0.0, 'grow': 36.7, 'glow': 63.3}",True,False,below,False
+male-60-69-moderately_active,Ginisang Sayote,257,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,below,False
+male-60-69-moderately_active,Ginisang Sayote with Egg,170,False,below,"{'go': 0.0, 'grow': 19.6, 'glow': 80.4}",True,False,below,False
+male-60-69-moderately_active,Ginisang Upo with Ground Pork,250,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,below,False
+male-60-69-moderately_active,Igado,210,False,below,"{'go': 0.0, 'grow': 79.3, 'glow': 20.7}",False,False,below,False
+male-60-69-moderately_active,Inabraw nga Kalabasa ken Marunggay,41,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-60-69-moderately_active,Insarabasab,226,False,below,"{'go': 0.0, 'grow': 83.3, 'glow': 16.7}",False,False,below,False
+male-60-69-moderately_active,Lumpiang Togue,351,False,below,"{'go': 0.0, 'grow': 23.5, 'glow': 76.5}",True,False,within,True
+male-60-69-moderately_active,Paksiw na Galunggong,137,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,below,False
+male-60-69-moderately_active,Pesang Tilapia,160,False,below,"{'go': 0.0, 'grow': 51.1, 'glow': 48.9}",False,False,below,False
+male-60-69-moderately_active,Poqui Poqui,231,False,below,"{'go': 0.0, 'grow': 25.0, 'glow': 75.0}",True,False,below,False
+male-60-69-moderately_active,Pork Adobo,282,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,within,False
+male-60-69-moderately_active,Pork Giniling,476,False,within,"{'go': 19.2, 'grow': 46.2, 'glow': 34.6}",False,False,within,False
+male-60-69-moderately_active,Sarciadong Galunggong,268,False,below,"{'go': 0.0, 'grow': 66.7, 'glow': 33.3}",False,False,below,False
+male-60-69-moderately_active,Sinigang na Baboy,260,False,below,"{'go': 0.0, 'grow': 38.3, 'glow': 61.7}",True,False,below,False
+male-60-69-moderately_active,Tokwa’t Kangkong in Oyster Sauce,300,False,below,"{'go': 0.0, 'grow': 63.2, 'glow': 36.8}",False,False,within,False
+male-60-69-moderately_active,Tortang Giniling,339,False,below,"{'go': 17.1, 'grow': 62.9, 'glow': 20.0}",False,False,within,False
+male-60-69-moderately_active,Tortang Talong,233,False,below,"{'go': 0.0, 'grow': 29.4, 'glow': 70.6}",True,False,below,False
+male-60-69-active,Adobong Kangkong,128,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-60-69-active,Adobong Sitaw,111,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-60-69-active,Adobong Talong,79,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-60-69-active,Arroz Caldo,410,False,below,"{'go': 39.3, 'grow': 50.0, 'glow': 10.7}",False,False,within,False
+male-60-69-active,Chicken Adobo sa Sukang Iloko,308,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,below,False
+male-60-69-active,Chicken Afritada,340,False,below,"{'go': 23.5, 'grow': 39.2, 'glow': 37.3}",False,False,below,False
+male-60-69-active,Chicken Curry,466,False,within,"{'go': 28.6, 'grow': 47.6, 'glow': 23.8}",False,False,within,False
+male-60-69-active,Chicken Inasal-style Ilocano Marinade,311,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,below,False
+male-60-69-active,Chicken Sotanghon Soup,345,False,below,"{'go': 17.1, 'grow': 34.1, 'glow': 48.8}",False,False,below,False
+male-60-69-active,Chicken Tinola sa Sayote,347,False,below,"{'go': 0.0, 'grow': 56.1, 'glow': 43.9}",False,False,below,False
+male-60-69-active,Dinengdeng,178,False,below,"{'go': 0.0, 'grow': 30.8, 'glow': 69.2}",True,False,below,False
+male-60-69-active,Ginataang Kalabasa at Sitaw,253,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-60-69-active,Ginataang Langka,293,False,below,"{'go': 0.0, 'grow': 6.7, 'glow': 93.3}",False,False,below,False
+male-60-69-active,Ginataang Monggo with Malunggay,356,False,below,"{'go': 0.0, 'grow': 39.1, 'glow': 60.9}",True,False,below,False
+male-60-69-active,Ginataang Tilapia,288,False,below,"{'go': 0.0, 'grow': 88.9, 'glow': 11.1}",False,False,below,False
+male-60-69-active,Ginisang Ampalaya with Egg,195,False,below,"{'go': 0.0, 'grow': 25.6, 'glow': 74.4}",True,False,below,False
+male-60-69-active,Ginisang Buridibud,122,False,below,"{'go': 50.0, 'grow': 0.0, 'glow': 50.0}",False,False,below,False
+male-60-69-active,Ginisang Corned Beef with Potato,252,False,below,"{'go': 29.3, 'grow': 41.5, 'glow': 29.3}",False,False,below,False
+male-60-69-active,Ginisang Kalabasa with Egg,141,False,below,"{'go': 0.0, 'grow': 27.8, 'glow': 72.2}",True,False,below,False
+male-60-69-active,Ginisang Monggo,186,False,below,"{'go': 0.0, 'grow': 35.0, 'glow': 65.0}",True,False,below,False
+male-60-69-active,Ginisang Pechay with Egg,157,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,below,False
+male-60-69-active,Ginisang Repolyo,264,False,below,"{'go': 0.0, 'grow': 26.3, 'glow': 73.7}",True,False,below,False
+male-60-69-active,Ginisang Sardinas with Pechay,241,False,below,"{'go': 0.0, 'grow': 36.7, 'glow': 63.3}",True,False,below,False
+male-60-69-active,Ginisang Sayote,257,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,below,False
+male-60-69-active,Ginisang Sayote with Egg,170,False,below,"{'go': 0.0, 'grow': 19.6, 'glow': 80.4}",True,False,below,False
+male-60-69-active,Ginisang Upo with Ground Pork,250,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,below,False
+male-60-69-active,Igado,210,False,below,"{'go': 0.0, 'grow': 79.3, 'glow': 20.7}",False,False,below,False
+male-60-69-active,Inabraw nga Kalabasa ken Marunggay,41,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-60-69-active,Insarabasab,226,False,below,"{'go': 0.0, 'grow': 83.3, 'glow': 16.7}",False,False,below,False
+male-60-69-active,Lumpiang Togue,351,False,below,"{'go': 0.0, 'grow': 23.5, 'glow': 76.5}",True,False,below,False
+male-60-69-active,Paksiw na Galunggong,137,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,below,False
+male-60-69-active,Pesang Tilapia,160,False,below,"{'go': 0.0, 'grow': 51.1, 'glow': 48.9}",False,False,below,False
+male-60-69-active,Poqui Poqui,231,False,below,"{'go': 0.0, 'grow': 25.0, 'glow': 75.0}",True,False,below,False
+male-60-69-active,Pork Adobo,282,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,below,False
+male-60-69-active,Pork Giniling,476,False,within,"{'go': 19.2, 'grow': 46.2, 'glow': 34.6}",False,False,within,False
+male-60-69-active,Sarciadong Galunggong,268,False,below,"{'go': 0.0, 'grow': 66.7, 'glow': 33.3}",False,False,below,False
+male-60-69-active,Sinigang na Baboy,260,False,below,"{'go': 0.0, 'grow': 38.3, 'glow': 61.7}",True,False,below,False
+male-60-69-active,Tokwa’t Kangkong in Oyster Sauce,300,False,below,"{'go': 0.0, 'grow': 63.2, 'glow': 36.8}",False,False,below,False
+male-60-69-active,Tortang Giniling,339,False,below,"{'go': 17.1, 'grow': 62.9, 'glow': 20.0}",False,False,below,False
+male-60-69-active,Tortang Talong,233,False,below,"{'go': 0.0, 'grow': 29.4, 'glow': 70.6}",True,False,below,False
+female-60-69-sedentary,Adobong Kangkong,128,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,within,False
+female-60-69-sedentary,Adobong Sitaw,111,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,within,False
+female-60-69-sedentary,Adobong Talong,79,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,within,False
+female-60-69-sedentary,Arroz Caldo,410,False,above,"{'go': 39.3, 'grow': 50.0, 'glow': 10.7}",False,False,above,False
+female-60-69-sedentary,Chicken Adobo sa Sukang Iloko,308,False,within,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,above,False
+female-60-69-sedentary,Chicken Afritada,340,False,within,"{'go': 23.5, 'grow': 39.2, 'glow': 37.3}",False,False,above,False
+female-60-69-sedentary,Chicken Curry,466,False,above,"{'go': 28.6, 'grow': 47.6, 'glow': 23.8}",False,False,above,False
+female-60-69-sedentary,Chicken Inasal-style Ilocano Marinade,311,False,within,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,above,False
+female-60-69-sedentary,Chicken Sotanghon Soup,345,False,within,"{'go': 17.1, 'grow': 34.1, 'glow': 48.8}",False,False,above,False
+female-60-69-sedentary,Chicken Tinola sa Sayote,347,False,within,"{'go': 0.0, 'grow': 56.1, 'glow': 43.9}",False,False,above,False
+female-60-69-sedentary,Dinengdeng,178,False,below,"{'go': 0.0, 'grow': 30.8, 'glow': 69.2}",True,False,within,True
+female-60-69-sedentary,Ginataang Kalabasa at Sitaw,253,False,within,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,above,False
+female-60-69-sedentary,Ginataang Langka,293,False,within,"{'go': 0.0, 'grow': 6.7, 'glow': 93.3}",False,False,above,False
+female-60-69-sedentary,Ginataang Monggo with Malunggay,356,False,within,"{'go': 0.0, 'grow': 39.1, 'glow': 60.9}",True,True,above,False
+female-60-69-sedentary,Ginataang Tilapia,288,False,within,"{'go': 0.0, 'grow': 88.9, 'glow': 11.1}",False,False,above,False
+female-60-69-sedentary,Ginisang Ampalaya with Egg,195,False,below,"{'go': 0.0, 'grow': 25.6, 'glow': 74.4}",True,False,within,True
+female-60-69-sedentary,Ginisang Buridibud,122,False,below,"{'go': 50.0, 'grow': 0.0, 'glow': 50.0}",False,False,within,False
+female-60-69-sedentary,Ginisang Corned Beef with Potato,252,False,within,"{'go': 29.3, 'grow': 41.5, 'glow': 29.3}",False,False,above,False
+female-60-69-sedentary,Ginisang Kalabasa with Egg,141,False,below,"{'go': 0.0, 'grow': 27.8, 'glow': 72.2}",True,False,within,True
+female-60-69-sedentary,Ginisang Monggo,186,False,below,"{'go': 0.0, 'grow': 35.0, 'glow': 65.0}",True,False,within,True
+female-60-69-sedentary,Ginisang Pechay with Egg,157,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,within,True
+female-60-69-sedentary,Ginisang Repolyo,264,False,within,"{'go': 0.0, 'grow': 26.3, 'glow': 73.7}",True,True,above,False
+female-60-69-sedentary,Ginisang Sardinas with Pechay,241,False,below,"{'go': 0.0, 'grow': 36.7, 'glow': 63.3}",True,False,above,False
+female-60-69-sedentary,Ginisang Sayote,257,False,within,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,True,above,False
+female-60-69-sedentary,Ginisang Sayote with Egg,170,False,below,"{'go': 0.0, 'grow': 19.6, 'glow': 80.4}",True,False,within,True
+female-60-69-sedentary,Ginisang Upo with Ground Pork,250,False,within,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,True,above,False
+female-60-69-sedentary,Igado,210,False,below,"{'go': 0.0, 'grow': 79.3, 'glow': 20.7}",False,False,within,False
+female-60-69-sedentary,Inabraw nga Kalabasa ken Marunggay,41,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+female-60-69-sedentary,Insarabasab,226,False,below,"{'go': 0.0, 'grow': 83.3, 'glow': 16.7}",False,False,within,False
+female-60-69-sedentary,Lumpiang Togue,351,False,within,"{'go': 0.0, 'grow': 23.5, 'glow': 76.5}",True,True,above,False
+female-60-69-sedentary,Paksiw na Galunggong,137,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,within,False
+female-60-69-sedentary,Pesang Tilapia,160,False,below,"{'go': 0.0, 'grow': 51.1, 'glow': 48.9}",False,False,within,False
+female-60-69-sedentary,Poqui Poqui,231,False,below,"{'go': 0.0, 'grow': 25.0, 'glow': 75.0}",True,False,within,True
+female-60-69-sedentary,Pork Adobo,282,False,within,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,above,False
+female-60-69-sedentary,Pork Giniling,476,False,above,"{'go': 19.2, 'grow': 46.2, 'glow': 34.6}",False,False,above,False
+female-60-69-sedentary,Sarciadong Galunggong,268,False,within,"{'go': 0.0, 'grow': 66.7, 'glow': 33.3}",False,False,above,False
+female-60-69-sedentary,Sinigang na Baboy,260,False,within,"{'go': 0.0, 'grow': 38.3, 'glow': 61.7}",True,True,above,False
+female-60-69-sedentary,Tokwa’t Kangkong in Oyster Sauce,300,False,within,"{'go': 0.0, 'grow': 63.2, 'glow': 36.8}",False,False,above,False
+female-60-69-sedentary,Tortang Giniling,339,False,within,"{'go': 17.1, 'grow': 62.9, 'glow': 20.0}",False,False,above,False
+female-60-69-sedentary,Tortang Talong,233,False,below,"{'go': 0.0, 'grow': 29.4, 'glow': 70.6}",True,False,within,True
+female-60-69-moderately_active,Adobong Kangkong,128,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+female-60-69-moderately_active,Adobong Sitaw,111,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+female-60-69-moderately_active,Adobong Talong,79,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+female-60-69-moderately_active,Arroz Caldo,410,False,within,"{'go': 39.3, 'grow': 50.0, 'glow': 10.7}",False,False,above,False
+female-60-69-moderately_active,Chicken Adobo sa Sukang Iloko,308,False,within,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,within,False
+female-60-69-moderately_active,Chicken Afritada,340,False,within,"{'go': 23.5, 'grow': 39.2, 'glow': 37.3}",False,False,within,False
+female-60-69-moderately_active,Chicken Curry,466,False,above,"{'go': 28.6, 'grow': 47.6, 'glow': 23.8}",False,False,above,False
+female-60-69-moderately_active,Chicken Inasal-style Ilocano Marinade,311,False,within,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,within,False
+female-60-69-moderately_active,Chicken Sotanghon Soup,345,False,within,"{'go': 17.1, 'grow': 34.1, 'glow': 48.8}",False,False,above,False
+female-60-69-moderately_active,Chicken Tinola sa Sayote,347,False,within,"{'go': 0.0, 'grow': 56.1, 'glow': 43.9}",False,False,above,False
+female-60-69-moderately_active,Dinengdeng,178,False,below,"{'go': 0.0, 'grow': 30.8, 'glow': 69.2}",True,False,within,True
+female-60-69-moderately_active,Ginataang Kalabasa at Sitaw,253,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,within,False
+female-60-69-moderately_active,Ginataang Langka,293,False,within,"{'go': 0.0, 'grow': 6.7, 'glow': 93.3}",False,False,within,False
+female-60-69-moderately_active,Ginataang Monggo with Malunggay,356,False,within,"{'go': 0.0, 'grow': 39.1, 'glow': 60.9}",True,True,above,False
+female-60-69-moderately_active,Ginataang Tilapia,288,False,within,"{'go': 0.0, 'grow': 88.9, 'glow': 11.1}",False,False,within,False
+female-60-69-moderately_active,Ginisang Ampalaya with Egg,195,False,below,"{'go': 0.0, 'grow': 25.6, 'glow': 74.4}",True,False,within,True
+female-60-69-moderately_active,Ginisang Buridibud,122,False,below,"{'go': 50.0, 'grow': 0.0, 'glow': 50.0}",False,False,below,False
+female-60-69-moderately_active,Ginisang Corned Beef with Potato,252,False,below,"{'go': 29.3, 'grow': 41.5, 'glow': 29.3}",False,False,within,False
+female-60-69-moderately_active,Ginisang Kalabasa with Egg,141,False,below,"{'go': 0.0, 'grow': 27.8, 'glow': 72.2}",True,False,within,True
+female-60-69-moderately_active,Ginisang Monggo,186,False,below,"{'go': 0.0, 'grow': 35.0, 'glow': 65.0}",True,False,within,True
+female-60-69-moderately_active,Ginisang Pechay with Egg,157,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,within,True
+female-60-69-moderately_active,Ginisang Repolyo,264,False,below,"{'go': 0.0, 'grow': 26.3, 'glow': 73.7}",True,False,within,True
+female-60-69-moderately_active,Ginisang Sardinas with Pechay,241,False,below,"{'go': 0.0, 'grow': 36.7, 'glow': 63.3}",True,False,within,True
+female-60-69-moderately_active,Ginisang Sayote,257,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,within,True
+female-60-69-moderately_active,Ginisang Sayote with Egg,170,False,below,"{'go': 0.0, 'grow': 19.6, 'glow': 80.4}",True,False,within,True
+female-60-69-moderately_active,Ginisang Upo with Ground Pork,250,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,within,True
+female-60-69-moderately_active,Igado,210,False,below,"{'go': 0.0, 'grow': 79.3, 'glow': 20.7}",False,False,within,False
+female-60-69-moderately_active,Inabraw nga Kalabasa ken Marunggay,41,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+female-60-69-moderately_active,Insarabasab,226,False,below,"{'go': 0.0, 'grow': 83.3, 'glow': 16.7}",False,False,within,False
+female-60-69-moderately_active,Lumpiang Togue,351,False,within,"{'go': 0.0, 'grow': 23.5, 'glow': 76.5}",True,True,above,False
+female-60-69-moderately_active,Paksiw na Galunggong,137,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,within,False
+female-60-69-moderately_active,Pesang Tilapia,160,False,below,"{'go': 0.0, 'grow': 51.1, 'glow': 48.9}",False,False,within,False
+female-60-69-moderately_active,Poqui Poqui,231,False,below,"{'go': 0.0, 'grow': 25.0, 'glow': 75.0}",True,False,within,True
+female-60-69-moderately_active,Pork Adobo,282,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,within,False
+female-60-69-moderately_active,Pork Giniling,476,False,above,"{'go': 19.2, 'grow': 46.2, 'glow': 34.6}",False,False,above,False
+female-60-69-moderately_active,Sarciadong Galunggong,268,False,below,"{'go': 0.0, 'grow': 66.7, 'glow': 33.3}",False,False,within,False
+female-60-69-moderately_active,Sinigang na Baboy,260,False,below,"{'go': 0.0, 'grow': 38.3, 'glow': 61.7}",True,False,within,True
+female-60-69-moderately_active,Tokwa’t Kangkong in Oyster Sauce,300,False,within,"{'go': 0.0, 'grow': 63.2, 'glow': 36.8}",False,False,within,False
+female-60-69-moderately_active,Tortang Giniling,339,False,within,"{'go': 17.1, 'grow': 62.9, 'glow': 20.0}",False,False,within,False
+female-60-69-moderately_active,Tortang Talong,233,False,below,"{'go': 0.0, 'grow': 29.4, 'glow': 70.6}",True,False,within,True
+female-60-69-active,Adobong Kangkong,128,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+female-60-69-active,Adobong Sitaw,111,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+female-60-69-active,Adobong Talong,79,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+female-60-69-active,Arroz Caldo,410,False,within,"{'go': 39.3, 'grow': 50.0, 'glow': 10.7}",False,False,within,False
+female-60-69-active,Chicken Adobo sa Sukang Iloko,308,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,within,False
+female-60-69-active,Chicken Afritada,340,False,below,"{'go': 23.5, 'grow': 39.2, 'glow': 37.3}",False,False,within,False
+female-60-69-active,Chicken Curry,466,False,within,"{'go': 28.6, 'grow': 47.6, 'glow': 23.8}",False,False,within,False
+female-60-69-active,Chicken Inasal-style Ilocano Marinade,311,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,within,False
+female-60-69-active,Chicken Sotanghon Soup,345,False,within,"{'go': 17.1, 'grow': 34.1, 'glow': 48.8}",False,False,within,False
+female-60-69-active,Chicken Tinola sa Sayote,347,False,within,"{'go': 0.0, 'grow': 56.1, 'glow': 43.9}",False,False,within,False
+female-60-69-active,Dinengdeng,178,False,below,"{'go': 0.0, 'grow': 30.8, 'glow': 69.2}",True,False,below,False
+female-60-69-active,Ginataang Kalabasa at Sitaw,253,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,within,False
+female-60-69-active,Ginataang Langka,293,False,below,"{'go': 0.0, 'grow': 6.7, 'glow': 93.3}",False,False,within,False
+female-60-69-active,Ginataang Monggo with Malunggay,356,False,within,"{'go': 0.0, 'grow': 39.1, 'glow': 60.9}",True,True,within,True
+female-60-69-active,Ginataang Tilapia,288,False,below,"{'go': 0.0, 'grow': 88.9, 'glow': 11.1}",False,False,within,False
+female-60-69-active,Ginisang Ampalaya with Egg,195,False,below,"{'go': 0.0, 'grow': 25.6, 'glow': 74.4}",True,False,below,False
+female-60-69-active,Ginisang Buridibud,122,False,below,"{'go': 50.0, 'grow': 0.0, 'glow': 50.0}",False,False,below,False
+female-60-69-active,Ginisang Corned Beef with Potato,252,False,below,"{'go': 29.3, 'grow': 41.5, 'glow': 29.3}",False,False,within,False
+female-60-69-active,Ginisang Kalabasa with Egg,141,False,below,"{'go': 0.0, 'grow': 27.8, 'glow': 72.2}",True,False,below,False
+female-60-69-active,Ginisang Monggo,186,False,below,"{'go': 0.0, 'grow': 35.0, 'glow': 65.0}",True,False,below,False
+female-60-69-active,Ginisang Pechay with Egg,157,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,below,False
+female-60-69-active,Ginisang Repolyo,264,False,below,"{'go': 0.0, 'grow': 26.3, 'glow': 73.7}",True,False,within,True
+female-60-69-active,Ginisang Sardinas with Pechay,241,False,below,"{'go': 0.0, 'grow': 36.7, 'glow': 63.3}",True,False,within,True
+female-60-69-active,Ginisang Sayote,257,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,within,True
+female-60-69-active,Ginisang Sayote with Egg,170,False,below,"{'go': 0.0, 'grow': 19.6, 'glow': 80.4}",True,False,below,False
+female-60-69-active,Ginisang Upo with Ground Pork,250,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,within,True
+female-60-69-active,Igado,210,False,below,"{'go': 0.0, 'grow': 79.3, 'glow': 20.7}",False,False,below,False
+female-60-69-active,Inabraw nga Kalabasa ken Marunggay,41,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+female-60-69-active,Insarabasab,226,False,below,"{'go': 0.0, 'grow': 83.3, 'glow': 16.7}",False,False,within,False
+female-60-69-active,Lumpiang Togue,351,False,within,"{'go': 0.0, 'grow': 23.5, 'glow': 76.5}",True,True,within,True
+female-60-69-active,Paksiw na Galunggong,137,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,below,False
+female-60-69-active,Pesang Tilapia,160,False,below,"{'go': 0.0, 'grow': 51.1, 'glow': 48.9}",False,False,below,False
+female-60-69-active,Poqui Poqui,231,False,below,"{'go': 0.0, 'grow': 25.0, 'glow': 75.0}",True,False,within,True
+female-60-69-active,Pork Adobo,282,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,within,False
+female-60-69-active,Pork Giniling,476,False,within,"{'go': 19.2, 'grow': 46.2, 'glow': 34.6}",False,False,above,False
+female-60-69-active,Sarciadong Galunggong,268,False,below,"{'go': 0.0, 'grow': 66.7, 'glow': 33.3}",False,False,within,False
+female-60-69-active,Sinigang na Baboy,260,False,below,"{'go': 0.0, 'grow': 38.3, 'glow': 61.7}",True,False,within,True
+female-60-69-active,Tokwa’t Kangkong in Oyster Sauce,300,False,below,"{'go': 0.0, 'grow': 63.2, 'glow': 36.8}",False,False,within,False
+female-60-69-active,Tortang Giniling,339,False,below,"{'go': 17.1, 'grow': 62.9, 'glow': 20.0}",False,False,within,False
+female-60-69-active,Tortang Talong,233,False,below,"{'go': 0.0, 'grow': 29.4, 'glow': 70.6}",True,False,within,True
+male-70+-sedentary,Adobong Kangkong,128,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-70+-sedentary,Adobong Sitaw,111,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-70+-sedentary,Adobong Talong,79,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-70+-sedentary,Arroz Caldo,410,False,within,"{'go': 39.3, 'grow': 50.0, 'glow': 10.7}",False,False,above,False
+male-70+-sedentary,Chicken Adobo sa Sukang Iloko,308,False,within,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,within,False
+male-70+-sedentary,Chicken Afritada,340,False,within,"{'go': 23.5, 'grow': 39.2, 'glow': 37.3}",False,False,within,False
+male-70+-sedentary,Chicken Curry,466,False,above,"{'go': 28.6, 'grow': 47.6, 'glow': 23.8}",False,False,above,False
+male-70+-sedentary,Chicken Inasal-style Ilocano Marinade,311,False,within,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,within,False
+male-70+-sedentary,Chicken Sotanghon Soup,345,False,within,"{'go': 17.1, 'grow': 34.1, 'glow': 48.8}",False,False,within,False
+male-70+-sedentary,Chicken Tinola sa Sayote,347,False,within,"{'go': 0.0, 'grow': 56.1, 'glow': 43.9}",False,False,within,False
+male-70+-sedentary,Dinengdeng,178,False,below,"{'go': 0.0, 'grow': 30.8, 'glow': 69.2}",True,False,within,True
+male-70+-sedentary,Ginataang Kalabasa at Sitaw,253,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,within,False
+male-70+-sedentary,Ginataang Langka,293,False,below,"{'go': 0.0, 'grow': 6.7, 'glow': 93.3}",False,False,within,False
+male-70+-sedentary,Ginataang Monggo with Malunggay,356,False,within,"{'go': 0.0, 'grow': 39.1, 'glow': 60.9}",True,True,within,True
+male-70+-sedentary,Ginataang Tilapia,288,False,below,"{'go': 0.0, 'grow': 88.9, 'glow': 11.1}",False,False,within,False
+male-70+-sedentary,Ginisang Ampalaya with Egg,195,False,below,"{'go': 0.0, 'grow': 25.6, 'glow': 74.4}",True,False,within,True
+male-70+-sedentary,Ginisang Buridibud,122,False,below,"{'go': 50.0, 'grow': 0.0, 'glow': 50.0}",False,False,below,False
+male-70+-sedentary,Ginisang Corned Beef with Potato,252,False,below,"{'go': 29.3, 'grow': 41.5, 'glow': 29.3}",False,False,within,False
+male-70+-sedentary,Ginisang Kalabasa with Egg,141,False,below,"{'go': 0.0, 'grow': 27.8, 'glow': 72.2}",True,False,within,True
+male-70+-sedentary,Ginisang Monggo,186,False,below,"{'go': 0.0, 'grow': 35.0, 'glow': 65.0}",True,False,within,True
+male-70+-sedentary,Ginisang Pechay with Egg,157,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,within,True
+male-70+-sedentary,Ginisang Repolyo,264,False,below,"{'go': 0.0, 'grow': 26.3, 'glow': 73.7}",True,False,within,True
+male-70+-sedentary,Ginisang Sardinas with Pechay,241,False,below,"{'go': 0.0, 'grow': 36.7, 'glow': 63.3}",True,False,within,True
+male-70+-sedentary,Ginisang Sayote,257,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,within,True
+male-70+-sedentary,Ginisang Sayote with Egg,170,False,below,"{'go': 0.0, 'grow': 19.6, 'glow': 80.4}",True,False,within,True
+male-70+-sedentary,Ginisang Upo with Ground Pork,250,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,within,True
+male-70+-sedentary,Igado,210,False,below,"{'go': 0.0, 'grow': 79.3, 'glow': 20.7}",False,False,within,False
+male-70+-sedentary,Inabraw nga Kalabasa ken Marunggay,41,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-70+-sedentary,Insarabasab,226,False,below,"{'go': 0.0, 'grow': 83.3, 'glow': 16.7}",False,False,within,False
+male-70+-sedentary,Lumpiang Togue,351,False,within,"{'go': 0.0, 'grow': 23.5, 'glow': 76.5}",True,True,within,True
+male-70+-sedentary,Paksiw na Galunggong,137,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,below,False
+male-70+-sedentary,Pesang Tilapia,160,False,below,"{'go': 0.0, 'grow': 51.1, 'glow': 48.9}",False,False,within,False
+male-70+-sedentary,Poqui Poqui,231,False,below,"{'go': 0.0, 'grow': 25.0, 'glow': 75.0}",True,False,within,True
+male-70+-sedentary,Pork Adobo,282,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,within,False
+male-70+-sedentary,Pork Giniling,476,False,above,"{'go': 19.2, 'grow': 46.2, 'glow': 34.6}",False,False,above,False
+male-70+-sedentary,Sarciadong Galunggong,268,False,below,"{'go': 0.0, 'grow': 66.7, 'glow': 33.3}",False,False,within,False
+male-70+-sedentary,Sinigang na Baboy,260,False,below,"{'go': 0.0, 'grow': 38.3, 'glow': 61.7}",True,False,within,True
+male-70+-sedentary,Tokwa’t Kangkong in Oyster Sauce,300,False,within,"{'go': 0.0, 'grow': 63.2, 'glow': 36.8}",False,False,within,False
+male-70+-sedentary,Tortang Giniling,339,False,within,"{'go': 17.1, 'grow': 62.9, 'glow': 20.0}",False,False,within,False
+male-70+-sedentary,Tortang Talong,233,False,below,"{'go': 0.0, 'grow': 29.4, 'glow': 70.6}",True,False,within,True
+male-70+-moderately_active,Adobong Kangkong,128,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-70+-moderately_active,Adobong Sitaw,111,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-70+-moderately_active,Adobong Talong,79,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-70+-moderately_active,Arroz Caldo,410,False,within,"{'go': 39.3, 'grow': 50.0, 'glow': 10.7}",False,False,within,False
+male-70+-moderately_active,Chicken Adobo sa Sukang Iloko,308,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,within,False
+male-70+-moderately_active,Chicken Afritada,340,False,below,"{'go': 23.5, 'grow': 39.2, 'glow': 37.3}",False,False,within,False
+male-70+-moderately_active,Chicken Curry,466,False,within,"{'go': 28.6, 'grow': 47.6, 'glow': 23.8}",False,False,within,False
+male-70+-moderately_active,Chicken Inasal-style Ilocano Marinade,311,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,within,False
+male-70+-moderately_active,Chicken Sotanghon Soup,345,False,below,"{'go': 17.1, 'grow': 34.1, 'glow': 48.8}",False,False,within,False
+male-70+-moderately_active,Chicken Tinola sa Sayote,347,False,below,"{'go': 0.0, 'grow': 56.1, 'glow': 43.9}",False,False,within,False
+male-70+-moderately_active,Dinengdeng,178,False,below,"{'go': 0.0, 'grow': 30.8, 'glow': 69.2}",True,False,below,False
+male-70+-moderately_active,Ginataang Kalabasa at Sitaw,253,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,within,False
+male-70+-moderately_active,Ginataang Langka,293,False,below,"{'go': 0.0, 'grow': 6.7, 'glow': 93.3}",False,False,within,False
+male-70+-moderately_active,Ginataang Monggo with Malunggay,356,False,within,"{'go': 0.0, 'grow': 39.1, 'glow': 60.9}",True,True,within,True
+male-70+-moderately_active,Ginataang Tilapia,288,False,below,"{'go': 0.0, 'grow': 88.9, 'glow': 11.1}",False,False,within,False
+male-70+-moderately_active,Ginisang Ampalaya with Egg,195,False,below,"{'go': 0.0, 'grow': 25.6, 'glow': 74.4}",True,False,below,False
+male-70+-moderately_active,Ginisang Buridibud,122,False,below,"{'go': 50.0, 'grow': 0.0, 'glow': 50.0}",False,False,below,False
+male-70+-moderately_active,Ginisang Corned Beef with Potato,252,False,below,"{'go': 29.3, 'grow': 41.5, 'glow': 29.3}",False,False,within,False
+male-70+-moderately_active,Ginisang Kalabasa with Egg,141,False,below,"{'go': 0.0, 'grow': 27.8, 'glow': 72.2}",True,False,below,False
+male-70+-moderately_active,Ginisang Monggo,186,False,below,"{'go': 0.0, 'grow': 35.0, 'glow': 65.0}",True,False,below,False
+male-70+-moderately_active,Ginisang Pechay with Egg,157,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,below,False
+male-70+-moderately_active,Ginisang Repolyo,264,False,below,"{'go': 0.0, 'grow': 26.3, 'glow': 73.7}",True,False,within,True
+male-70+-moderately_active,Ginisang Sardinas with Pechay,241,False,below,"{'go': 0.0, 'grow': 36.7, 'glow': 63.3}",True,False,within,True
+male-70+-moderately_active,Ginisang Sayote,257,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,within,True
+male-70+-moderately_active,Ginisang Sayote with Egg,170,False,below,"{'go': 0.0, 'grow': 19.6, 'glow': 80.4}",True,False,below,False
+male-70+-moderately_active,Ginisang Upo with Ground Pork,250,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,within,True
+male-70+-moderately_active,Igado,210,False,below,"{'go': 0.0, 'grow': 79.3, 'glow': 20.7}",False,False,below,False
+male-70+-moderately_active,Inabraw nga Kalabasa ken Marunggay,41,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-70+-moderately_active,Insarabasab,226,False,below,"{'go': 0.0, 'grow': 83.3, 'glow': 16.7}",False,False,within,False
+male-70+-moderately_active,Lumpiang Togue,351,False,within,"{'go': 0.0, 'grow': 23.5, 'glow': 76.5}",True,True,within,True
+male-70+-moderately_active,Paksiw na Galunggong,137,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,below,False
+male-70+-moderately_active,Pesang Tilapia,160,False,below,"{'go': 0.0, 'grow': 51.1, 'glow': 48.9}",False,False,below,False
+male-70+-moderately_active,Poqui Poqui,231,False,below,"{'go': 0.0, 'grow': 25.0, 'glow': 75.0}",True,False,within,True
+male-70+-moderately_active,Pork Adobo,282,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,within,False
+male-70+-moderately_active,Pork Giniling,476,False,within,"{'go': 19.2, 'grow': 46.2, 'glow': 34.6}",False,False,within,False
+male-70+-moderately_active,Sarciadong Galunggong,268,False,below,"{'go': 0.0, 'grow': 66.7, 'glow': 33.3}",False,False,within,False
+male-70+-moderately_active,Sinigang na Baboy,260,False,below,"{'go': 0.0, 'grow': 38.3, 'glow': 61.7}",True,False,within,True
+male-70+-moderately_active,Tokwa’t Kangkong in Oyster Sauce,300,False,below,"{'go': 0.0, 'grow': 63.2, 'glow': 36.8}",False,False,within,False
+male-70+-moderately_active,Tortang Giniling,339,False,below,"{'go': 17.1, 'grow': 62.9, 'glow': 20.0}",False,False,within,False
+male-70+-moderately_active,Tortang Talong,233,False,below,"{'go': 0.0, 'grow': 29.4, 'glow': 70.6}",True,False,within,True
+male-70+-active,Adobong Kangkong,128,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-70+-active,Adobong Sitaw,111,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-70+-active,Adobong Talong,79,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-70+-active,Arroz Caldo,410,False,below,"{'go': 39.3, 'grow': 50.0, 'glow': 10.7}",False,False,within,False
+male-70+-active,Chicken Adobo sa Sukang Iloko,308,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,below,False
+male-70+-active,Chicken Afritada,340,False,below,"{'go': 23.5, 'grow': 39.2, 'glow': 37.3}",False,False,within,False
+male-70+-active,Chicken Curry,466,False,within,"{'go': 28.6, 'grow': 47.6, 'glow': 23.8}",False,False,within,False
+male-70+-active,Chicken Inasal-style Ilocano Marinade,311,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,below,False
+male-70+-active,Chicken Sotanghon Soup,345,False,below,"{'go': 17.1, 'grow': 34.1, 'glow': 48.8}",False,False,within,False
+male-70+-active,Chicken Tinola sa Sayote,347,False,below,"{'go': 0.0, 'grow': 56.1, 'glow': 43.9}",False,False,within,False
+male-70+-active,Dinengdeng,178,False,below,"{'go': 0.0, 'grow': 30.8, 'glow': 69.2}",True,False,below,False
+male-70+-active,Ginataang Kalabasa at Sitaw,253,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-70+-active,Ginataang Langka,293,False,below,"{'go': 0.0, 'grow': 6.7, 'glow': 93.3}",False,False,below,False
+male-70+-active,Ginataang Monggo with Malunggay,356,False,below,"{'go': 0.0, 'grow': 39.1, 'glow': 60.9}",True,False,within,True
+male-70+-active,Ginataang Tilapia,288,False,below,"{'go': 0.0, 'grow': 88.9, 'glow': 11.1}",False,False,below,False
+male-70+-active,Ginisang Ampalaya with Egg,195,False,below,"{'go': 0.0, 'grow': 25.6, 'glow': 74.4}",True,False,below,False
+male-70+-active,Ginisang Buridibud,122,False,below,"{'go': 50.0, 'grow': 0.0, 'glow': 50.0}",False,False,below,False
+male-70+-active,Ginisang Corned Beef with Potato,252,False,below,"{'go': 29.3, 'grow': 41.5, 'glow': 29.3}",False,False,below,False
+male-70+-active,Ginisang Kalabasa with Egg,141,False,below,"{'go': 0.0, 'grow': 27.8, 'glow': 72.2}",True,False,below,False
+male-70+-active,Ginisang Monggo,186,False,below,"{'go': 0.0, 'grow': 35.0, 'glow': 65.0}",True,False,below,False
+male-70+-active,Ginisang Pechay with Egg,157,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,below,False
+male-70+-active,Ginisang Repolyo,264,False,below,"{'go': 0.0, 'grow': 26.3, 'glow': 73.7}",True,False,below,False
+male-70+-active,Ginisang Sardinas with Pechay,241,False,below,"{'go': 0.0, 'grow': 36.7, 'glow': 63.3}",True,False,below,False
+male-70+-active,Ginisang Sayote,257,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,below,False
+male-70+-active,Ginisang Sayote with Egg,170,False,below,"{'go': 0.0, 'grow': 19.6, 'glow': 80.4}",True,False,below,False
+male-70+-active,Ginisang Upo with Ground Pork,250,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,below,False
+male-70+-active,Igado,210,False,below,"{'go': 0.0, 'grow': 79.3, 'glow': 20.7}",False,False,below,False
+male-70+-active,Inabraw nga Kalabasa ken Marunggay,41,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+male-70+-active,Insarabasab,226,False,below,"{'go': 0.0, 'grow': 83.3, 'glow': 16.7}",False,False,below,False
+male-70+-active,Lumpiang Togue,351,False,below,"{'go': 0.0, 'grow': 23.5, 'glow': 76.5}",True,False,within,True
+male-70+-active,Paksiw na Galunggong,137,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,below,False
+male-70+-active,Pesang Tilapia,160,False,below,"{'go': 0.0, 'grow': 51.1, 'glow': 48.9}",False,False,below,False
+male-70+-active,Poqui Poqui,231,False,below,"{'go': 0.0, 'grow': 25.0, 'glow': 75.0}",True,False,below,False
+male-70+-active,Pork Adobo,282,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,below,False
+male-70+-active,Pork Giniling,476,False,within,"{'go': 19.2, 'grow': 46.2, 'glow': 34.6}",False,False,within,False
+male-70+-active,Sarciadong Galunggong,268,False,below,"{'go': 0.0, 'grow': 66.7, 'glow': 33.3}",False,False,below,False
+male-70+-active,Sinigang na Baboy,260,False,below,"{'go': 0.0, 'grow': 38.3, 'glow': 61.7}",True,False,below,False
+male-70+-active,Tokwa’t Kangkong in Oyster Sauce,300,False,below,"{'go': 0.0, 'grow': 63.2, 'glow': 36.8}",False,False,below,False
+male-70+-active,Tortang Giniling,339,False,below,"{'go': 17.1, 'grow': 62.9, 'glow': 20.0}",False,False,within,False
+male-70+-active,Tortang Talong,233,False,below,"{'go': 0.0, 'grow': 29.4, 'glow': 70.6}",True,False,below,False
+female-70+-sedentary,Adobong Kangkong,128,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,within,False
+female-70+-sedentary,Adobong Sitaw,111,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,within,False
+female-70+-sedentary,Adobong Talong,79,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,within,False
+female-70+-sedentary,Arroz Caldo,410,False,above,"{'go': 39.3, 'grow': 50.0, 'glow': 10.7}",False,False,above,False
+female-70+-sedentary,Chicken Adobo sa Sukang Iloko,308,False,within,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,above,False
+female-70+-sedentary,Chicken Afritada,340,False,within,"{'go': 23.5, 'grow': 39.2, 'glow': 37.3}",False,False,above,False
+female-70+-sedentary,Chicken Curry,466,False,above,"{'go': 28.6, 'grow': 47.6, 'glow': 23.8}",False,False,above,False
+female-70+-sedentary,Chicken Inasal-style Ilocano Marinade,311,False,within,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,above,False
+female-70+-sedentary,Chicken Sotanghon Soup,345,False,within,"{'go': 17.1, 'grow': 34.1, 'glow': 48.8}",False,False,above,False
+female-70+-sedentary,Chicken Tinola sa Sayote,347,False,above,"{'go': 0.0, 'grow': 56.1, 'glow': 43.9}",False,False,above,False
+female-70+-sedentary,Dinengdeng,178,False,below,"{'go': 0.0, 'grow': 30.8, 'glow': 69.2}",True,False,within,True
+female-70+-sedentary,Ginataang Kalabasa at Sitaw,253,False,within,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,above,False
+female-70+-sedentary,Ginataang Langka,293,False,within,"{'go': 0.0, 'grow': 6.7, 'glow': 93.3}",False,False,above,False
+female-70+-sedentary,Ginataang Monggo with Malunggay,356,False,above,"{'go': 0.0, 'grow': 39.1, 'glow': 60.9}",True,False,above,False
+female-70+-sedentary,Ginataang Tilapia,288,False,within,"{'go': 0.0, 'grow': 88.9, 'glow': 11.1}",False,False,above,False
+female-70+-sedentary,Ginisang Ampalaya with Egg,195,False,below,"{'go': 0.0, 'grow': 25.6, 'glow': 74.4}",True,False,within,True
+female-70+-sedentary,Ginisang Buridibud,122,False,below,"{'go': 50.0, 'grow': 0.0, 'glow': 50.0}",False,False,within,False
+female-70+-sedentary,Ginisang Corned Beef with Potato,252,False,within,"{'go': 29.3, 'grow': 41.5, 'glow': 29.3}",False,False,above,False
+female-70+-sedentary,Ginisang Kalabasa with Egg,141,False,below,"{'go': 0.0, 'grow': 27.8, 'glow': 72.2}",True,False,within,True
+female-70+-sedentary,Ginisang Monggo,186,False,below,"{'go': 0.0, 'grow': 35.0, 'glow': 65.0}",True,False,within,True
+female-70+-sedentary,Ginisang Pechay with Egg,157,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,within,True
+female-70+-sedentary,Ginisang Repolyo,264,False,within,"{'go': 0.0, 'grow': 26.3, 'glow': 73.7}",True,True,above,False
+female-70+-sedentary,Ginisang Sardinas with Pechay,241,False,within,"{'go': 0.0, 'grow': 36.7, 'glow': 63.3}",True,True,above,False
+female-70+-sedentary,Ginisang Sayote,257,False,within,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,True,above,False
+female-70+-sedentary,Ginisang Sayote with Egg,170,False,below,"{'go': 0.0, 'grow': 19.6, 'glow': 80.4}",True,False,within,True
+female-70+-sedentary,Ginisang Upo with Ground Pork,250,False,within,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,True,above,False
+female-70+-sedentary,Igado,210,False,below,"{'go': 0.0, 'grow': 79.3, 'glow': 20.7}",False,False,within,False
+female-70+-sedentary,Inabraw nga Kalabasa ken Marunggay,41,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+female-70+-sedentary,Insarabasab,226,False,below,"{'go': 0.0, 'grow': 83.3, 'glow': 16.7}",False,False,above,False
+female-70+-sedentary,Lumpiang Togue,351,False,above,"{'go': 0.0, 'grow': 23.5, 'glow': 76.5}",True,False,above,False
+female-70+-sedentary,Paksiw na Galunggong,137,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,within,False
+female-70+-sedentary,Pesang Tilapia,160,False,below,"{'go': 0.0, 'grow': 51.1, 'glow': 48.9}",False,False,within,False
+female-70+-sedentary,Poqui Poqui,231,False,within,"{'go': 0.0, 'grow': 25.0, 'glow': 75.0}",True,True,above,False
+female-70+-sedentary,Pork Adobo,282,False,within,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,above,False
+female-70+-sedentary,Pork Giniling,476,False,above,"{'go': 19.2, 'grow': 46.2, 'glow': 34.6}",False,False,above,False
+female-70+-sedentary,Sarciadong Galunggong,268,False,within,"{'go': 0.0, 'grow': 66.7, 'glow': 33.3}",False,False,above,False
+female-70+-sedentary,Sinigang na Baboy,260,False,within,"{'go': 0.0, 'grow': 38.3, 'glow': 61.7}",True,True,above,False
+female-70+-sedentary,Tokwa’t Kangkong in Oyster Sauce,300,False,within,"{'go': 0.0, 'grow': 63.2, 'glow': 36.8}",False,False,above,False
+female-70+-sedentary,Tortang Giniling,339,False,within,"{'go': 17.1, 'grow': 62.9, 'glow': 20.0}",False,False,above,False
+female-70+-sedentary,Tortang Talong,233,False,within,"{'go': 0.0, 'grow': 29.4, 'glow': 70.6}",True,True,above,False
+female-70+-moderately_active,Adobong Kangkong,128,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,within,False
+female-70+-moderately_active,Adobong Sitaw,111,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,within,False
+female-70+-moderately_active,Adobong Talong,79,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+female-70+-moderately_active,Arroz Caldo,410,False,within,"{'go': 39.3, 'grow': 50.0, 'glow': 10.7}",False,False,above,False
+female-70+-moderately_active,Chicken Adobo sa Sukang Iloko,308,False,within,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,within,False
+female-70+-moderately_active,Chicken Afritada,340,False,within,"{'go': 23.5, 'grow': 39.2, 'glow': 37.3}",False,False,above,False
+female-70+-moderately_active,Chicken Curry,466,False,above,"{'go': 28.6, 'grow': 47.6, 'glow': 23.8}",False,False,above,False
+female-70+-moderately_active,Chicken Inasal-style Ilocano Marinade,311,False,within,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,within,False
+female-70+-moderately_active,Chicken Sotanghon Soup,345,False,within,"{'go': 17.1, 'grow': 34.1, 'glow': 48.8}",False,False,above,False
+female-70+-moderately_active,Chicken Tinola sa Sayote,347,False,within,"{'go': 0.0, 'grow': 56.1, 'glow': 43.9}",False,False,above,False
+female-70+-moderately_active,Dinengdeng,178,False,below,"{'go': 0.0, 'grow': 30.8, 'glow': 69.2}",True,False,within,True
+female-70+-moderately_active,Ginataang Kalabasa at Sitaw,253,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,within,False
+female-70+-moderately_active,Ginataang Langka,293,False,within,"{'go': 0.0, 'grow': 6.7, 'glow': 93.3}",False,False,within,False
+female-70+-moderately_active,Ginataang Monggo with Malunggay,356,False,within,"{'go': 0.0, 'grow': 39.1, 'glow': 60.9}",True,True,above,False
+female-70+-moderately_active,Ginataang Tilapia,288,False,within,"{'go': 0.0, 'grow': 88.9, 'glow': 11.1}",False,False,within,False
+female-70+-moderately_active,Ginisang Ampalaya with Egg,195,False,below,"{'go': 0.0, 'grow': 25.6, 'glow': 74.4}",True,False,within,True
+female-70+-moderately_active,Ginisang Buridibud,122,False,below,"{'go': 50.0, 'grow': 0.0, 'glow': 50.0}",False,False,within,False
+female-70+-moderately_active,Ginisang Corned Beef with Potato,252,False,below,"{'go': 29.3, 'grow': 41.5, 'glow': 29.3}",False,False,within,False
+female-70+-moderately_active,Ginisang Kalabasa with Egg,141,False,below,"{'go': 0.0, 'grow': 27.8, 'glow': 72.2}",True,False,within,True
+female-70+-moderately_active,Ginisang Monggo,186,False,below,"{'go': 0.0, 'grow': 35.0, 'glow': 65.0}",True,False,within,True
+female-70+-moderately_active,Ginisang Pechay with Egg,157,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,within,True
+female-70+-moderately_active,Ginisang Repolyo,264,False,below,"{'go': 0.0, 'grow': 26.3, 'glow': 73.7}",True,False,within,True
+female-70+-moderately_active,Ginisang Sardinas with Pechay,241,False,below,"{'go': 0.0, 'grow': 36.7, 'glow': 63.3}",True,False,within,True
+female-70+-moderately_active,Ginisang Sayote,257,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,within,True
+female-70+-moderately_active,Ginisang Sayote with Egg,170,False,below,"{'go': 0.0, 'grow': 19.6, 'glow': 80.4}",True,False,within,True
+female-70+-moderately_active,Ginisang Upo with Ground Pork,250,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,within,True
+female-70+-moderately_active,Igado,210,False,below,"{'go': 0.0, 'grow': 79.3, 'glow': 20.7}",False,False,within,False
+female-70+-moderately_active,Inabraw nga Kalabasa ken Marunggay,41,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+female-70+-moderately_active,Insarabasab,226,False,below,"{'go': 0.0, 'grow': 83.3, 'glow': 16.7}",False,False,within,False
+female-70+-moderately_active,Lumpiang Togue,351,False,within,"{'go': 0.0, 'grow': 23.5, 'glow': 76.5}",True,True,above,False
+female-70+-moderately_active,Paksiw na Galunggong,137,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,within,False
+female-70+-moderately_active,Pesang Tilapia,160,False,below,"{'go': 0.0, 'grow': 51.1, 'glow': 48.9}",False,False,within,False
+female-70+-moderately_active,Poqui Poqui,231,False,below,"{'go': 0.0, 'grow': 25.0, 'glow': 75.0}",True,False,within,True
+female-70+-moderately_active,Pork Adobo,282,False,within,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,within,False
+female-70+-moderately_active,Pork Giniling,476,False,above,"{'go': 19.2, 'grow': 46.2, 'glow': 34.6}",False,False,above,False
+female-70+-moderately_active,Sarciadong Galunggong,268,False,below,"{'go': 0.0, 'grow': 66.7, 'glow': 33.3}",False,False,within,False
+female-70+-moderately_active,Sinigang na Baboy,260,False,below,"{'go': 0.0, 'grow': 38.3, 'glow': 61.7}",True,False,within,True
+female-70+-moderately_active,Tokwa’t Kangkong in Oyster Sauce,300,False,within,"{'go': 0.0, 'grow': 63.2, 'glow': 36.8}",False,False,within,False
+female-70+-moderately_active,Tortang Giniling,339,False,within,"{'go': 17.1, 'grow': 62.9, 'glow': 20.0}",False,False,above,False
+female-70+-moderately_active,Tortang Talong,233,False,below,"{'go': 0.0, 'grow': 29.4, 'glow': 70.6}",True,False,within,True
+female-70+-active,Adobong Kangkong,128,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+female-70+-active,Adobong Sitaw,111,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+female-70+-active,Adobong Talong,79,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+female-70+-active,Arroz Caldo,410,False,within,"{'go': 39.3, 'grow': 50.0, 'glow': 10.7}",False,False,within,False
+female-70+-active,Chicken Adobo sa Sukang Iloko,308,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,within,False
+female-70+-active,Chicken Afritada,340,False,within,"{'go': 23.5, 'grow': 39.2, 'glow': 37.3}",False,False,within,False
+female-70+-active,Chicken Curry,466,False,within,"{'go': 28.6, 'grow': 47.6, 'glow': 23.8}",False,False,above,False
+female-70+-active,Chicken Inasal-style Ilocano Marinade,311,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,within,False
+female-70+-active,Chicken Sotanghon Soup,345,False,within,"{'go': 17.1, 'grow': 34.1, 'glow': 48.8}",False,False,within,False
+female-70+-active,Chicken Tinola sa Sayote,347,False,within,"{'go': 0.0, 'grow': 56.1, 'glow': 43.9}",False,False,within,False
+female-70+-active,Dinengdeng,178,False,below,"{'go': 0.0, 'grow': 30.8, 'glow': 69.2}",True,False,below,False
+female-70+-active,Ginataang Kalabasa at Sitaw,253,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,within,False
+female-70+-active,Ginataang Langka,293,False,below,"{'go': 0.0, 'grow': 6.7, 'glow': 93.3}",False,False,within,False
+female-70+-active,Ginataang Monggo with Malunggay,356,False,within,"{'go': 0.0, 'grow': 39.1, 'glow': 60.9}",True,True,within,True
+female-70+-active,Ginataang Tilapia,288,False,below,"{'go': 0.0, 'grow': 88.9, 'glow': 11.1}",False,False,within,False
+female-70+-active,Ginisang Ampalaya with Egg,195,False,below,"{'go': 0.0, 'grow': 25.6, 'glow': 74.4}",True,False,within,True
+female-70+-active,Ginisang Buridibud,122,False,below,"{'go': 50.0, 'grow': 0.0, 'glow': 50.0}",False,False,below,False
+female-70+-active,Ginisang Corned Beef with Potato,252,False,below,"{'go': 29.3, 'grow': 41.5, 'glow': 29.3}",False,False,within,False
+female-70+-active,Ginisang Kalabasa with Egg,141,False,below,"{'go': 0.0, 'grow': 27.8, 'glow': 72.2}",True,False,below,False
+female-70+-active,Ginisang Monggo,186,False,below,"{'go': 0.0, 'grow': 35.0, 'glow': 65.0}",True,False,below,False
+female-70+-active,Ginisang Pechay with Egg,157,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,below,False
+female-70+-active,Ginisang Repolyo,264,False,below,"{'go': 0.0, 'grow': 26.3, 'glow': 73.7}",True,False,within,True
+female-70+-active,Ginisang Sardinas with Pechay,241,False,below,"{'go': 0.0, 'grow': 36.7, 'glow': 63.3}",True,False,within,True
+female-70+-active,Ginisang Sayote,257,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,within,True
+female-70+-active,Ginisang Sayote with Egg,170,False,below,"{'go': 0.0, 'grow': 19.6, 'glow': 80.4}",True,False,below,False
+female-70+-active,Ginisang Upo with Ground Pork,250,False,below,"{'go': 0.0, 'grow': 22.2, 'glow': 77.8}",True,False,within,True
+female-70+-active,Igado,210,False,below,"{'go': 0.0, 'grow': 79.3, 'glow': 20.7}",False,False,within,False
+female-70+-active,Inabraw nga Kalabasa ken Marunggay,41,False,below,"{'go': 0.0, 'grow': 0.0, 'glow': 100.0}",False,False,below,False
+female-70+-active,Insarabasab,226,False,below,"{'go': 0.0, 'grow': 83.3, 'glow': 16.7}",False,False,within,False
+female-70+-active,Lumpiang Togue,351,False,within,"{'go': 0.0, 'grow': 23.5, 'glow': 76.5}",True,True,within,True
+female-70+-active,Paksiw na Galunggong,137,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,below,False
+female-70+-active,Pesang Tilapia,160,False,below,"{'go': 0.0, 'grow': 51.1, 'glow': 48.9}",False,False,below,False
+female-70+-active,Poqui Poqui,231,False,below,"{'go': 0.0, 'grow': 25.0, 'glow': 75.0}",True,False,within,True
+female-70+-active,Pork Adobo,282,False,below,"{'go': 0.0, 'grow': 100.0, 'glow': 0.0}",False,False,within,False
+female-70+-active,Pork Giniling,476,False,within,"{'go': 19.2, 'grow': 46.2, 'glow': 34.6}",False,False,above,False
+female-70+-active,Sarciadong Galunggong,268,False,below,"{'go': 0.0, 'grow': 66.7, 'glow': 33.3}",False,False,within,False
+female-70+-active,Sinigang na Baboy,260,False,below,"{'go': 0.0, 'grow': 38.3, 'glow': 61.7}",True,False,within,True
+female-70+-active,Tokwa’t Kangkong in Oyster Sauce,300,False,below,"{'go': 0.0, 'grow': 63.2, 'glow': 36.8}",False,False,within,False
+female-70+-active,Tortang Giniling,339,False,within,"{'go': 17.1, 'grow': 62.9, 'glow': 20.0}",False,False,within,False
+female-70+-active,Tortang Talong,233,False,below,"{'go': 0.0, 'grow': 29.4, 'glow': 70.6}",True,False,within,True

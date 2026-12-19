@@ -175,7 +175,9 @@ def calculate_meal_coverage(
         # 8. Nutritional adequacy, computed against this same
         #    profile, so the recommendation card can show a
         #    "nutritionally balanced" badge without a second call.
-        nutrition = compute_nutritional_adequacy(db, meal, profile)
+        nutrition = compute_nutritional_adequacy(
+            db, meal, profile, include_optional=False
+        )
 
         recommendations.append(
             {

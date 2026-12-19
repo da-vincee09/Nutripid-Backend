@@ -1,5 +1,5 @@
 """
-Objective 4a — Ingredient-matching evaluation (Chapter 3 methodology).
+Objective 4a: Ingredient-matching evaluation (Chapter 3 methodology).
 
 Two checks, both computed against expectations that are fixed BEFORE the
 algorithm runs:
@@ -17,6 +17,15 @@ algorithm runs:
      coverage = matched weight / total weight) and compared with
      MealTfidfEngine.
 
+Rules this script follows:
+  - A recipe's ingredient list for TF-IDF consists of its REQUIRED
+    ingredients. Optional ingredients (add-ons) are excluded, both from the
+    term weights and from the recipe counts. This is the same rule
+    MealTfidfEngine uses.
+  - The scenarios are deterministic: ingredients are put in a fixed order
+    (required first, then alphabetical), so "the first half" and "the first
+    ingredient" are the same on every run.
+
 Run from the backend project root, inside the venv:
     python -m scripts.evaluate_ingredient_matching
 
@@ -26,7 +35,6 @@ Writes: recommendation_ingredient_matching_results.csv  (mismatches only)
 
 import csv
 import math
-from collections import Counter
 from dataclasses import dataclass
 from decimal import Decimal
 from pathlib import Path
@@ -70,7 +78,12 @@ def build_ingredient_matching_cases(meals: list[Meal]) -> list[IngredientMatchCa
     cases = []
 
     for meal in meals:
-        ingredients = list(meal.ingredients)
+        # Fixed order: required ingredients first, then alphabetical. The
+        # database does not guarantee an order, so without this the
+        # partial and limited scenarios could change between runs.
+        ingredients = sorted(
+            meal.ingredients, key=lambda i: (i.is_optional, i.ingredient)
+        )
         n = len(ingredients)
         if n == 0:
             continue
@@ -175,6 +188,8 @@ def manual_weighted_coverage(
         TF  = occurrences of the ingredient in the recipe / ingredients in recipe
         IDF = log(total recipes / recipes containing the ingredient)
         coverage = sum(TF-IDF of available ingredients) / sum(TF-IDF of all)
+
+    all_recipes holds each recipe's REQUIRED ingredients only.
     """
     n_recipes = len(all_recipes)
     recipe = all_recipes[recipe_index]
@@ -203,7 +218,11 @@ def run_tfidf_checks(meals: list[Meal], cases: list[IngredientMatchCase]) -> dic
     engine = MealTfidfEngine()
     engine.fit(meals)
 
-    all_recipes = [[_norm(i.ingredient) for i in meal.ingredients] for meal in meals]
+    # Required ingredients only, the same rule the engine uses.
+    all_recipes = [
+        [_norm(i.ingredient) for i in meal.ingredients if not i.is_optional]
+        for meal in meals
+    ]
     index_by_name = {meal.name: idx for idx, meal in enumerate(meals)}
 
     total = 0
