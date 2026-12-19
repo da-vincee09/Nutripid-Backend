@@ -31,6 +31,7 @@ class MealTfidfEngine:
             index: [
                 normalize_ingredient(ingredient.ingredient)
                 for ingredient in meal.ingredients
+                if not getattr(ingredient, "is_optional", False)
             ]
             for index, meal in enumerate(meals)
         }
