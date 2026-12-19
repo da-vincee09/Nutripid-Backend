@@ -359,3 +359,27 @@ def convert_to_grams(
         return None
 
     return quantity * Decimal(str(grams_per_unit))
+
+
+
+
+# ── Day-level scoring ──────────────────────────────────────────────────
+# A day = three plates, each one ulam + PLATE_STAPLE_KCAL of cooked rice.
+# The day's total energy is compared with the FULL daily requirement
+# (no per-meal split, no 0.67 scaling). Tolerance is +/-10 %, the figure
+# in the original specification document. The +/-20 % sensitivity value
+# matches the per-meal tolerance above and is always reported alongside.
+# Decide these BEFORE looking at results; do not change them afterwards.
+DAY_TOLERANCE = Decimal("0.10")
+DAY_TOLERANCE_SENSITIVITY = Decimal("0.20")
+
+
+def get_day_bracket(
+    daily_kcal: int,
+    tolerance: Decimal = DAY_TOLERANCE,
+) -> tuple[float, float]:
+    """(lower, upper) kcal bounds for a whole day of three plates."""
+    daily = Decimal(daily_kcal)
+    lower = daily * (Decimal("1") - tolerance)
+    upper = daily * (Decimal("1") + tolerance)
+    return float(lower), float(upper)

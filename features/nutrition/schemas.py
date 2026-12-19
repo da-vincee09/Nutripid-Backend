@@ -10,6 +10,9 @@ class NutritionAdequacyResponse(BaseModel):
     nutritionally_adequate: bool | None
     plate_caloric_adequacy: Literal["within", "below", "above", "unavailable"] = "unavailable"
     plate_adequate: bool | None = None
+    plate_kcal: float | None = None      # dish + rice
+    plate_kcal_min: float | None = None  # per-meal target band
+    plate_kcal_max: float | None = None
     # True for staple meals (e.g. Garlic Fried Rice), which are not
     # judged as an ulam. Their verdicts are None and caloric_adequacy
     # is "unavailable". Defaults to False so older callers keep working.

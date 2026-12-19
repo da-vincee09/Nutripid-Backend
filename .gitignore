@@ -24,3 +24,4 @@ __pycache__/
 # Nutrition evaluation output (regenerate with scripts/evaluate_nutrition_adequacy.py)
 nutrition_evaluation_results.csv
 nutrition_evaluation_results_before.csv
+day_level_evaluation_summary.csv

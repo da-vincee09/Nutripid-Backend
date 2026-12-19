@@ -17,6 +17,10 @@ A plate-level calorie check is reported alongside the ulam-only one:
 ulam + PLATE_STAPLE_KCAL (about 1.5 cups cooked rice) against the full
 per-meal band. The food-group check stays ulam-only in both views.
 
+A day-level check (compute_day_adequacy) judges three plates eaten on
+the same day against the full daily requirement, so a heavy dish and a
+light dish can balance each other out.
+
 Two-tier unavailability design: a meal whose ingredients can't be
 classified/measured at all has no proportions (None), and any None on
 either side makes nutritionally_adequate None rather than False.
@@ -30,10 +34,13 @@ from features.ingredients.models.ingredient import Ingredient
 
 from features.meals.models.meal import Meal
 from features.nutrition.constants import (
+    DAY_TOLERANCE,
+    MEALS_PER_DAY,
     PLATE_STAPLE_KCAL,
     ULAM_FOOD_GROUP_TARGETS,
     convert_to_grams,
     get_daily_caloric_requirement,
+    get_day_bracket,
     get_per_meal_bracket,
     get_plate_bracket,
     is_staple_meal,
@@ -43,6 +50,23 @@ from features.profiles.models.profile import Profile
 
 
 _food_group_map_cache: dict[str, str] | None = None
+
+
+def compute_plate_kcal_range(meal: Meal, profile: Profile):
+    """(plate_kcal, band_min, band_max) for the gauge, or None."""
+    if meal.calories is None:
+        return None
+
+    requirement = get_daily_caloric_requirement(
+        profile.date_of_birth,
+        profile.sex,
+        profile.physical_activity_level,
+    )
+    if not requirement.is_ok:
+        return None
+
+    lower, upper = get_plate_bracket(requirement.daily_kcal)
+    return float(meal.calories + PLATE_STAPLE_KCAL), lower, upper
 
 
 def get_ingredient_food_group_map(db: Session, refresh: bool = False) -> dict[str, str]:
@@ -122,19 +146,11 @@ def compute_plate_caloric_adequacy(meal: Meal, profile: Profile) -> str:
     return "within"
 
 
-def compute_food_group_proportions(
-    db: Session,
-    meal: Meal,
-) -> dict[str, float] | None:
+def compute_food_group_grams(db: Session, meal: Meal) -> dict[str, Decimal]:
     """
-    Returns {"go": %, "grow": %, "glow": %} by ingredient quantity
-    (grams), or None if the meal has no ingredients whose mass could
-    be classified and measured at all (whole-meal "unclassifiable"
-    fallback — see module docstring above for the two-tier design).
-
-    These are the meal's raw shares across all three groups. The
-    ulam-only verdict is derived from them in
-    compute_food_group_adequate().
+    Grams per food group (go/grow/glow) for one meal. Ingredients that
+    are unclassified, "other", or have no gram conversion are left out,
+    exactly as before.
     """
     food_group_map = get_ingredient_food_group_map(db)
 
@@ -169,6 +185,13 @@ def compute_food_group_proportions(
 
         grams_by_group[group] += grams
 
+    return grams_by_group
+
+
+def proportions_from_grams(
+    grams_by_group: dict[str, Decimal],
+) -> dict[str, float] | None:
+    """{"go": %, "grow": %, "glow": %} from grams, or None if no mass."""
     total_grams = sum(grams_by_group.values())
 
     if total_grams == 0:
@@ -178,6 +201,23 @@ def compute_food_group_proportions(
         group: round(float((grams / total_grams) * 100), 1)
         for group, grams in grams_by_group.items()
     }
+
+
+def compute_food_group_proportions(
+    db: Session,
+    meal: Meal,
+) -> dict[str, float] | None:
+    """
+    Returns {"go": %, "grow": %, "glow": %} by ingredient quantity
+    (grams), or None if the meal has no ingredients whose mass could
+    be classified and measured at all (whole-meal "unclassifiable"
+    fallback — see module docstring above for the two-tier design).
+
+    These are the meal's raw shares across all three groups. The
+    ulam-only verdict is derived from them in
+    compute_food_group_adequate().
+    """
+    return proportions_from_grams(compute_food_group_grams(db, meal))
 
 
 def compute_food_group_adequate(
@@ -284,6 +324,9 @@ def compute_nutritional_adequacy(
             plate_caloric_adequacy == "within" and food_group_adequate
         )
 
+    plate_range = compute_plate_kcal_range(meal, profile)
+    plate_kcal, plate_min, plate_max = plate_range or (None, None, None)
+
     # Return the individual assessments and the final verdicts.
     return {
         "caloric_adequacy": caloric_adequacy,
@@ -292,5 +335,98 @@ def compute_nutritional_adequacy(
         "nutritionally_adequate": nutritionally_adequate,
         "plate_caloric_adequacy": plate_caloric_adequacy,
         "plate_adequate": plate_adequate,
+        "plate_kcal": plate_kcal,
+        "plate_kcal_min": plate_min,
+        "plate_kcal_max": plate_max,
         "is_staple": False,
+    }
+
+
+def day_plate_kcal(ulam_kcals) -> float:
+    """Energy of a day of plates: every ulam plus one rice portion each."""
+    ulam_kcals = [float(k) for k in ulam_kcals]
+    return sum(ulam_kcals) + PLATE_STAPLE_KCAL * len(ulam_kcals)
+
+
+def classify_day_calories(
+    day_kcal: float,
+    daily_kcal: int,
+    tolerance: Decimal = DAY_TOLERANCE,
+) -> str:
+    """Returns "within" | "below" | "above" for a day's plate energy."""
+    lower, upper = get_day_bracket(daily_kcal, tolerance)
+    if day_kcal < lower:
+        return "below"
+    if day_kcal > upper:
+        return "above"
+    return "within"
+
+
+def compute_day_adequacy(
+    db: Session,
+    meals: list[Meal],
+    profile: Profile,
+    tolerance: Decimal = DAY_TOLERANCE,
+) -> dict:
+    """
+    Day-level verdict for exactly MEALS_PER_DAY ulam meals eaten on one
+    day, each with a standard rice portion (PLATE_STAPLE_KCAL).
+
+    - Calories: sum of the ulam calories + rice, against the full daily
+      requirement +/- tolerance.
+    - Food groups: Grow and Glow grams are summed over the whole day,
+      then judged with the same ulam bands as a single meal (Go is
+      ignored because the rice is the Go food).
+
+    Anything that can't be assessed (wrong number of meals, a staple
+    meal, a missing calorie value, no usable profile data, no
+    Grow/Glow mass) gives "unavailable"/None, never a false "fail".
+    """
+    unavailable = {
+        "day_plate_kcal": None,
+        "caloric_adequacy": "unavailable",
+        "food_group_proportions": None,
+        "food_group_adequate": None,
+        "day_adequate": None,
+    }
+
+    if (
+        len(meals) != MEALS_PER_DAY
+        or any(m.calories is None for m in meals)
+        or any(is_staple_meal(m.name) for m in meals)
+    ):
+        return unavailable
+
+    requirement = get_daily_caloric_requirement(
+        profile.date_of_birth,
+        profile.sex,
+        profile.physical_activity_level,
+    )
+    if not requirement.is_ok:
+        return unavailable
+
+    total_kcal = day_plate_kcal([m.calories for m in meals])
+    caloric_adequacy = classify_day_calories(
+        total_kcal, requirement.daily_kcal, tolerance
+    )
+
+    day_grams = {"go": Decimal("0"), "grow": Decimal("0"), "glow": Decimal("0")}
+    for meal in meals:
+        for group, grams in compute_food_group_grams(db, meal).items():
+            day_grams[group] += grams
+
+    proportions = proportions_from_grams(day_grams)
+    food_group_adequate = compute_food_group_adequate(proportions)
+
+    if food_group_adequate is None:
+        day_adequate = None
+    else:
+        day_adequate = caloric_adequacy == "within" and food_group_adequate
+
+    return {
+        "day_plate_kcal": total_kcal,
+        "caloric_adequacy": caloric_adequacy,
+        "food_group_proportions": proportions,
+        "food_group_adequate": food_group_adequate,
+        "day_adequate": day_adequate,
     }
