@@ -1,4 +1,4 @@
-﻿# Nutripid Backend
+﻿# Nutripid (Backend)
 
 REST API for **Nutripid**, a budget-friendly meal recommendation app for students. It recommends affordable meals based on a user's budget, cooking skill, allergies, disliked ingredients, and pantry. It also plans meals, builds grocery lists, tracks savings, and checks nutritional adequacy against Philippine dietary standards.
 
